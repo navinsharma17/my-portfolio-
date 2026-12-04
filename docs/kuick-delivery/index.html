@@ -251,7 +251,7 @@ h2{max-width:22ch}
 .cb{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:12px;font:700 15px var(--body);border:0}
 .cb.r{background:#ff0033;color:#fff}.cb.o{background:#fff;color:#ff0033;border:1.5px solid #ff0033}.cb.k{background:#000;color:#fff}.cb.g{background:#eee;color:#555}
 .tg{display:inline-flex;align-items:center;padding:5px 11px;border-radius:7px;font:800 11.5px var(--body);letter-spacing:.06em;border:1.5px solid}
-.tg.done{color:#08a85f;border-color:#08c878}.tg.live{color:#2f62e0;border-color:#2f62e0}.tg.next{color:#555;border-color:#9aa0ab}.tg.wait{color:#2f62e0;border-color:#2f62e0}.tg.ok{background:#08c878;border-color:#08c878;color:#fff}
+.tg.done{color:#08a85f;border-color:#08c878}.tg.live{color:#2f62e0;border-color:#2f62e0}.tg.nx{color:#555;border-color:#9aa0ab}.tg.wait{color:#2f62e0;border-color:#2f62e0}.tg.ok{background:#08c878;border-color:#08c878;color:#fff}
 .chp{display:inline-flex;align-items:center;padding:9px 16px;border-radius:10px;border:1px solid var(--line);background:#fff;font:600 14px var(--body)}
 .tabs{display:flex;gap:26px;font:600 15px var(--body);color:#9aa0ab;border-bottom:1px solid var(--line);width:100%}.tabs span{padding:10px 0}.tabs span.on{color:#e23744;border-bottom:3px solid #e23744}
 .tot{display:flex;justify-content:space-between;width:100%;padding:14px 18px;border-radius:10px;background:#6dc54a;color:#fff;font:800 16px var(--body)}
@@ -328,6 +328,12 @@ figure.cut .ph img{aspect-ratio:412/890;object-fit:cover;object-position:top}
 .tr .d.on:last-of-type{animation:none}
 }
 @media(max-width:620px){.gl{display:none}}
+.cg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cell{padding:22px;border-radius:18px;background:#f7f8fb;border:1px solid var(--line);min-width:0;display:flex;flex-direction:column;gap:16px;justify-content:flex-start}
+.cell h6{margin:0;font:800 11.5px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.row2{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.cell .tabs,.cell .tot,.cell .bar2{width:100%}.cell .bar2{background:#fff;gap:clamp(18px,5vw,48px)}
+@media(max-width:760px){.cg{grid-template-columns:1fr}}
 @media(max-width:900px){.dg{grid-template-columns:1fr}}
 </style>
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta name="author" content="Navin Sharma"><meta property="og:image:alt" content="Kuick Delivery food delivery app UX case study by Navin Sharma"><meta name="twitter:image:alt" content="Kuick Delivery food delivery app UX case study by Navin Sharma">
@@ -488,13 +494,14 @@ figure.cut .ph img{aspect-ratio:412/890;object-fit:cover;object-position:top}
 <div><i style="background:#f0f0f4"></i><b>Surface</b>#F0F0F4</div>
 </div></div>
 <div class="box wide rv"><small class="h">Components</small>
-<div class="comp">
-<span class="cb r">Get Started</span><span class="cb o">Add New Address</span><span class="cb k">Re-Order</span><span class="cb g">Select &amp; Proceed</span>
+<div class="cg">
+<div class="cell"><h6>Buttons</h6><div class="row2"><span class="cb r">Get Started</span><span class="cb o">Add New Address</span><span class="cb k">Re-Order</span><span class="cb g">Select &amp; Proceed</span></div></div>
+<div class="cell"><h6>Status tags</h6><div class="row2"><span class="tg wait">WAIT</span><span class="tg live">LIVE</span><span class="tg done">DONE</span><span class="tg nx">NEXT</span><span class="tg ok">ORDER DELIVERED</span></div></div>
+<div class="cell"><h6>Filter chips</h6><div class="row2"><span class="chp">Pickup</span><span class="chp">$$ &#9662;</span><span class="chp">Dietary &#9662;</span><span class="chp">People</span></div></div>
+<div class="cell"><h6>Tabs</h6><div class="tabs"><span class="on">Sort by</span><span>Restaurant</span><span>Delivery Fee</span><span>Mode</span></div></div>
+<div class="cell"><h6>Order total bar</h6><div class="tot"><span>Total</span><span>$456.12</span></div></div>
+<div class="cell"><h6>Bottom navigation</h6><div class="bar2"><span class="on"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3z"/></svg>Home</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h3l2 12h10l2-8H7"/><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg>Cart</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.5 18c1.5-3 9.500-3 11 0"/></svg>Profile</span></div></div>
 </div>
-<div class="comp" style="margin-top:22px"><span class="tg wait">WAIT</span><span class="tg live">LIVE</span><span class="tg done">DONE</span><span class="tg next">NEXT</span><span class="tg ok">ORDER DELIVERED</span><span class="chp">Pickup</span><span class="chp">$$ &#9662;</span><span class="chp">Dietary &#9662;</span></div>
-<div class="comp" style="margin-top:22px;gap:22px"><div class="tabs"><span class="on">Sort by</span><span>Restaurant</span><span>Delivery Fee</span><span>Mode</span></div></div>
-<div class="comp" style="margin-top:22px;gap:22px"><div class="tot"><span>Total</span><span>$456.12</span></div></div>
-<div class="comp" style="margin-top:22px"><div class="bar2"><span class="on"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3z"/></svg>Home</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h3l2 12h10l2-8H7"/><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg>Cart</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.5 18c1.5-3 9.500-3 11 0"/></svg>Profile</span></div></div>
 </div></div>
 </div>
 </div></section>
