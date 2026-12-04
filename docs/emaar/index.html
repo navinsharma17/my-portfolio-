@@ -25,6 +25,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap">
 <style>
 :root{--blue:#2d62ec;--blue2:#1d45b8;--navy:#0a0a0a;--ink:#101828;--mute:#5b6577;--bg:#f1f5f8;--card:#fff;--line:#dfe5ee;--red:#e2445b;--green:#18b26b;--body:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;--r:20px}
@@ -167,21 +169,21 @@ nav b{font:900 22px var(--body);letter-spacing:.18em;text-transform:uppercase;ma
 .outs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:44px}
 .out{padding:28px;border-radius:var(--r);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2)}
 .out small{font:700 12px var(--body);letter-spacing:.14em;color:#bcd0ff}.out h3{font-size:26px;margin-top:10px}.out p{margin:10px 0 0;color:#d4defa}
-.fb{margin:44px 0 0;display:grid;grid-template-columns:auto 1fr;border-radius:26px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 40px 80px -40px rgba(0,0,0,.55)}
+.fdbk{margin:44px 0 0;display:grid;grid-template-columns:auto 1fr;border-radius:26px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 40px 80px -40px rgba(0,0,0,.55)}
 .fbl{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:32px clamp(24px,4vw,48px);background:var(--bg);border-right:1px solid var(--line)}
 .fbl svg{width:clamp(56px,6vw,84px);height:auto;color:var(--blue)}.fbl small{font:700 12px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.fb blockquote{margin:0;padding:clamp(28px,4vw,52px);font:500 clamp(22px,2.6vw,32px)/1.38 var(--body);letter-spacing:-.015em}
-.fb blockquote p{margin:0}.fb mark{background:linear-gradient(transparent 62%,#2d62ec2e 62%);color:var(--ink);font-weight:700;padding:0 2px}
-.fb figcaption{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:28px;padding-top:24px;border-top:1px solid var(--line);font:400 16px var(--body);letter-spacing:0}
-.fb .av{width:52px;height:52px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:900 22px var(--body);flex:none}
-.fb figcaption b{display:block;font-weight:700;font-size:18px}.fb figcaption small{display:block;color:var(--mute);font-size:14px}
-.fb .tag{margin-left:auto;padding:8px 14px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font:500 13px var(--body);color:var(--mute)}
+.fdbk blockquote{margin:0;padding:clamp(28px,4vw,52px);font:500 clamp(22px,2.6vw,32px)/1.38 var(--body);letter-spacing:-.015em}
+.fdbk blockquote p{margin:0}.fdbk mark{background:linear-gradient(transparent 62%,#2d62ec2e 62%);color:var(--ink);font-weight:700;padding:0 2px}
+.fdbk figcaption{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:28px;padding-top:24px;border-top:1px solid var(--line);font:400 16px var(--body);letter-spacing:0}
+.fdbk .av{width:52px;height:52px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:900 22px var(--body);flex:none}
+.fdbk figcaption b{display:block;font-weight:700;font-size:18px}.fdbk figcaption small{display:block;color:var(--mute);font-size:14px}
+.fdbk .tag{margin-left:auto;padding:8px 14px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font:500 13px var(--body);color:var(--mute)}
 /* next + footer */
 .next{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:48px;padding:clamp(28px,4vw,52px);border-radius:26px;background:var(--bg);border:1px solid var(--line)}
 .next h3{font-size:clamp(30px,4vw,48px);margin-top:8px}
 .ftr{background:var(--navy);color:#fff;padding:48px 0 30px}
 .ftr .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px 48px}
-.ftr .fb{font:900 22px var(--body);letter-spacing:.18em;text-transform:uppercase}
+.ftr .fb{font:900 26px var(--body);letter-spacing:.18em;text-transform:uppercase;color:#fff}.ftr .fb::after{content:"";display:block;width:44px;height:4px;border-radius:4px;background:var(--blue);margin-top:12px}.ftr ul.two{grid-template-columns:1fr 1fr;gap:10px 24px}
 .ftr p{color:#b9c4dd;font-size:15px;margin:12px 0 0;max-width:36ch}
 .ftr h5{margin:0 0 12px;font:700 12px var(--body);letter-spacing:.14em;text-transform:uppercase;color:#8fb0ff}
 .ftr ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.ftr li a{color:#b9c4dd;text-decoration:none;font-size:15px}.ftr li a:hover{color:#fff}
@@ -205,7 +207,7 @@ nav b{font:900 22px var(--body);letter-spacing:.18em;text-transform:uppercase;ma
 @media(max-width:700px){
 body{font-size:16px}
 .facts small,.kick,.stat span,.fbot,.mnav h6,.ftr h5,.callout small,.out small{font-size:13px}
-.fb{grid-template-columns:1fr}.fbl{flex-direction:row;border-right:0;border-bottom:1px solid var(--line);justify-content:flex-start;padding:18px 24px}.fbl svg{width:36px}.fb .tag{margin-left:0}.pg,.bento,.outs,#process .steps,.ftr .wrap,.tools,.contrib{grid-template-columns:1fr}.rchip{min-width:0}.pc,.pc:nth-child(n),.bc,.bc.wide,.bc.big{grid-column:auto}
+.fdbk{grid-template-columns:1fr}.fbl{flex-direction:row;border-right:0;border-bottom:1px solid var(--line);justify-content:flex-start;padding:18px 24px}.fbl svg{width:36px}.fdbk .tag{margin-left:0}.pg,.bento,.outs,#process .steps,.ftr .wrap,.tools,.contrib{grid-template-columns:1fr}.rchip{min-width:0}.pc,.pc:nth-child(n),.bc,.bc.wide,.bc.big{grid-column:auto}
 .bc.big{min-height:220px}
 .step{padding:0 0 10px}.step .dot::after{display:none}
 .callout{grid-template-columns:1fr}
@@ -371,7 +373,7 @@ nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowra
 <div class="out rv"><small>OUTCOME 01</small><h3>Efficiency and faster execution</h3><p>Teams complete tasks faster, communication is clearer and project delivery becomes significantly more predictable.</p></div>
 <div class="out rv"><small>OUTCOME 02</small><h3>AI-led strategic decisions</h3><p>Leadership gains deeper visibility and actionable insight, reducing risk and improving planning and resource allocation.</p></div>
 </div>
-<figure class="fb rv"><div class="fbl"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 28c0-8 4-14 12-16l1.6 3.2C19 17 17.4 19.4 17 22h6v14H10zm18 0c0-8 4-14 12-16l1.6 3.2C37 17 35.4 19.4 35 22h6v14H28z" fill="currentColor"/></svg><small>Client feedback</small></div>
+<figure class="fdbk rv"><div class="fbl"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 28c0-8 4-14 12-16l1.6 3.2C19 17 17.4 19.4 17 22h6v14H10zm18 0c0-8 4-14 12-16l1.6 3.2C37 17 35.4 19.4 35 22h6v14H28z" fill="currentColor"/></svg><small>Client feedback</small></div>
 <blockquote><p>This dashboard <mark>transformed how our teams work</mark>. Everything is <mark>clearer, faster and more intelligent</mark>. It feels like a complete upgrade in our corporate operations.</p>
 <figcaption><span class="av">E</span><span><b>Emaar Leadership Team</b><small>Client &middot; Emaar</small></span><span class="tag">Feedback on the delivered dashboard</span></figcaption></blockquote></figure>
 </div></section>
@@ -385,7 +387,7 @@ nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowra
 
 <footer class="ftr"><div class="wrap">
 <div><div class="fb">Emaar</div><p>A UI/UX case study of an AI-enabled corporate dashboard. Designed by Navin Sharma.</p></div>
-<div><h5>Case study</h5><ul><li><a href="#overview">Overview</a></li><li><a href="#challenge">Problem</a></li><li><a href="#role">Role</a></li><li><a href="#solution">Solution</a></li><li><a href="#screens">Screens</a></li><li><a href="#tools">Tools</a></li><li><a href="#results">Results</a></li><li><a href="../">&larr; Portfolio home</a></li></ul></div>
+<div><h5>Case study</h5><ul class="two"><li><a href="#overview">Overview</a></li><li><a href="#challenge">Problem</a></li><li><a href="#role">Role</a></li><li><a href="#solution">Solution</a></li><li><a href="#screens">Screens</a></li><li><a href="#tools">Tools</a></li><li><a href="#results">Results</a></li><li><a href="../">&larr; Portfolio home</a></li></ul></div>
 <div><h5>Contact</h5><ul><li><a href="mailto:navinrock2011@gmail.com" target="_blank" rel="noopener">navinrock2011@gmail.com</a></li><li><a href="https://www.linkedin.com/in/navin-sharma-uiuxdesigner/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://wa.me/966570345744" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
 <div class="fbot"><span>&copy; Navin Sharma &middot; Senior UX/UI Designer</span><span>Emaar case study</span></div>
 </div></footer>
