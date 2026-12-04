@@ -19,6 +19,7 @@
 
 
 
+
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,500&family=Nunito:wght@400;600;700;800&family=Manrope:wght@700;800&family=Roboto:wght@500;700;900&display=swap">
 <style>
@@ -194,7 +195,81 @@ nav b.lg img{height:28px}
 .mc .go{width:34px;height:34px}.mc .go svg{width:16px;height:16px}
 @media(max-width:900px){.mgrid,.mgrid.two{grid-template-columns:1fr 1fr;gap:12px}.mc h4{font-size:17px}}
 @media(max-width:700px){.mc .mt{aspect-ratio:16/10}}
-</style>
+/*PFCSS*/
+.pfs{--pa:#d9a933;--pi:#f6f1e6;--pm:#a9a393;--pc:#1d1a13;--pl:#2c271c;--pt:#2a2415;--po:#100e0a;font-family:Nunito,system-ui,sans-serif;background:#17140e;color:var(--pi);padding:clamp(56px,8vw,104px) 0}
+.pfs .pfw{width:min(1180px,100% - 32px);margin-inline:auto}
+.pfs .pfk{display:inline-flex;gap:10px;align-items:center;font:700 12px Nunito,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--pa)}
+.pfs .pfk::before{content:"";width:22px;height:2px;background:var(--pa)}
+.pfs h2{font-size:clamp(28px,4vw,48px);line-height:1.1;letter-spacing:-.02em;margin:14px 0 12px;max-width:22ch;font-weight:700;color:var(--pi)}
+.pfs .pfl{color:var(--pm);font-size:clamp(16px,1.4vw,18px);max-width:60ch;margin:0}
+.pfs .pft{display:flex;gap:10px;flex-wrap:wrap;margin-top:32px}
+.pfs .pfb{display:flex;align-items:center;gap:11px;padding:7px 18px 7px 7px;border-radius:99px;border:1px solid var(--pl);background:var(--pc);color:var(--pi);font:inherit;cursor:pointer;text-align:left;transition:transform .25s,border-color .25s,background .25s}
+.pfs .pfb:hover{transform:translateY(-2px);border-color:var(--pa)}
+.pfs .pfb[aria-selected=true]{background:var(--pa);border-color:var(--pa);color:var(--po)}
+.pfs .pfb[aria-selected=true] .pfm{background:var(--po);color:var(--pa)}
+.pfs .pfm{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--pt);color:var(--pa);font:800 17px Nunito,system-ui,sans-serif}
+.pfs .pfb b{display:block;font-size:15px;line-height:1.1}.pfs .pfb small{display:block;font-size:12px;opacity:.75;margin-top:2px;white-space:nowrap}
+.pfs .pfd{display:none;margin-top:20px;padding:clamp(22px,3.4vw,40px);border-radius:28px;background:var(--pc);border:1px solid var(--pl)}.pfs .pfd.on{display:block;animation:pfin .4s ease}
+@keyframes pfin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.pfs .pfh{display:flex;gap:clamp(16px,3vw,32px);align-items:center;padding-bottom:24px;border-bottom:1px solid var(--pl);flex-wrap:wrap}
+.pfs .pfa{flex:none;width:clamp(72px,9vw,104px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--pa);color:var(--po);font:800 clamp(30px,4vw,44px) Nunito,system-ui,sans-serif;box-shadow:0 0 0 6px var(--pt)}
+.pfs .pfh small{font:700 12px Nunito,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--pa)}.pfs .pfh h3{font-size:clamp(22px,2.6vw,32px);margin:4px 0 0;color:var(--pi)}
+.pfs blockquote{margin:0;flex:1 1 280px;font:600 clamp(17px,1.7vw,21px)/1.45 Nunito,system-ui,sans-serif;color:var(--pi);padding-left:22px;border-left:3px solid var(--pa)}
+.pfs .pfcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.pfs .pfc{padding:20px 22px;border-radius:18px;background:var(--pt);border:1px solid var(--pl)}.pfs .pfc.s{background:var(--pa);color:var(--po);border-color:var(--pa)}
+.pfs .pfc h4{margin:0 0 10px;font:800 12px Nunito,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--pa)}.pfs .pfc.s h4{color:var(--po)}
+.pfs .pfc ul{margin:0;padding:0;display:grid;gap:9px}.pfs .pfc li{list-style:none;display:flex;gap:10px;font-size:15px;line-height:1.4}.pfs .pfc li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.6;margin-top:8px}
+.pfs .pfn{font-size:13px;color:var(--pm);margin:18px 0 0}
+.pfs .pff{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 30px;margin-top:40px;counter-reset:s}
+.pfs .pfs1{position:relative;padding:22px 20px 20px;border-radius:20px;background:var(--pc);border:1px solid var(--pl);transition:transform .3s,border-color .3s;min-width:0}
+.pfs .pfs1:hover{transform:translateY(-4px);border-color:var(--pa)}
+.pfs .pfs1:not(:nth-child(4n)):not(:last-child)::after{content:"";position:absolute;right:-24px;top:50%;width:18px;height:18px;margin-top:-9px;background:var(--pa);clip-path:polygon(0 30%,55% 30%,55% 0,100% 50%,55% 100%,55% 70%,0 70%)}
+.pfs .pfs1 i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--pa);color:var(--po);font:800 14px Nunito,system-ui,sans-serif;font-style:normal}
+.pfs .pfs1 em{position:absolute;right:16px;top:20px;font:700 11px Nunito,system-ui,sans-serif;font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--pm);padding:4px 9px;border-radius:99px;border:1px solid var(--pl)}
+.pfs .pfs1.d em{color:var(--pa);border-color:var(--pa)}.pfs .pfs1.e{background:var(--pa);color:var(--po);border-color:var(--pa)}.pfs .pfs1.e em{color:var(--po);border-color:var(--po)}.pfs .pfs1.e h4,.pfs .pfs1.e p{color:var(--po)}.pfs .pfs1.e i{background:var(--po);color:var(--pa)}
+.pfs .pfs1 h4{margin:14px 0 6px;font-size:17px;line-height:1.2;color:var(--pi)}.pfs .pfs1 p{margin:0;font-size:14px;color:var(--pm);line-height:1.45}
+.pfs .pfalt{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.pfs .pfal{display:flex;gap:14px;align-items:flex-start;padding:18px 22px;border-radius:18px;border:1.5px dashed var(--pl);background:transparent}
+.pfs .pfal b{display:block;color:var(--pi);font-size:15px}.pfs .pfal span{color:var(--pm);font-size:14px}.pfs .pfal::before{content:"\21B3";flex:none;font:800 22px/1 sans-serif;color:var(--pa)}
+@media(max-width:1000px){.pfs .pff{grid-template-columns:repeat(2,minmax(0,1fr))}.pfs .pfs1:not(:nth-child(4n)):not(:last-child)::after{display:none}.pfs .pfs1:nth-child(odd):not(:last-child)::after{display:block}.pfs .pfcs{grid-template-columns:1fr}}
+@media(max-width:640px){.pfs .pff{grid-template-columns:1fr;gap:30px}.pfs .pfs1:not(:last-child)::after{content:"";position:absolute;width:18px;height:18px;background:var(--pa);clip-path:polygon(0 30%,55% 30%,55% 0,100% 50%,55% 100%,55% 70%,0 70%);display:block;right:auto;left:50%;top:auto;bottom:-24px;margin:0 0 0 -9px;transform:rotate(90deg)}.pfs .pfalt{grid-template-columns:1fr}.pfs .pft{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.pfs .pfb{flex:0 0 auto}}
+@media(prefers-reduced-motion:reduce){.pfs *{animation:none!important;transition:none!important}}
+/*/PFCSS*//*DLCSS*/.dl{margin-top:56px;padding:clamp(24px,4vw,52px);border-radius:32px;background:linear-gradient(150deg,#2a2314,#0d0b07);color:#fff;position:relative;overflow:hidden}
+.dl::before{content:"";position:absolute;right:-120px;top:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(217,169,51,.5),transparent 70%)}
+.dlh{position:relative;max-width:720px}.dlh small{font:800 12px var(--body);letter-spacing:.16em;text-transform:uppercase;color:#e8c466}
+.dlh h3{font-size:clamp(28px,3.6vw,46px);margin:12px 0;color:#fff}.dlh p{color:#c3c8d8;font-size:17px}
+.dlb{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.dk{position:relative;padding:22px;border-radius:22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(4px);transition:transform .3s,background .3s;min-width:0}
+.dk:hover{transform:translateY(-5px);background:rgba(255,255,255,.12)}
+.dk.hot{color:#100e0a;background:linear-gradient(150deg,#d9a933,#9b7418);border-color:transparent}
+.dk .num{position:absolute;right:20px;top:16px;font:800 13px var(--body);letter-spacing:.1em;color:rgba(255,255,255,.4)}
+.dk h4{font-size:19px;margin-top:16px;color:#fff;line-height:1.2}.dk h4 em{font-style:normal;font-size:1.5em;font-weight:800;margin-right:4px}.dk p{color:#c3c8d8;font-size:14.5px;margin-top:6px}.dk.hot p{color:#fff6dd}
+.gr{height:96px;display:flex;align-items:center}
+.jr svg{width:100%;height:96px}.jr path[stroke="#d9a933"]{stroke:#f0cf73}.jr g{fill:#0d0b07}
+.wf{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-content:center}.wf i{height:36px;border-radius:7px;border:2px dashed rgba(255,255,255,.4);display:block}.wf i:nth-child(2){height:48px}.wf i:nth-child(4){background:rgba(255,255,255,.14)}
+.hf{position:relative;justify-content:center;gap:8px}.mp{width:58px;height:92px;border-radius:12px;background:#fff;padding:8px 6px;display:flex;flex-direction:column;gap:5px;box-shadow:0 12px 24px -10px rgba(0,0,0,.45);transform:rotate(-8deg) translateY(4px)}
+.mp i{display:block;border-radius:3px;background:#f0f0f4;height:12px}.mp i:first-child{height:34px;background:#f6e3ad}.mp i:last-child{background:#d9a933;height:11px}
+.mp.m2{transform:translateY(-6px);z-index:2}.mp.m3{transform:rotate(8deg) translateY(4px)}
+.tr{gap:0;justify-content:space-between;padding:0 4px}.tr .d{flex:1;height:4px;background:rgba(255,255,255,.2);position:relative;display:block}.tr .d::after{content:"";position:absolute;right:-8px;top:-7px;width:18px;height:18px;border-radius:50%;background:#0d0b07;border:3px solid rgba(255,255,255,.3);z-index:1}
+.tr .d.on{background:#d9a933}.tr .d.on::after{background:#d9a933;border-color:#fff}.tr .d:last-child{flex:0}.tr .d:last-child::after{right:auto;left:-9px}
+.es svg{width:100%;height:80px}
+.ds{gap:10px}.ds b{font:700 46px/1 Lora;color:#fff;margin-right:6px}.ds i{width:30px;height:30px;border-radius:50%;display:block;border:2px solid rgba(255,255,255,.7)}
+.dlt{position:relative;display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:28px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);color:#c3c8d8;font-size:15px}.dlt b{font:800 28px/1 var(--head);color:#fff;margin-right:6px}
+@media(max-width:900px){.dlb{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.dlb{grid-template-columns:1fr}}
+.dl{font-family:var(--body)}@keyframes dfl{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}@media(prefers-reduced-motion:no-preference){.mp{animation:dfl 4s ease-in-out infinite}.mp.m2{animation-delay:-1.3s}.mp.m3{animation-delay:-2.6s}.dk:hover .gr svg{transform:scale(1.06)}}.gr svg{width:100%;height:96px;transition:transform .4s}
+.dk.hot h4,.dk.hot p,.dk.hot .num{color:#100e0a!important}.dk.hot .num{opacity:.5}.dk.hot .mp{box-shadow:0 12px 24px -10px rgba(0,0,0,.5)}
+/*/DLCSS*//*FXCSS*/
+.fxbar{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:#d9a933;z-index:9999;pointer-events:none}
+.fxtop{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));width:48px;height:48px;border-radius:50%;border:0;background:#d9a933;color:#100e0a;display:grid;place-items:center;cursor:pointer;z-index:900;box-shadow:0 14px 30px -10px #d9a933;opacity:0;transform:translateY(16px) scale(.8);pointer-events:none;transition:opacity .3s,transform .3s}
+.fxtop.on{opacity:1;transform:none;pointer-events:auto}.fxtop:hover{transform:translateY(-4px)}.fxtop svg{width:20px;height:20px}
+.btn,.cb,.mc,.xmc{transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,filter .25s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn:active,.cb:active{transform:scale(.96)}
+.cc,.pc,.out,.tool,.stat,.bc,.pfs1,.dk,.pfal,.step{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.cc:hover,.pc:hover,.out:hover,.tool:hover,.bc:hover,.step:hover{transform:translateY(-5px);box-shadow:0 26px 50px -28px #d9a933}
+.fxt{transform-style:preserve-3d;will-change:transform}
+@media(prefers-reduced-motion:reduce){.fxbar,.fxtop{display:none}}
+/*/FXCSS*/</style>
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta name="author" content="Navin Sharma"><meta property="og:image:alt" content="Simba Card UX case study by Navin Sharma"><meta name="twitter:image:alt" content="Simba Card UX case study by Navin Sharma">
 <link rel="alternate" hreflang="en" href="https://navinsharma17.github.io/my-portfolio-/simba-card/"><link rel="alternate" hreflang="en-IN" href="https://navinsharma17.github.io/my-portfolio-/simba-card/"><link rel="alternate" hreflang="en-AE" href="https://navinsharma17.github.io/my-portfolio-/simba-card/"><link rel="alternate" hreflang="en-SA" href="https://navinsharma17.github.io/my-portfolio-/simba-card/"><link rel="alternate" hreflang="x-default" href="https://navinsharma17.github.io/my-portfolio-/simba-card/">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="icon" href="../favicon-48.png" sizes="48x48" type="image/png"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="manifest" href="../site.webmanifest">
@@ -242,7 +317,7 @@ nav b.lg img{height:28px}
 <div class="cc rv"><b>05</b><h4>Contributed to the design system</h4><p>Lora and Nunito type, a dark and gold palette and reusable components for future services.</p></div>
 <div class="cc rv"><b>06</b><h4>Shaped calm security moments</h4><p>Clear confirmations, progress steps and status messages that reassure without slowing people down.</p></div>
 </div>
-<div class="deliv rv"><small>What I delivered</small><span>UX flows</span><span>Onboarding and verification</span><span>Payment flows</span><span>Card management</span><span>High-fidelity screens</span><span>Design system contributions</span></div>
+<!--DL--><div class="dl rv" id="delivered"><div class="dlh"><small>What I delivered</small><h3>Every flow and screen I contributed, designed with care.</h3><p>As part of the product design team, I shaped the journeys people use to open an account, move money and manage their card.</p></div><div class="dlb"><div class="dk"><div class="gr"><svg viewBox="0 0 240 90" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#f0cf73" stroke-width="3" stroke-dasharray="3 6"><path d="M52 45h38M150 45h38"/></g><rect x="10" y="28" width="42" height="34" rx="9" fill="#fff"/><rect x="90" y="24" width="60" height="42" rx="10" fill="#d9a933" stroke="#fff" stroke-width="3"/><path d="M110 46l7 7 14-15" stroke="#fff" stroke-width="4"/><rect x="188" y="28" width="42" height="34" rx="9" fill="#fff"/></svg></div><b class="num">01</b><h4>UX flows</h4><p>Journeys from the first tap to a finished payment.</p></div><div class="dk"><div class="gr"><svg viewBox="0 0 240 90" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M120 8l42 14v26c0 20-17 33-42 40-25-7-42-20-42-40V22z" fill="rgba(255,255,255,.1)" stroke="#fff" stroke-width="4"/><path d="M102 46l12 12 24-26" stroke="#f0cf73" stroke-width="6"/></svg></div><b class="num">02</b><h4>Onboarding and verification</h4><p>Short, guided steps that build trust.</p></div><div class="dk"><div class="gr"><svg viewBox="0 0 240 90" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="26" width="60" height="38" rx="9" fill="#fff"/><rect x="166" y="26" width="60" height="38" rx="9" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="3"/><path d="M86 45h66M140 33l12 12-12 12" stroke="#f0cf73" stroke-width="5"/><circle cx="44" cy="45" r="8" fill="#d9a933"/></svg></div><b class="num">03</b><h4>Payment flows</h4><p>Clear steps for sending and receiving money.</p></div><div class="dk"><div class="gr"><svg viewBox="0 0 240 90" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="50" y="10" width="140" height="74" rx="12" fill="#d9a933" stroke="#fff" stroke-width="3"/><rect x="50" y="28" width="140" height="14" fill="rgba(0,0,0,.35)"/><rect x="66" y="58" width="44" height="8" rx="4" fill="#fff"/><circle cx="168" cy="62" r="9" fill="#fff" fill-opacity=".85"/></svg></div><b class="num">04</b><h4>Card management</h4><p>Controls that keep people in charge.</p></div><div class="dk hot"><div class="gr hf"><span class="mp"><i></i><i></i><i></i></span><span class="mp m2"><i></i><i></i><i></i></span><span class="mp m3"><i></i><i></i><i></i></span></div><b class="num">05</b><h4>High-fidelity screens</h4><p>Pixel-polished screens in a premium dark and gold look.</p></div><div class="dk"><div class="gr ds"><b>Aa</b><i style="background:#d9a933"></i><i style="background:#f6f1e6"></i><i style="background:#fc6867"></i></div><b class="num">06</b><h4>Design system contributions</h4><p>Reusable pieces that keep the product consistent.</p></div></div><div class="dlt"><span><b>6</b> deliverables</span><span><b>1</b> product design team</span><span><b>1</b> premium visual language</span></div></div><!--/DL-->
 </div></section>
 
 <section id="challenge" class="bg2"><div class="wrap">
@@ -258,6 +333,14 @@ nav b.lg img{height:28px}
 <div class="callout rv"><small>The problem</small><p>Banking apps feel complex or unsafe to non-technical users, and strong security usually adds friction. How might we make payments simple while making security feel strong and trustworthy?</p></div>
 </div></section>
 
+<!--PF-->
+<section id="persona" class="pfs"><div class="pfw"><span class="pfk">Personas</span><h2>Who it is for, and how they use it.</h2><p class="pfl">Pick a person to see the problem they face, what they want, and how Simba Card helps.</p>
+<div class="pft" role="tablist" aria-label="Personas"><button class="pfb" role="tab" type="button" data-i="0" aria-selected="true"><span class="pfm">R</span><span><b>Ravi</b><small>Expat sending money home</small></span></button><button class="pfb" role="tab" type="button" data-i="1" aria-selected="false"><span class="pfm">F</span><span><b>Fatima</b><small>Small business owner</small></span></button><button class="pfb" role="tab" type="button" data-i="2" aria-selected="false"><span class="pfm">C</span><span><b>Chris</b><small>Frequent traveller</small></span></button></div><div class="pfd on" role="tabpanel"><div class="pfh"><span class="pfa">R</span><div><small>Persona</small><h3>Ravi, expat sending money home</h3></div><blockquote>"I send money every month and I want it to be quick and clear."</blockquote></div><div class="pfcs"><div class="pfc"><h4>The problem</h4><ul><li>Transfers feel slow and unclear</li><li>Fees and rates are hard to compare</li><li>Too many steps to repeat a payment</li></ul></div><div class="pfc"><h4>Goals</h4><ul><li>Send money in a few taps</li><li>Know the rate before confirming</li><li>Repeat past payments easily</li></ul></div><div class="pfc s"><h4>How Simba Card helps</h4><ul><li>A short Send Money flow with saved recipients</li><li>Rates and totals shown before you confirm</li><li>A clear receipt after every payment</li></ul></div></div></div><div class="pfd" role="tabpanel"><div class="pfh"><span class="pfa">F</span><div><small>Persona</small><h3>Fatima, small business owner</h3></div><blockquote>"I need my money in one place and every payment easy to track."</blockquote></div><div class="pfcs"><div class="pfc"><h4>The problem</h4><ul><li>Banking is spread across several apps</li><li>Hard to see where money went</li><li>Opening an account takes too long</li></ul></div><div class="pfc"><h4>Goals</h4><ul><li>Manage everyday payments in one app</li><li>See balance and activity clearly</li><li>Get set up without paperwork</li></ul></div><div class="pfc s"><h4>How Simba Card helps</h4><ul><li>A clear home screen with balance and cards</li><li>Simple onboarding with guided steps</li><li>Card controls close at hand</li></ul></div></div></div><div class="pfd" role="tabpanel"><div class="pfh"><span class="pfa">C</span><div><small>Persona</small><h3>Chris, frequent traveller</h3></div><blockquote>"I want to pay abroad without worrying about the rate."</blockquote></div><div class="pfcs"><div class="pfc"><h4>The problem</h4><ul><li>Currency rates are confusing</li><li>Worried about losing a card abroad</li><li>Hard to keep track of spending</li></ul></div><div class="pfc"><h4>Goals</h4><ul><li>Understand foreign exchange at a glance</li><li>Stay in control of the card</li><li>Feel safe wherever I am</li></ul></div><div class="pfc s"><h4>How Simba Card helps</h4><ul><li>Currency rates presented simply</li><li>Quick card controls when needed</li><li>A calm, secure feeling in every screen</li></ul></div></div></div>
+<p class="pfn">Illustrative personas based on the product's target users.</p></div></section>
+<section id="flow" class="pfs" style="padding-top:0"><div class="pfw"><span class="pfk">User flow</span><h2>From first tap to done, step by step.</h2><p class="pfl">The main path through Simba Card, with the detours that matter along the way.</p>
+<div class="pff"><div class="pfs1"><i>1</i><em>Screen</em><h4>Open the app</h4><p>A welcome that sets the tone</p></div><div class="pfs1"><i>2</i><em>Screen</em><h4>Get started</h4><p>Short, guided onboarding</p></div><div class="pfs1"><i>3</i><em>Action</em><h4>Verify identity</h4><p>Simple steps, clear progress</p></div><div class="pfs1"><i>4</i><em>Screen</em><h4>Land on home</h4><p>Balance, cards and shortcuts</p></div><div class="pfs1"><i>5</i><em>Action</em><h4>Start Send Money</h4><p>Pick an amount and a recipient</p></div><div class="pfs1 d"><i>6</i><em>Decision</em><h4>Check the rate</h4><p>See the exchange rate and total</p></div><div class="pfs1"><i>7</i><em>Action</em><h4>Confirm the payment</h4><p>Review, then authorise securely</p></div><div class="pfs1 e"><i>8</i><em>Done</em><h4>Get the receipt</h4><p>A clear confirmation to keep</p></div></div><div class="pfalt"><div class="pfal"><div><b>New recipient?</b><span>Add them once and they are saved for next time.</span></div></div><div class="pfal"><div><b>Card lost or stolen?</b><span>Freeze the card from the home screen straight away.</span></div></div></div></div></section>
+<script>(function(){var s=document.getElementById('persona');if(!s)return;var b=s.querySelectorAll('.pfb'),d=s.querySelectorAll('.pfd');b.forEach(function(x,i){x.addEventListener('click',function(){b.forEach(function(y,j){y.setAttribute('aria-selected',j===i);d[j].classList.toggle('on',j===i)})})})})();</script>
+<!--/PF-->
 <section id="process"><div class="wrap">
 <span class="kick">Process</span>
 <h2>Designing for trust first.</h2>
@@ -352,5 +435,14 @@ function spy(){var cur=-1;S.forEach(function(s,i){if(s&&s.getBoundingClientRect(
 addEventListener('scroll',spy,{passive:true});spy();
 })();
 </script>
-</body>
+<!--FXJS--><div class="fxbar" id="fxbar" aria-hidden="true"></div><button class="fxtop" id="fxtop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>(function(){var R=matchMedia('(prefers-reduced-motion:reduce)').matches,bar=document.getElementById('fxbar'),top=document.getElementById('fxtop');
+function sc(){var h=document.documentElement,m=h.scrollHeight-innerHeight,p=m>0?scrollY/m:0;bar.style.transform='scaleX('+p+')';top.classList.toggle('on',scrollY>700)}
+addEventListener('scroll',sc,{passive:true});sc();top.addEventListener('click',function(){scrollTo({top:0,behavior:R?'auto':'smooth'})});
+if(R)return;
+document.querySelectorAll('.rv').forEach(function(e){var p=e.parentElement,i=[].filter.call(p.children,function(c){return c.classList.contains('rv')}).indexOf(e);if(i>0&&i<8)e.style.transitionDelay=(i*70)+'ms'});
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;io.unobserve(en.target);var el=en.target,t=el.textContent.trim(),m=t.match(/^(\+?)(\d+(?:\.\d+)?)(.*)$/);if(!m)return;var to=parseFloat(m[2]),dec=(m[2].split('.')[1]||'').length,t0=performance.now(),d=1100;(function f(n){var k=Math.min(1,(n-t0)/d),v=to*(1-Math.pow(1-k,3));el.textContent=m[1]+v.toFixed(dec)+m[3];if(k<1)requestAnimationFrame(f)})(t0)})},{threshold:.6});
+document.querySelectorAll('.stat b,.dlt b,.hchip b,.stats b').forEach(function(e){io.observe(e)});
+if(matchMedia('(hover:hover)').matches){document.querySelectorAll('.scr img,.stage2 figure .ph,.bento .bc,.dk,.shot img').forEach(function(e){e.classList.add('fxt');e.addEventListener('pointermove',function(ev){var r=e.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;e.style.transform='perspective(800px) rotateY('+(x*8).toFixed(2)+'deg) rotateX('+(-y*8).toFixed(2)+'deg) translateY(-4px)'});e.addEventListener('pointerleave',function(){e.style.transform=''})})}
+})();</script><!--/FXJS--></body>
 </html>

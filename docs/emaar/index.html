@@ -262,7 +262,80 @@ nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowra
 @media(max-width:700px){.xmc .xmt{aspect-ratio:16/10}}
 
 .xmore h3.xmh{font-family:inherit;font-weight:700}.xmore>p{color:var(--mute,#566176)}
-</style>
+/*PFCSS*/
+.pfs{--pa:#2d62ec;--pi:#101828;--pm:#5b6577;--pc:#ffffff;--pl:#dfe5ee;--pt:#e6edff;--po:#ffffff;font-family:Roboto,system-ui,sans-serif;background:#f1f5f8;color:var(--pi);padding:clamp(56px,8vw,104px) 0}
+.pfs .pfw{width:min(1180px,100% - 32px);margin-inline:auto}
+.pfs .pfk{display:inline-flex;gap:10px;align-items:center;font:700 12px Roboto,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--pa)}
+.pfs .pfk::before{content:"";width:22px;height:2px;background:var(--pa)}
+.pfs h2{font-size:clamp(28px,4vw,48px);line-height:1.1;letter-spacing:-.02em;margin:14px 0 12px;max-width:22ch;font-weight:700;color:var(--pi)}
+.pfs .pfl{color:var(--pm);font-size:clamp(16px,1.4vw,18px);max-width:60ch;margin:0}
+.pfs .pft{display:flex;gap:10px;flex-wrap:wrap;margin-top:32px}
+.pfs .pfb{display:flex;align-items:center;gap:11px;padding:7px 18px 7px 7px;border-radius:99px;border:1px solid var(--pl);background:var(--pc);color:var(--pi);font:inherit;cursor:pointer;text-align:left;transition:transform .25s,border-color .25s,background .25s}
+.pfs .pfb:hover{transform:translateY(-2px);border-color:var(--pa)}
+.pfs .pfb[aria-selected=true]{background:var(--pa);border-color:var(--pa);color:var(--po)}
+.pfs .pfb[aria-selected=true] .pfm{background:var(--po);color:var(--pa)}
+.pfs .pfm{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--pt);color:var(--pa);font:800 17px Roboto,system-ui,sans-serif}
+.pfs .pfb b{display:block;font-size:15px;line-height:1.1}.pfs .pfb small{display:block;font-size:12px;opacity:.75;margin-top:2px;white-space:nowrap}
+.pfs .pfd{display:none;margin-top:20px;padding:clamp(22px,3.4vw,40px);border-radius:28px;background:var(--pc);border:1px solid var(--pl)}.pfs .pfd.on{display:block;animation:pfin .4s ease}
+@keyframes pfin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.pfs .pfh{display:flex;gap:clamp(16px,3vw,32px);align-items:center;padding-bottom:24px;border-bottom:1px solid var(--pl);flex-wrap:wrap}
+.pfs .pfa{flex:none;width:clamp(72px,9vw,104px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--pa);color:var(--po);font:800 clamp(30px,4vw,44px) Roboto,system-ui,sans-serif;box-shadow:0 0 0 6px var(--pt)}
+.pfs .pfh small{font:700 12px Roboto,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--pa)}.pfs .pfh h3{font-size:clamp(22px,2.6vw,32px);margin:4px 0 0;color:var(--pi)}
+.pfs blockquote{margin:0;flex:1 1 280px;font:600 clamp(17px,1.7vw,21px)/1.45 Roboto,system-ui,sans-serif;color:var(--pi);padding-left:22px;border-left:3px solid var(--pa)}
+.pfs .pfcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.pfs .pfc{padding:20px 22px;border-radius:18px;background:var(--pt);border:1px solid var(--pl)}.pfs .pfc.s{background:var(--pa);color:var(--po);border-color:var(--pa)}
+.pfs .pfc h4{margin:0 0 10px;font:800 12px Roboto,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--pa)}.pfs .pfc.s h4{color:var(--po)}
+.pfs .pfc ul{margin:0;padding:0;display:grid;gap:9px}.pfs .pfc li{list-style:none;display:flex;gap:10px;font-size:15px;line-height:1.4}.pfs .pfc li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.6;margin-top:8px}
+.pfs .pfn{font-size:13px;color:var(--pm);margin:18px 0 0}
+.pfs .pff{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 30px;margin-top:40px;counter-reset:s}
+.pfs .pfs1{position:relative;padding:22px 20px 20px;border-radius:20px;background:var(--pc);border:1px solid var(--pl);transition:transform .3s,border-color .3s;min-width:0}
+.pfs .pfs1:hover{transform:translateY(-4px);border-color:var(--pa)}
+.pfs .pfs1:not(:nth-child(4n)):not(:last-child)::after{content:"";position:absolute;right:-24px;top:50%;width:18px;height:18px;margin-top:-9px;background:var(--pa);clip-path:polygon(0 30%,55% 30%,55% 0,100% 50%,55% 100%,55% 70%,0 70%)}
+.pfs .pfs1 i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--pa);color:var(--po);font:800 14px Roboto,system-ui,sans-serif;font-style:normal}
+.pfs .pfs1 em{position:absolute;right:16px;top:20px;font:700 11px Roboto,system-ui,sans-serif;font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--pm);padding:4px 9px;border-radius:99px;border:1px solid var(--pl)}
+.pfs .pfs1.d em{color:var(--pa);border-color:var(--pa)}.pfs .pfs1.e{background:var(--pa);color:var(--po);border-color:var(--pa)}.pfs .pfs1.e em{color:var(--po);border-color:var(--po)}.pfs .pfs1.e h4,.pfs .pfs1.e p{color:var(--po)}.pfs .pfs1.e i{background:var(--po);color:var(--pa)}
+.pfs .pfs1 h4{margin:14px 0 6px;font-size:17px;line-height:1.2;color:var(--pi)}.pfs .pfs1 p{margin:0;font-size:14px;color:var(--pm);line-height:1.45}
+.pfs .pfalt{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.pfs .pfal{display:flex;gap:14px;align-items:flex-start;padding:18px 22px;border-radius:18px;border:1.5px dashed var(--pl);background:transparent}
+.pfs .pfal b{display:block;color:var(--pi);font-size:15px}.pfs .pfal span{color:var(--pm);font-size:14px}.pfs .pfal::before{content:"\21B3";flex:none;font:800 22px/1 sans-serif;color:var(--pa)}
+@media(max-width:1000px){.pfs .pff{grid-template-columns:repeat(2,minmax(0,1fr))}.pfs .pfs1:not(:nth-child(4n)):not(:last-child)::after{display:none}.pfs .pfs1:nth-child(odd):not(:last-child)::after{display:block}.pfs .pfcs{grid-template-columns:1fr}}
+@media(max-width:640px){.pfs .pff{grid-template-columns:1fr;gap:30px}.pfs .pfs1:not(:last-child)::after{content:"";position:absolute;width:18px;height:18px;background:var(--pa);clip-path:polygon(0 30%,55% 30%,55% 0,100% 50%,55% 100%,55% 70%,0 70%);display:block;right:auto;left:50%;top:auto;bottom:-24px;margin:0 0 0 -9px;transform:rotate(90deg)}.pfs .pfalt{grid-template-columns:1fr}.pfs .pft{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.pfs .pfb{flex:0 0 auto}}
+@media(prefers-reduced-motion:reduce){.pfs *{animation:none!important;transition:none!important}}
+/*/PFCSS*//*DLCSS*/.dl{margin-top:56px;padding:clamp(24px,4vw,52px);border-radius:32px;background:linear-gradient(150deg,#1b2a52,#0a1020);color:#fff;position:relative;overflow:hidden}
+.dl::before{content:"";position:absolute;right:-120px;top:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(45,98,236,.5),transparent 70%)}
+.dlh{position:relative;max-width:720px}.dlh small{font:800 12px var(--body);letter-spacing:.16em;text-transform:uppercase;color:#9db4ff}
+.dlh h3{font-size:clamp(28px,3.6vw,46px);margin:12px 0;color:#fff}.dlh p{color:#c3c8d8;font-size:17px}
+.dlb{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.dk{position:relative;padding:22px;border-radius:22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(4px);transition:transform .3s,background .3s;min-width:0}
+.dk:hover{transform:translateY(-5px);background:rgba(255,255,255,.12)}
+.dk.hot{background:linear-gradient(150deg,#2d62ec,#1d45b8);border-color:transparent}
+.dk .num{position:absolute;right:20px;top:16px;font:800 13px var(--body);letter-spacing:.1em;color:rgba(255,255,255,.4)}
+.dk h4{font-size:19px;margin-top:16px;color:#fff;line-height:1.2}.dk h4 em{font-style:normal;font-size:1.5em;font-weight:800;margin-right:4px}.dk p{color:#c3c8d8;font-size:14.5px;margin-top:6px}.dk.hot p{color:#e0e8ff}
+.gr{height:96px;display:flex;align-items:center}
+.jr svg{width:100%;height:96px}.jr path[stroke="#2d62ec"]{stroke:#9db4ff}.jr g{fill:#0a1020}
+.wf{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-content:center}.wf i{height:36px;border-radius:7px;border:2px dashed rgba(255,255,255,.4);display:block}.wf i:nth-child(2){height:48px}.wf i:nth-child(4){background:rgba(255,255,255,.14)}
+.hf{position:relative;justify-content:center;gap:8px}.mp{width:58px;height:92px;border-radius:12px;background:#fff;padding:8px 6px;display:flex;flex-direction:column;gap:5px;box-shadow:0 12px 24px -10px rgba(0,0,0,.45);transform:rotate(-8deg) translateY(4px)}
+.mp i{display:block;border-radius:3px;background:#f0f0f4;height:12px}.mp i:first-child{height:34px;background:#cfdcff}.mp i:last-child{background:#2d62ec;height:11px}
+.mp.m2{transform:translateY(-6px);z-index:2}.mp.m3{transform:rotate(8deg) translateY(4px)}
+.tr{gap:0;justify-content:space-between;padding:0 4px}.tr .d{flex:1;height:4px;background:rgba(255,255,255,.2);position:relative;display:block}.tr .d::after{content:"";position:absolute;right:-8px;top:-7px;width:18px;height:18px;border-radius:50%;background:#0a1020;border:3px solid rgba(255,255,255,.3);z-index:1}
+.tr .d.on{background:#2d62ec}.tr .d.on::after{background:#2d62ec;border-color:#fff}.tr .d:last-child{flex:0}.tr .d:last-child::after{right:auto;left:-9px}
+.es svg{width:100%;height:80px}
+.ds{gap:10px}.ds b{font:700 46px/1 Roboto;color:#fff;margin-right:6px}.ds i{width:30px;height:30px;border-radius:50%;display:block;border:2px solid rgba(255,255,255,.7)}
+.dlt{position:relative;display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:28px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);color:#c3c8d8;font-size:15px}.dlt b{font:800 28px/1 var(--body);color:#fff;margin-right:6px}
+@media(max-width:900px){.dlb{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.dlb{grid-template-columns:1fr}}
+.dl{font-family:var(--body)}@keyframes dfl{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}@media(prefers-reduced-motion:no-preference){.mp{animation:dfl 4s ease-in-out infinite}.mp.m2{animation-delay:-1.3s}.mp.m3{animation-delay:-2.6s}.dk:hover .gr svg{transform:scale(1.06)}}.gr svg{width:100%;height:96px;transition:transform .4s}
+/*/DLCSS*//*FXCSS*/
+.fxbar{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:#2d62ec;z-index:9999;pointer-events:none}
+.fxtop{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));width:48px;height:48px;border-radius:50%;border:0;background:#2d62ec;color:#ffffff;display:grid;place-items:center;cursor:pointer;z-index:900;box-shadow:0 14px 30px -10px #2d62ec;opacity:0;transform:translateY(16px) scale(.8);pointer-events:none;transition:opacity .3s,transform .3s}
+.fxtop.on{opacity:1;transform:none;pointer-events:auto}.fxtop:hover{transform:translateY(-4px)}.fxtop svg{width:20px;height:20px}
+.btn,.cb,.mc,.xmc{transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,filter .25s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn:active,.cb:active{transform:scale(.96)}
+.cc,.pc,.out,.tool,.stat,.bc,.pfs1,.dk,.pfal,.step{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.cc:hover,.pc:hover,.out:hover,.tool:hover,.bc:hover,.step:hover{transform:translateY(-5px);box-shadow:0 26px 50px -28px #2d62ec}
+.fxt{transform-style:preserve-3d;will-change:transform}
+@media(prefers-reduced-motion:reduce){.fxbar,.fxtop{display:none}}
+/*/FXCSS*/</style>
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta name="author" content="Navin Sharma"><meta property="og:image:alt" content="Emaar AI dashboard UX case study by Navin Sharma"><meta name="twitter:image:alt" content="Emaar AI dashboard UX case study by Navin Sharma">
 <link rel="alternate" hreflang="en" href="https://navinsharma17.github.io/my-portfolio-/emaar/"><link rel="alternate" hreflang="en-IN" href="https://navinsharma17.github.io/my-portfolio-/emaar/"><link rel="alternate" hreflang="en-AE" href="https://navinsharma17.github.io/my-portfolio-/emaar/"><link rel="alternate" hreflang="en-SA" href="https://navinsharma17.github.io/my-portfolio-/emaar/"><link rel="alternate" hreflang="x-default" href="https://navinsharma17.github.io/my-portfolio-/emaar/">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="icon" href="../favicon-48.png" sizes="48x48" type="image/png"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="manifest" href="../site.webmanifest">
@@ -310,7 +383,7 @@ nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowra
 <div class="cc rv"><b>05</b><h4>Built the design system</h4><p>Roboto type, a blue palette and reusable components and data charts that scale across the organisation.</p></div>
 <div class="cc rv"><b>06</b><h4>Designed for every role</h4><p>Distinct experiences for employees, managers, PMOs and leadership, so each sees what matters to them.</p></div>
 </div>
-<div class="deliv rv"><small>What I delivered</small><span>UX flows</span><span>Data architecture</span><span>Wireframes</span><span>High-fidelity screens</span><span>Design system</span><span>Role-based views</span></div>
+<!--DL--><div class="dl rv" id="delivered"><div class="dlh"><small>What I delivered</small><h3>Every workflow, structure and screen you see here, I designed.</h3><p>I designed Emaar AI end to end, from first workflow to final screen, as one calm, connected system.</p></div><div class="dlb"><div class="dk"><div class="gr"><svg viewBox="0 0 240 90" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#9db4ff" stroke-width="3" stroke-dasharray="3 6"><path d="M52 45h38M150 45h38"/></g><rect x="10" y="28" width="42" height="34" rx="9" fill="#fff"/><rect x="90" y="24" width="60" height="42" rx="10" fill="#2d62ec" stroke="#fff" stroke-width="3"/><path d="M110 46l7 7 14-15" stroke="#fff" stroke-width="4"/><rect x="188" y="28" width="42" height="34" rx="9" fill="#fff"/></svg></div><b class="num">01</b><h4>UX flows</h4><p>Mapped how leaders move from data to decisions.</p></div><div class="dk"><div class="gr"><svg viewBox="0 0 240 90" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="96" y="6" width="48" height="22" rx="7" fill="#fff"/><g stroke="#9db4ff" stroke-width="3"><path d="M120 28v14M50 42h140M50 42v12M120 42v12M190 42v12"/></g><rect x="26" y="56" width="48" height="24" rx="7" fill="rgba(255,255,255,.16)" stroke="#fff" stroke-width="3"/><rect x="96" y="56" width="48" height="24" rx="7" fill="#2d62ec" stroke="#fff" stroke-width="3"/><rect x="166" y="56" width="48" height="24" rx="7" fill="rgba(255,255,255,.16)" stroke="#fff" stroke-width="3"/></svg></div><b class="num">02</b><h4>Data architecture</h4><p>A clear structure for rich, connected data.</p></div><div class="dk"><div class="gr wf"><i></i><i></i><i></i><i></i><i></i><i></i></div><b class="num">03</b><h4>Wireframes</h4><p>Structure first, before any style.</p></div><div class="dk hot"><div class="gr hf"><span class="mp"><i></i><i></i><i></i></span><span class="mp m2"><i></i><i></i><i></i></span><span class="mp m3"><i></i><i></i><i></i></span></div><b class="num">04</b><h4>High-fidelity screens</h4><p>Pixel-polished dashboards, charts and profiles.</p></div><div class="dk"><div class="gr ds"><b>Aa</b><i style="background:#2d62ec"></i><i style="background:#101828"></i><i style="background:#e2445b"></i></div><b class="num">05</b><h4>Design system</h4><p>Type, colour and components that scale.</p></div><div class="dk"><div class="gr"><svg viewBox="0 0 240 90" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#fff" stroke-width="3"><circle cx="56" cy="32" r="12" fill="#fff"/><path d="M32 74c0-14 10-22 24-22s24 8 24 22" fill="rgba(255,255,255,.12)"/><circle cx="120" cy="28" r="14" fill="#2d62ec"/><path d="M92 74c0-17 12-26 28-26s28 9 28 26" fill="rgba(255,255,255,.12)"/><circle cx="184" cy="32" r="12" fill="#fff"/><path d="M160 74c0-14 10-22 24-22s24 8 24 22" fill="rgba(255,255,255,.12)"/></g></svg></div><b class="num">06</b><h4>Role-based views</h4><p>Each role sees what matters to them.</p></div></div><div class="dlt"><span><b>6</b> deliverables</span><span><b>3</b> personas</span><span><b>1</b> designer</span></div></div><!--/DL-->
 </div></section>
 
 <section id="challenge" class="dark"><div class="wrap on-dark">
@@ -327,6 +400,14 @@ nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowra
 <div class="callout rv"><small>The problem</small><p>Teams work across disconnected tools, so nobody can see project health, risks and approvals in one place and leaders cannot decide quickly. How might we give everyone one clear, AI-assisted view that is scalable and ready for the whole organisation?</p></div>
 </div></section>
 
+<!--PF-->
+<section id="persona" class="pfs"><div class="pfw"><span class="pfk">Personas</span><h2>Who it is for, and how they use it.</h2><p class="pfl">Pick a person to see the problem they face, what they want, and how Emaar AI helps.</p>
+<div class="pft" role="tablist" aria-label="Personas"><button class="pfb" role="tab" type="button" data-i="0" aria-selected="true"><span class="pfm">L</span><span><b>Layla</b><small>Talent partner</small></span></button><button class="pfb" role="tab" type="button" data-i="1" aria-selected="false"><span class="pfm">O</span><span><b>Omar</b><small>Department head</small></span></button><button class="pfb" role="tab" type="button" data-i="2" aria-selected="false"><span class="pfm">R</span><span><b>Reem</b><small>Senior executive</small></span></button></div><div class="pfd on" role="tabpanel"><div class="pfh"><span class="pfa">L</span><div><small>Persona</small><h3>Layla, talent partner</h3></div><blockquote>"I need to see who is ready for the next role, and why."</blockquote></div><div class="pfcs"><div class="pfc"><h4>The problem</h4><ul><li>Leader data sits in many separate tools</li><li>Scores arrive without any explanation</li><li>Reports take days to put together</li></ul></div><div class="pfc"><h4>Goals</h4><ul><li>See every leader in one place</li><li>Trust the reasoning behind a score</li><li>Share insight with the business quickly</li></ul></div><div class="pfc s"><h4>How Emaar AI helps</h4><ul><li>A centralised dashboard for every leader</li><li>Explainable AI shows why a score was given</li><li>Role-based views and quick exports</li></ul></div></div></div><div class="pfd" role="tabpanel"><div class="pfh"><span class="pfa">O</span><div><small>Persona</small><h3>Omar, department head</h3></div><blockquote>"Show me my team's gaps before the review, not after."</blockquote></div><div class="pfcs"><div class="pfc"><h4>The problem</h4><ul><li>Gaps are found too late, at review time</li><li>Development plans live in spreadsheets</li><li>No clear view of who needs coaching</li></ul></div><div class="pfc"><h4>Goals</h4><ul><li>Spot skill gaps early</li><li>Plan development for each person</li><li>Keep coaching on track</li></ul></div><div class="pfc s"><h4>How Emaar AI helps</h4><ul><li>Profiles highlight strengths and gaps</li><li>Kanban boards track development plans</li><li>Coaching steps stay visible to everyone</li></ul></div></div></div><div class="pfd" role="tabpanel"><div class="pfh"><span class="pfa">R</span><div><small>Persona</small><h3>Reem, senior executive</h3></div><blockquote>"I want the headline on one screen and the detail one click away."</blockquote></div><div class="pfcs"><div class="pfc"><h4>The problem</h4><ul><li>Too much data to read in a short meeting</li><li>Hard to compare teams and positions</li><li>Unsure which numbers to trust</li></ul></div><div class="pfc"><h4>Goals</h4><ul><li>Understand talent health at a glance</li><li>Compare teams and roles quickly</li><li>Make decisions with confidence</li></ul></div><div class="pfc s"><h4>How Emaar AI helps</h4><ul><li>KPI cards give the headline first</li><li>Drill from a number into the people behind it</li><li>Clear charts built for quick reading</li></ul></div></div></div>
+<p class="pfn">Illustrative personas based on the product's target users.</p></div></section>
+<section id="flow" class="pfs" style="padding-top:0"><div class="pfw"><span class="pfk">User flow</span><h2>From first tap to done, step by step.</h2><p class="pfl">The main path through Emaar AI, with the detours that matter along the way.</p>
+<div class="pff"><div class="pfs1"><i>1</i><em>Screen</em><h4>Sign in</h4><p>Role-based access decides what each person sees</p></div><div class="pfs1"><i>2</i><em>Screen</em><h4>Open the dashboard</h4><p>KPIs and charts give the overview</p></div><div class="pfs1"><i>3</i><em>Action</em><h4>Choose a team or position</h4><p>Filter to the group that matters</p></div><div class="pfs1"><i>4</i><em>Screen</em><h4>Open a leader profile</h4><p>Strengths, gaps and history in one view</p></div><div class="pfs1 d"><i>5</i><em>Decision</em><h4>Read the AI insight</h4><p>See the score and the reasons behind it</p></div><div class="pfs1"><i>6</i><em>Action</em><h4>Compare people</h4><p>Side by side against the role</p></div><div class="pfs1"><i>7</i><em>Action</em><h4>Plan development</h4><p>Assign coaching and next steps</p></div><div class="pfs1 e"><i>8</i><em>Done</em><h4>Track and report</h4><p>Follow progress and share results</p></div></div><div class="pfalt"><div class="pfal"><div><b>Need more detail?</b><span>Drill from any KPI into the people behind it.</span></div></div><div class="pfal"><div><b>Different role?</b><span>Each role gets its own focused view of the same data.</span></div></div></div></div></section>
+<script>(function(){var s=document.getElementById('persona');if(!s)return;var b=s.querySelectorAll('.pfb'),d=s.querySelectorAll('.pfd');b.forEach(function(x,i){x.addEventListener('click',function(){b.forEach(function(y,j){y.setAttribute('aria-selected',j===i);d[j].classList.toggle('on',j===i)})})})})();</script>
+<!--/PF-->
 <section id="process"><div class="wrap">
 <span class="kick">Process</span>
 <h2>From scattered workflows to a clear structure.</h2>
@@ -439,5 +520,14 @@ function spy(){var cur=-1;S.forEach(function(s,i){if(s&&s.getBoundingClientRect(
 addEventListener('scroll',spy,{passive:true});spy();
 })();
 </script>
-</body>
+<!--FXJS--><div class="fxbar" id="fxbar" aria-hidden="true"></div><button class="fxtop" id="fxtop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>(function(){var R=matchMedia('(prefers-reduced-motion:reduce)').matches,bar=document.getElementById('fxbar'),top=document.getElementById('fxtop');
+function sc(){var h=document.documentElement,m=h.scrollHeight-innerHeight,p=m>0?scrollY/m:0;bar.style.transform='scaleX('+p+')';top.classList.toggle('on',scrollY>700)}
+addEventListener('scroll',sc,{passive:true});sc();top.addEventListener('click',function(){scrollTo({top:0,behavior:R?'auto':'smooth'})});
+if(R)return;
+document.querySelectorAll('.rv').forEach(function(e){var p=e.parentElement,i=[].filter.call(p.children,function(c){return c.classList.contains('rv')}).indexOf(e);if(i>0&&i<8)e.style.transitionDelay=(i*70)+'ms'});
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;io.unobserve(en.target);var el=en.target,t=el.textContent.trim(),m=t.match(/^(\+?)(\d+(?:\.\d+)?)(.*)$/);if(!m)return;var to=parseFloat(m[2]),dec=(m[2].split('.')[1]||'').length,t0=performance.now(),d=1100;(function f(n){var k=Math.min(1,(n-t0)/d),v=to*(1-Math.pow(1-k,3));el.textContent=m[1]+v.toFixed(dec)+m[3];if(k<1)requestAnimationFrame(f)})(t0)})},{threshold:.6});
+document.querySelectorAll('.stat b,.dlt b,.hchip b,.stats b').forEach(function(e){io.observe(e)});
+if(matchMedia('(hover:hover)').matches){document.querySelectorAll('.scr img,.stage2 figure .ph,.bento .bc,.dk,.shot img').forEach(function(e){e.classList.add('fxt');e.addEventListener('pointermove',function(ev){var r=e.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;e.style.transform='perspective(800px) rotateY('+(x*8).toFixed(2)+'deg) rotateX('+(-y*8).toFixed(2)+'deg) translateY(-4px)'});e.addEventListener('pointerleave',function(){e.style.transform=''})})}
+})();</script><!--/FXJS--></body>
 </html>
