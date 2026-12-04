@@ -107,11 +107,20 @@ body{font-size:16px}.facts small,.card .n,.kick,.pill,.ph span,.stat span,.src,.
 .next{flex-direction:column;align-items:flex-start}.btn{width:100%;justify-content:center}
 }
 </style>
-</head>
+<style>
+/* visible back button on phones and tablets */
+.mback{display:none}
+@media(max-width:900px){
+nav .wrap>a.mback{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:none;min-height:44px;padding:0 14px;margin-right:10px;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(255,255,255,.06);color:#fff;font:600 14px/1 Inter,system-ui,sans-serif;text-decoration:none;white-space:nowrap}
+nav>.wrap,nav .wrap{overflow:visible!important;position:relative}
+nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
+@media(max-width:360px){nav .wrap>a.mback{padding:0 11px;margin-right:6px}}
+</style></head>
 <body>
 <nav aria-label="Site and case study">
 <div class="gbar"><div class="wrap"><a class="back" href="../">&larr; Home</a><span class="gl"><a href="../#work">Case studies</a><a href="../#about">About</a><a href="../#experience">Experience</a><a href="../#contact">Contact</a></span></div></div>
-<div class="wrap"><b>Simba Card</b><a href="#overview">Overview</a><a href="#challenge">Problem</a><a href="#process">Process</a><a href="#solution">Solution</a><a href="#screens">Screens</a><a href="#results">Results</a><a href="#conclusion">Conclusion</a>
+<div class="wrap"><a class="mback" href="../" aria-label="Back to portfolio home">&larr; Home</a><b>Simba Card</b><a href="#overview">Overview</a><a href="#challenge">Problem</a><a href="#process">Process</a><a href="#solution">Solution</a><a href="#screens">Screens</a><a href="#results">Results</a><a href="#conclusion">Conclusion</a>
 <button class="nbt" id="nbt" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button>
 <div class="mnav" id="mnav"><a class="home" href="../">&larr; Back to portfolio home</a><h6>This case study</h6><a href="#overview">Overview</a><a href="#challenge">Problem</a><a href="#process">Process</a><a href="#solution">Solution</a><a href="#screens">Screens</a><a href="#results">Results</a><a href="#conclusion">Conclusion</a><h6>Portfolio</h6><a href="../#work">Case studies</a><a href="../#about">About</a><a href="../#experience">Experience</a><a href="../#contact">Contact</a></div>
 </div></nav>

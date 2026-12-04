@@ -22,6 +22,15 @@ nav .wrap>b{margin-right:auto}
 .mnav h6{margin:18px 0 2px;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--g1)}
 .mnav a.home{color:#fff;background:var(--grad);border-radius:12px;padding:13px 16px;margin-top:10px;border:0;text-align:center}
 }
+</style><style>
+/* visible back button on phones and tablets */
+.mback{display:none}
+@media(max-width:900px){
+nav .wrap>a.mback{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:none;min-height:44px;padding:0 14px;margin-right:10px;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(255,255,255,.06);color:#fff;font:600 14px/1 Inter,system-ui,sans-serif;text-decoration:none;white-space:nowrap}
+nav>.wrap,nav .wrap{overflow:visible!important;position:relative}
+nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
+@media(max-width:360px){nav .wrap>a.mback{padding:0 11px;margin-right:6px}}
 </style></head><body>
 
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -656,7 +665,7 @@ section:has(.close){padding-bottom:0}
 @media(max-width:700px){.hero h1{font-size:clamp(30px,9vw,44px)}}
 </style>
 
-<nav aria-label="Site and case study"><div class="gbar"><div class="wrap"><a class="back" href="../" aria-label="Back to portfolio home">&larr; Home</a><span class="gl"><a href="../#work">Case studies</a><a href="../#about">About</a><a href="../#experience">Experience</a><a href="../#tools">Toolkit</a><a href="../#contact">Contact</a></span></div></div><div class="wrap"><b><img src="img/mark.svg" alt="" width="16" height="30">Kuick Studio</b>
+<nav aria-label="Site and case study"><div class="gbar"><div class="wrap"><a class="back" href="../" aria-label="Back to portfolio home">&larr; Home</a><span class="gl"><a href="../#work">Case studies</a><a href="../#about">About</a><a href="../#experience">Experience</a><a href="../#tools">Toolkit</a><a href="../#contact">Contact</a></span></div></div><div class="wrap"><a class="mback" href="../" aria-label="Back to portfolio home">&larr; Home</a><b><img src="img/mark.svg" alt="" width="16" height="30">Kuick Studio</b>
 <a href="#overview">Overview</a><a href="#role">Role</a><a href="#problem">Problem</a><a href="#persona">Users</a><a href="#flow">Flow</a><a href="#ia">Structure</a><a href="#lowfi">Wireframes</a><a href="#system">System</a><a href="#tools">Tools</a><a href="#final">Screens</a><a href="#compare">Compare</a><a href="#results">Results</a><a href="#faq">Decisions</a><button class="nbt" id="nbt" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button><div class="mnav" id="mnav"><a class="home" href="../">&larr; Back to portfolio home</a><h6>This case study</h6><a href="#overview">Overview</a><a href="#role">Role</a><a href="#problem">Problem</a><a href="#persona">Users</a><a href="#flow">Flow</a><a href="#ia">Structure</a><a href="#lowfi">Wireframes</a><a href="#system">System</a><a href="#tools">Tools</a><a href="#final">Screens</a><a href="#compare">Compare</a><a href="#results">Results</a><a href="#faq">Decisions</a><h6>Portfolio</h6><a href="../#work">Case studies</a><a href="../#about">About</a><a href="../#experience">Experience</a><a href="../#tools">Toolkit</a><a href="../#contact">Contact</a></div></div></nav>
 
 <header class="hero" id="hero"><div class="wrap">
