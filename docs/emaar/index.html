@@ -108,6 +108,23 @@ body{font-size:16px}.facts small,.card .n,.kick,.pill,.ph span,.stat span,.src,.
 .facts,.stats{grid-template-columns:1fr}
 .next{flex-direction:column;align-items:flex-start}.btn{width:100%;justify-content:center}
 }
+
+.roles{display:grid;grid-template-columns:repeat(4,1fr);margin-top:44px;border-top:1px solid var(--line)}
+.roles div{padding:26px 22px 8px 0}.roles div+div{padding-left:22px;border-left:1px solid var(--line)}
+.roles em{font:500 12px var(--mono);color:var(--gold);font-style:normal;letter-spacing:.12em}
+.roles h4{font:600 26px var(--disp);margin:12px 0 8px}.roles p{color:var(--mute);font-size:15px;margin:0}
+.fid{display:grid;gap:36px;margin-top:44px}
+.fid figure{margin:0}.fid .tag{display:flex;gap:12px;align-items:baseline;margin-bottom:14px}
+.fid .tag b{font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}.fid .tag span{color:var(--mute);font-size:15px}
+.fid img,.shot img{background:#fff}
+.style{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,64px);align-items:center;margin-top:44px}
+.style ul{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:14px}.style li{padding-top:14px;border-top:1px solid var(--line);color:var(--mute);font-size:15px}.style li b{display:block;color:var(--fg);font-weight:600;margin-bottom:2px}
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.tool{display:flex;flex-direction:column;gap:16px;padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.tool .tl svg{width:56px;height:56px;display:block}.tool b{display:block;font:600 24px var(--disp)}.tool small{display:block;color:var(--mute);font-size:14px;margin-top:4px;line-height:1.5}
+.gal .tallimg{aspect-ratio:auto}
+@media(max-width:900px){.roles{grid-template-columns:1fr 1fr}.roles div:nth-child(3){padding-left:0;border-left:0}.tools{grid-template-columns:1fr 1fr}.style{grid-template-columns:1fr}}
+@media(max-width:560px){.roles{grid-template-columns:1fr}.roles div,.roles div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}.roles div:first-child{border-top:0}.tools{grid-template-columns:1fr}.roles em,.fid .tag b{font-size:13px}.fid .tag{flex-direction:column;gap:2px}}
 </style>
 <style>
 /* visible back button on phones and tablets */
@@ -127,9 +144,9 @@ nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowra
 <nav aria-label="Site and case study">
 <div class="gbar"><div class="wrap"><a class="back" href="../">&larr; Home</a><span class="gl"><a href="../#work">Case studies</a><a href="../#about">About</a><a href="../#experience">Experience</a><a href="../#contact">Contact</a></span></div></div>
 <div class="wrap"><a class="mback" href="../" aria-label="Back to portfolio home">&larr; Home</a><b>Emaar</b>
-<a href="#overview">Overview</a><a href="#challenge">Problem</a><a href="#process">Process</a><a href="#solution">Solution</a><a href="#screens">Screens</a><a href="#results">Results</a><a href="#conclusion">Conclusion</a>
+<a href="#overview">Overview</a><a href="#role">Role</a><a href="#challenge">Problem</a><a href="#process">Process</a><a href="#fidelity">Wireframes</a><a href="#style">Style</a><a href="#solution">Solution</a><a href="#screens">Screens</a><a href="#tools">Tools</a><a href="#results">Results</a><a href="#conclusion">Conclusion</a>
 <button class="nbt" id="nbt" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button>
-<div class="mnav" id="mnav"><a class="home" href="../">&larr; Back to portfolio home</a><h6>This case study</h6><a href="#overview">Overview</a><a href="#challenge">Problem</a><a href="#process">Process</a><a href="#solution">Solution</a><a href="#screens">Screens</a><a href="#results">Results</a><a href="#conclusion">Conclusion</a><h6>Portfolio</h6><a href="../#work">Case studies</a><a href="../#about">About</a><a href="../#experience">Experience</a><a href="../#contact">Contact</a></div>
+<div class="mnav" id="mnav"><a class="home" href="../">&larr; Back to portfolio home</a><h6>This case study</h6><a href="#overview">Overview</a><a href="#role">Role</a><a href="#challenge">Problem</a><a href="#process">Process</a><a href="#fidelity">Wireframes</a><a href="#style">Style</a><a href="#solution">Solution</a><a href="#screens">Screens</a><a href="#tools">Tools</a><a href="#results">Results</a><a href="#conclusion">Conclusion</a><h6>Portfolio</h6><a href="../#work">Case studies</a><a href="../#about">About</a><a href="../#experience">Experience</a><a href="../#contact">Contact</a></div>
 </div></nav>
 
 <header class="hero" id="overview"><div class="wrap">
@@ -146,10 +163,23 @@ nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowra
 </div></header>
 
 <section id="hero-shot" style="padding-top:0"><div class="wrap">
-<figure class="shot rv"><div class="ph"><div><span>Screen 01 &middot; hero</span><b>Portfolio overview dashboard</b></div></div></figure>
+<figure class="shot rv"><img src="img/dash.webp" alt="Emaar AI dashboard: KPI cards, project status chart, budget insight, recent projects, pending approvals and milestones" width="2000" height="1076" fetchpriority="high"></figure>
 </div></section>
 
-<section id="challenge" class="band"><div class="wrap">
+
+<section id="role" class="band"><div class="wrap">
+<span class="kick">My role</span>
+<h2>Product designer, from first flow to final screen.</h2>
+<p class="lead">I designed the Emaar dashboard from scratch: I studied how project teams, the PMO and leadership work, turned that into structure, and carried it through wireframes, high-fidelity screens and a reusable design system.</p>
+<div class="roles">
+<div class="rv"><em>01</em><h4>Structure</h4><p>Workflows mapped into UX flows, a data architecture and a clear visual hierarchy.</p></div>
+<div class="rv"><em>02</em><h4>Wireframes</h4><p>Low-fidelity layouts for the dashboard, project views, approvals and profile.</p></div>
+<div class="rv"><em>03</em><h4>High fidelity</h4><p>Final interface with charts, boards, timelines and request flows for every role.</p></div>
+<div class="rv"><em>04</em><h4>Design system</h4><p>Typography, colour and reusable components that scale across the organisation.</p></div>
+</div>
+</div></section>
+
+<section id="challenge"><div class="wrap">
 <span class="kick">Problem statement</span>
 <h2>Many tools, no single view.</h2>
 <p class="lead">Emaar needed one platform that brought together project visibility, workflow clarity and AI-powered decision support, and it had to be designed from the ground up.</p>
@@ -163,17 +193,36 @@ nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowra
 <div class="callout rv"><small>The problem</small>Teams work across disconnected tools, so nobody can see project health, risks and approvals in one place and leaders cannot decide quickly. How might we give everyone one clear, AI-assisted view that is scalable and ready for the whole organisation?</div>
 </div></section>
 
-<section id="process"><div class="wrap">
+<section id="process" class="band"><div class="wrap">
 <span class="kick">Process</span>
 <h2>From scattered workflows to a clear structure.</h2>
 <div class="steps">
 <div class="card rv"><span class="n">STEP 01</span><h3>Define</h3><p>We analysed workflows across Emaar's project teams, PMO and leadership to map goals, challenges and information gaps. Those insights became structured UX flows, a data architecture and a visual hierarchy, the foundation for the dashboard.</p></div>
 <div class="card rv"><span class="n">STEP 02</span><h3>Ideate</h3><p>With the problem defined, we generated solutions and iterated on screens, moving from structure to concrete dashboard layouts for each role.</p></div>
 </div>
-<div class="gal"><figure class="shot rv"><div class="ph"><div><span>Screen 02 &middot; define</span><b>Flows and structure</b></div></div></figure><figure class="shot rv"><div class="ph"><div><span>Screen 03 &middot; ideate</span><b>Early screen iterations</b></div></div></figure></div>
 </div></section>
 
-<section id="solution" class="band"><div class="wrap">
+
+<section id="fidelity"><div class="wrap">
+<span class="kick">Low to high fidelity</span>
+<h2>From grey boxes to a finished interface.</h2>
+<p class="lead">We started with structure only, no colour and no decoration, to agree the layout of every screen before any visual design.</p>
+<div class="fid">
+<figure class="rv"><div class="tag"><b>01 &middot; Low fidelity</b><span>Wireframes for dashboard, Gantt, list, board and profile screens</span></div><div class="shot"><img src="img/lowfi.webp" alt="Low fidelity wireframes of the Emaar dashboard, Gantt, project list, to-do board and user profile" width="1545" height="873" loading="lazy"></div></figure>
+<figure class="rv"><div class="tag"><b>02 &middot; High fidelity</b><span>The same structure with colour, type, charts and status states</span></div><div class="shot"><img src="img/hifi.webp" alt="High fidelity Emaar screens: dashboard, Gantt, project list, Kanban board and user profile" width="2000" height="1508" loading="lazy"></div></figure>
+</div>
+</div></section>
+
+<section id="style" class="band"><div class="wrap">
+<span class="kick">Style guide</span>
+<h2>One calm, confident visual language.</h2>
+<div class="style">
+<div><p class="lead" style="margin-top:0">A single blue anchors navigation and primary actions on a soft grey surface, so dense data stays easy to scan.</p><ul><li><b>Typography</b>Roboto throughout, with clear weight changes for titles, labels and data.</li><li><b>Primary colour</b>A strong blue with a light grey-blue surface.</li><li><b>Secondary colour</b>Neutral greys, black and white, plus red for risk and warning states.</li></ul></div>
+<figure class="shot rv"><img src="img/style.webp" alt="Emaar style guide showing the Roboto typeface, primary blue and light grey colours, and secondary grey, black, red and white" width="2000" height="1120" loading="lazy"></figure>
+</div>
+</div></section>
+
+<section id="solution"><div class="wrap">
 <span class="kick">The solution</span>
 <h2>A centralised, intelligent dashboard.</h2>
 <p class="lead">One experience that connects people, processes and portfolios.</p>
@@ -187,17 +236,23 @@ nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowra
 </div>
 </div></section>
 
-<section id="screens"><div class="wrap">
+<section id="screens" class="band"><div class="wrap">
 <span class="kick">Final screens</span>
 <h2>The product, screen by screen.</h2>
 <div class="gal">
-<figure class="shot full rv"><div class="ph"><div><span>Screen 04</span><b>Portfolio and project monitoring</b></div></div></figure>
-<figure class="shot rv"><div class="ph"><div><span>Screen 05</span><b>Task board and approvals</b></div></div></figure>
-<figure class="shot rv"><div class="ph"><div><span>Screen 06</span><b>Timeline and resource view</b></div></div></figure>
-<figure class="shot full rv"><div class="ph"><div><span>Screen 07</span><b>Risk, workload and ROI forecasts</b></div></div></figure>
-<figure class="shot rv"><div class="ph tall"><div><span>Screen 08</span><b>Role view: employee and manager</b></div></div></figure>
-<figure class="shot rv"><div class="ph tall"><div><span>Screen 09</span><b>Role view: PMO and leadership</b></div></div></figure>
+<figure class="shot full rv"><img src="img/flows.webp" alt="Emaar calendar view, Gantt timeline, approver step of a request and request type picker" width="2000" height="1384" loading="lazy"></figure>
+<figure class="shot rv"><img src="img/kanban.webp" alt="Emaar Kanban board with a customised view panel for choosing columns" width="1194" height="1484" loading="lazy"></figure>
+<div class="card rv" style="display:flex;flex-direction:column;justify-content:center"><span class="n">WHAT YOU SEE</span><h3>Every view, one system</h3><p>Calendar, Gantt, list, workload and Kanban views share the same tabs, filters and status colours, so people learn it once.</p><p>A customised view panel lets each person choose the columns that matter to their role.</p><p>Request flows guide approvers step by step, from information to attachments to sign-off.</p></div>
 </div>
+</div></section>
+
+
+
+<section id="tools"><div class="wrap">
+<span class="kick">Tools used</span>
+<h2>What I used to build it.</h2>
+<p class="lead">The toolkit behind the Emaar dashboard, from mapping workflows to the final screens.</p>
+<div class="tools"><div class="tool rv"><span class="tl"><svg viewBox="0 0 92 92" style="width:44px;height:44px"><rect width="92" height="92" rx="26" fill="#1e1e1e"/><g transform="translate(31.7 24.6) scale(.75)"><path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" fill="#1ABCFE"/><path d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z" fill="#0ACF83"/><path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z" fill="#FF7262"/><path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" fill="#F24E1E"/><path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" fill="#A259FF"/></g><rect width="92" height="92" rx="26" fill="#ffffff10"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></svg></span><div><b>Figma</b><small>Wireframes, UI screens, components and the design system.</small></div></div><div class="tool rv"><span class="tl"><svg viewBox="0 0 92 92" style="width:44px;height:44px"><clipPath id="cLIllustrator"><rect width="92" height="92" rx="26"/></clipPath><g clip-path="url(#cLIllustrator)"><rect width="92" height="92" fill="#FF9A00"/><path transform="scale(3.8333)" d="M10.53 10.73c-.1-.31-.19-.61-.29-.92-.1-.31-.19-.6-.27-.89-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29-.15.48-.3.98-.46 1.48-.14.51-.29.98-.44 1.4h2.54c-.06-.211-.14-.46-.23-.721-.09-.269-.18-.559-.27-.859zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zM14.7 16.83h-2.091c-.069.01-.139-.04-.159-.11l-.82-2.38H7.91l-.76 2.35c-.02.09-.1.15-.19.141H5.08c-.11 0-.14-.061-.11-.18L8.19 7.38c.03-.1.06-.21.1-.33.04-.21.06-.43.06-.65-.01-.05.03-.1.08-.11h2.59c.08 0 .12.03.13.08l3.65 10.3c.03.109 0 .16-.1.16zm3.4-.15c0 .11-.039.16-.129.16H16.01c-.1 0-.15-.061-.15-.16v-7.7c0-.1.041-.14.131-.14h1.98c.09 0 .129.05.129.14v7.7zm-.209-9.03c-.231.24-.571.37-.911.35-.33.01-.65-.12-.891-.35-.23-.25-.35-.58-.34-.92-.01-.34.12-.66.359-.89.242-.23.562-.35.892-.35.391 0 .689.12.91.35.22.24.34.56.33.89.01.34-.11.67-.349.92z" fill="#330000"/></g><rect width="92" height="92" rx="26" fill="#ffffff10"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></svg></span><div><b>Illustrator</b><small>Illustrations for the KPI cards and empty states.</small></div></div><div class="tool rv"><span class="tl"><svg viewBox="0 0 92 92" style="width:44px;height:44px"><clipPath id="cLPhotoshop"><rect width="92" height="92" rx="26"/></clipPath><g clip-path="url(#cLPhotoshop)"><rect width="92" height="92" fill="#31A8FF"/><path transform="scale(3.8333)" d="M9.85 8.42c-.37-.15-.77-.21-1.18-.2-.26 0-.49 0-.68.01-.2-.01-.34 0-.41.01v3.36c.14.01.27.02.39.02h.53c.39 0 .78-.06 1.15-.18.32-.09.6-.28.82-.53.21-.25.31-.59.31-1.03.01-.31-.07-.62-.23-.89-.17-.26-.41-.46-.7-.57zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.899c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.391 11.65c-.399.56-.959.98-1.609 1.22-.68.25-1.43.34-2.25.34-.24 0-.4 0-.5-.01s-.24-.01-.43-.01v3.209c.01.07-.04.131-.11.141H5.52c-.08 0-.12-.041-.12-.131V6.42c0-.07.03-.11.1-.11.17 0 .33 0 .56-.01.24-.01.49-.01.76-.02s.56-.01.87-.02c.31-.01.61-.01.91-.01.82 0 1.5.1 2.06.31.5.17.96.45 1.34.82.32.32.57.71.73 1.14.149.42.229.85.229 1.3.001.86-.199 1.57-.6 2.13zm7.091 3.89c-.28.4-.671.709-1.12.891-.49.209-1.09.318-1.811.318-.459 0-.91-.039-1.359-.129-.35-.061-.7-.17-1.02-.32-.07-.039-.121-.109-.111-.189v-1.74c0-.029.011-.07.041-.09.029-.02.06-.01.09.01.39.23.8.391 1.24.49.379.1.779.15 1.18.15.38 0 .65-.051.83-.141.16-.07.27-.24.27-.42 0-.141-.08-.27-.24-.4-.16-.129-.489-.279-.979-.471-.51-.18-.979-.42-1.42-.719-.31-.221-.569-.51-.761-.85-.159-.32-.239-.67-.229-1.021 0-.43.12-.84.341-1.21.25-.4.619-.72 1.049-.92.469-.239 1.059-.349 1.769-.349.41 0 .83.03 1.24.09.3.04.59.12.86.23.039.01.08.05.1.09.01.04.02.08.02.12v1.63c0 .04-.02.08-.05.1-.09.02-.14.02-.18 0-.3-.16-.62-.27-.96-.34-.37-.08-.74-.13-1.12-.13-.2-.01-.41.02-.601.07-.129.03-.24.1-.31.2-.05.08-.08.18-.08.27s.04.18.101.26c.09.11.209.2.34.27.229.12.47.23.709.33.541.18 1.061.43 1.541.73.33.209.6.49.789.83.16.318.24.67.23 1.029.011.471-.129.94-.389 1.331z" fill="#001E36"/></g><rect width="92" height="92" rx="26" fill="#ffffff10"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></svg></span><div><b>Photoshop</b><small>Image clean-up and presentation mockups.</small></div></div><div class="tool rv"><span class="tl"><svg viewBox="0 0 92 92" style="width:44px;height:44px"><rect width="92" height="92" rx="26" fill="#FFD02F"/><path transform="translate(18.4 18.4) scale(2.3)" d="M17.392 0H13.9L17 4.808 10.444 0H6.949l3.102 6.3L3.494 0H0l3.05 8.131L0 24h3.494L10.05 6.985 6.949 24h3.494L17 5.494 13.899 24h3.493L24 3.672 17.392 0z" fill="#050038"/><rect width="92" height="92" rx="26" fill="#ffffff10"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></svg></span><div><b>Miro</b><small>Mapping workflows, flows and information structure.</small></div></div></div>
 </div></section>
 
 <section id="results" class="band"><div class="wrap">
@@ -226,7 +281,7 @@ nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowra
 
 <footer class="ftr"><div class="wrap">
 <div><div class="fb">Emaar</div><p>A UI/UX case study of an AI-enabled corporate dashboard. Designed by Navin Sharma.</p></div>
-<div><h5>Case study</h5><ul><li><a href="#overview">Overview</a></li><li><a href="#challenge">Problem</a></li><li><a href="#solution">Solution</a></li><li><a href="#screens">Screens</a></li><li><a href="#results">Results</a></li><li><a href="../">&larr; Portfolio home</a></li></ul></div>
+<div><h5>Case study</h5><ul><li><a href="#overview">Overview</a></li><li><a href="#challenge">Problem</a></li><li><a href="#role">Role</a></li><li><a href="#solution">Solution</a></li><li><a href="#screens">Screens</a></li><li><a href="#tools">Tools</a></li><li><a href="#results">Results</a></li><li><a href="../">&larr; Portfolio home</a></li></ul></div>
 <div><h5>Contact</h5><ul><li><a href="mailto:navinrock2011@gmail.com" target="_blank" rel="noopener">navinrock2011@gmail.com</a></li><li><a href="https://www.linkedin.com/in/navin-sharma-uiuxdesigner/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://wa.me/966570345744" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
 <div class="fbot"><span>&copy; Navin Sharma &middot; Senior UX/UI Designer</span><span>Emaar case study</span></div>
 </div></footer>
