@@ -27,6 +27,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap">
 <style>
 :root{--blue:#2d62ec;--blue2:#1d45b8;--navy:#0a0a0a;--ink:#101828;--mute:#5b6577;--bg:#f1f5f8;--card:#fff;--line:#dfe5ee;--red:#e2445b;--green:#18b26b;--body:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;--r:20px}
@@ -51,7 +53,7 @@ nav a{font-size:13.5px;color:var(--mute);text-decoration:none;padding:7px 12px;b
 .gbar a{color:#b9c4dd}.gbar a:hover{color:#fff}
 nav>.wrap>a:hover,nav>.wrap>a.on{color:var(--blue);background:#e8efff}
 nav a.back{border:1px solid rgba(255,255,255,.25);color:#fff;font-weight:600;margin-right:12px}nav a.back:hover{background:rgba(255,255,255,.1)}
-nav b{font:900 22px var(--body);letter-spacing:.18em;text-transform:uppercase;margin-right:auto;padding-right:14px;color:var(--blue)}
+nav b.lg{display:flex;align-items:center;padding-right:14px}nav b.lg img{height:24px;width:auto}nav b{font:900 22px var(--body);letter-spacing:.18em;text-transform:uppercase;margin-right:auto;padding-right:14px;color:var(--blue)}
 .nbt,.mnav{display:none}
 /* hero */
 .hero{position:relative;background:radial-gradient(900px 420px at 50% -80px,#2d62ec33,transparent 70%),radial-gradient(600px 300px at 90% 30%,#2d62ec14,transparent 70%),var(--bg);padding-top:clamp(48px,7vw,96px);padding-bottom:88px;text-align:center;overflow:hidden}
@@ -183,7 +185,7 @@ nav b{font:900 22px var(--body);letter-spacing:.18em;text-transform:uppercase;ma
 .next h3{font-size:clamp(30px,4vw,48px);margin-top:8px}
 .ftr{background:var(--navy);color:#fff;padding:48px 0 30px}
 .ftr .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px 48px}
-.ftr .fb{font:900 26px var(--body);letter-spacing:.18em;text-transform:uppercase;color:#fff}.ftr .fb::after{content:"";display:block;width:44px;height:4px;border-radius:4px;background:var(--blue);margin-top:12px}.ftr ul.two{grid-template-columns:1fr 1fr;gap:10px 24px}
+.ftr .fb img{height:34px;width:auto}.ftr .fb::after{content:"";display:block;width:44px;height:4px;border-radius:4px;background:var(--blue);margin-top:12px}.ftr ul.two{grid-template-columns:1fr 1fr;gap:10px 24px}
 .ftr p{color:#b9c4dd;font-size:15px;margin:12px 0 0;max-width:36ch}
 .ftr h5{margin:0 0 12px;font:700 12px var(--body);letter-spacing:.14em;text-transform:uppercase;color:#8fb0ff}
 .ftr ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.ftr li a{color:#b9c4dd;text-decoration:none;font-size:15px}.ftr li a:hover{color:#fff}
@@ -234,7 +236,7 @@ nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowra
 <body>
 <nav aria-label="Site and case study">
 <div class="gbar"><div class="wrap"><a class="back" href="../">&larr; Home</a><span class="gl"><a href="../#work">Case studies</a><a href="../#about">About</a><a href="../#experience">Experience</a><a href="../#contact">Contact</a></span></div></div>
-<div class="wrap"><a class="mback" href="../" aria-label="Back to portfolio home">&larr; Home</a><b>Emaar</b>
+<div class="wrap"><a class="mback" href="../" aria-label="Back to portfolio home">&larr; Home</a><b class="lg"><img src="img/logo-blue.png" alt="Emaar" width="800" height="159"></b>
 <a href="#overview">Overview</a><a href="#role">Role</a><a href="#challenge">Problem</a><a href="#process">Process</a><a href="#fidelity">Low fi</a><a href="#highfi">High fi</a><a href="#style">Style</a><a href="#solution">Solution</a><a href="#screens">Screens</a><a href="#tools">Tools</a><a href="#results">Results</a><a href="#conclusion">Conclusion</a>
 <button class="nbt" id="nbt" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button>
 <div class="mnav" id="mnav"><a class="home" href="../">&larr; Back to portfolio home</a><h6>This case study</h6><a href="#overview">Overview</a><a href="#role">Role</a><a href="#challenge">Problem</a><a href="#process">Process</a><a href="#fidelity">Low fi</a><a href="#highfi">High fi</a><a href="#style">Style</a><a href="#solution">Solution</a><a href="#screens">Screens</a><a href="#tools">Tools</a><a href="#results">Results</a><a href="#conclusion">Conclusion</a><h6>Portfolio</h6><a href="../#work">Case studies</a><a href="../#about">About</a><a href="../#experience">Experience</a><a href="../#contact">Contact</a></div>
@@ -255,7 +257,7 @@ nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowra
 
 <section style="padding-block:0;background:var(--bg)"><div class="wrap">
 <div class="facts rv">
-<div><small>Client</small><b>Emaar</b></div>
+<div><small>Client</small><b class="lg"><img src="img/logo-blue.png" alt="Emaar" width="800" height="159"></b></div>
 <div><small>My role</small><b>Product designer, UI/UX</b></div>
 <div><small>Timeline</small><b>4 months</b></div>
 <div><small>Platform</small><b>Web dashboard</b></div>
@@ -386,7 +388,7 @@ nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowra
 </div></section>
 
 <footer class="ftr"><div class="wrap">
-<div><div class="fb">Emaar</div><p>A UI/UX case study of an AI-enabled corporate dashboard. Designed by Navin Sharma.</p></div>
+<div><div class="fb"><img src="img/logo-white.png" alt="Emaar" width="800" height="159"></div><p>A UI/UX case study of an AI-enabled corporate dashboard. Designed by Navin Sharma.</p></div>
 <div><h5>Case study</h5><ul class="two"><li><a href="#overview">Overview</a></li><li><a href="#challenge">Problem</a></li><li><a href="#role">Role</a></li><li><a href="#solution">Solution</a></li><li><a href="#screens">Screens</a></li><li><a href="#tools">Tools</a></li><li><a href="#results">Results</a></li><li><a href="../">&larr; Portfolio home</a></li></ul></div>
 <div><h5>Contact</h5><ul><li><a href="mailto:navinrock2011@gmail.com" target="_blank" rel="noopener">navinrock2011@gmail.com</a></li><li><a href="https://www.linkedin.com/in/navin-sharma-uiuxdesigner/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://wa.me/966570345744" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
 <div class="fbot"><span>&copy; Navin Sharma &middot; Senior UX/UI Designer</span><span>Emaar case study</span></div>
