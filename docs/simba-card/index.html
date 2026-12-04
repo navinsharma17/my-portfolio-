@@ -14,8 +14,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Nunito:wght@400;600;700;800&family=Manrope:wght@700;800&family=Roboto:wght@500;700;900&display=swap">
 <style>
+
 :root{color-scheme:dark;--gold:#b8871c;--gold2:#d9a933;--goldL:#e8c466;--bg:#100e0a;--bg2:#17140e;--card:#1d1a13;--ink:#f6f1e6;--mute:#a9a393;--line:#2c271c;--black:#02030a;--coral:#fc6867;--head:Lora,Georgia,"Times New Roman",serif;--body:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;--r:22px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:110px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
@@ -124,23 +126,6 @@ nav b.lg{display:flex;align-items:center;margin-right:auto;padding-right:14px}na
 .ftr ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.ftr ul.two{grid-template-columns:1fr 1fr;gap:10px 24px}.ftr li a{color:var(--mute);text-decoration:none;font-size:15px}.ftr li a:hover{color:var(--ink)}
 .fbot{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:20px;color:var(--mute);font-size:14px}
 
-.more h3.mh{font-size:clamp(28px,3.6vw,44px);margin:56px 0 8px}.more>p{color:var(--mute);margin:0 0 28px}
-.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.mc{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;text-decoration:none;background:var(--cbg);color:var(--cfg);border:1px solid var(--cbd);transition:transform .3s,border-color .3s,box-shadow .3s;min-width:0}
-.mc:hover{transform:translateY(-4px);border-color:var(--ca);box-shadow:0 24px 50px -24px var(--ca)}
-.mc .mt{aspect-ratio:16/10;overflow:hidden;position:relative;background:var(--cbg2)}
-.mc .mt img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;transition:transform .6s}.mc:hover .mt img{transform:scale(1.05)}
-.mc .mt .wm{position:absolute;inset:0;display:grid;place-items:center;font:800 clamp(22px,2.4vw,32px) Manrope,Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff}
-.mc .mb{display:flex;flex-direction:column;gap:10px;padding:20px 22px 24px;flex:1}
-.mc small{font:800 11.5px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ca)}
-.mc h4{font-family:var(--cf);font-size:clamp(22px,2vw,26px);font-weight:800;line-height:1.1;letter-spacing:-.01em}
-.mc p{margin:0;font:400 15px/1.55 var(--body);color:var(--cmute)}
-.mc .go{margin-top:auto;padding-top:8px;font:800 15px var(--body);color:var(--ca)}
-.mc.soon{--cbg:#17140e;--cbg2:#17140e;--cfg:#f6f1e6;--cbd:#2c271c;--ca:#a9a393;--cmute:#a9a393;--cf:Lora,serif;border-style:dashed;pointer-events:none;opacity:.8}
-.mc.soon .mt{display:grid;place-items:center;font:600 40px var(--head);color:#3a3322}
-.allc{display:inline-flex;margin-top:28px}
-@media(max-width:1000px){.mgrid{grid-template-columns:1fr 1fr}}
-@media(max-width:700px){.mgrid{grid-template-columns:1fr}}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 :focus-visible{outline:3px solid var(--goldL);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
@@ -172,6 +157,26 @@ nav>.wrap,nav .wrap{overflow:visible!important;position:relative}
 nav b.lg img{height:28px}
 }
 @media(max-width:360px){nav .wrap>a.mback{padding:0 11px;margin-right:6px}}
+
+.more h3.mh{font-size:clamp(28px,3.6vw,44px);margin:64px 0 8px}.more>p{color:var(--mute);margin:0 0 32px}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.mc{display:flex;flex-direction:column;padding:12px;border-radius:28px;text-decoration:none;background:var(--cbg);color:var(--cfg);border:1px solid var(--cbd);transition:transform .35s,box-shadow .35s,border-color .35s;min-width:0}
+.mc:hover{transform:translateY(-6px);border-color:var(--ca);box-shadow:0 30px 60px -30px var(--ca)}
+.mc .mt{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/3;background:radial-gradient(90% 80% at 50% 0,color-mix(in srgb,var(--ca) 35%,transparent),transparent 75%),var(--cbg2)}
+.mc .mt img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;transition:transform .7s}.mc:hover .mt img{transform:scale(1.06)}
+.mc .mb{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 10px 10px 12px}
+.mc small{display:block;font:700 12px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ca)}
+.mc h4{font-family:var(--cf);font-size:clamp(22px,2vw,28px);font-weight:700;line-height:1.1;letter-spacing:-.01em;margin-top:8px}
+.mc .go{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--ca);color:var(--cgo);transition:transform .35s}
+.mc .go svg{width:22px;height:22px;transition:transform .35s}.mc:hover .go{transform:scale(1.08)}.mc:hover .go svg{transform:translateX(3px)}
+.mc.soon{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;gap:16px;padding:22px 28px;border-style:dashed;pointer-events:none;opacity:.85;border-radius:22px}
+.mc.soon:hover{transform:none;box-shadow:none}.mc.soon h4{margin:4px 0 0;font-size:clamp(18px,1.8vw,22px)}
+.mc.soon .no{font:700 clamp(28px,3vw,40px)/1 var(--cf);color:var(--cbd)}
+.mc.soon .st{display:flex;align-items:center;gap:18px}
+.mc.soon .tag{padding:8px 16px;border-radius:999px;border:1px solid var(--cbd);font:700 12px var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--ca);white-space:nowrap}
+.allc{display:inline-flex;margin-top:28px}
+@media(max-width:1000px){.mgrid{grid-template-columns:1fr 1fr}.mc.soon{grid-column:1/-1}}
+@media(max-width:700px){.mgrid{grid-template-columns:1fr}.mc.soon{flex-direction:column;align-items:flex-start}.mc .mt{aspect-ratio:16/11}}
 </style>
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta name="author" content="Navin Sharma"><meta property="og:image:alt" content="Simba Card UX case study by Navin Sharma"><meta name="twitter:image:alt" content="Simba Card UX case study by Navin Sharma">
 <link rel="alternate" hreflang="en" href="https://navinsharma17.github.io/my-portfolio-/simba-card/"><link rel="alternate" hreflang="en-IN" href="https://navinsharma17.github.io/my-portfolio-/simba-card/"><link rel="alternate" hreflang="en-AE" href="https://navinsharma17.github.io/my-portfolio-/simba-card/"><link rel="alternate" hreflang="en-SA" href="https://navinsharma17.github.io/my-portfolio-/simba-card/"><link rel="alternate" hreflang="x-default" href="https://navinsharma17.github.io/my-portfolio-/simba-card/">
@@ -203,24 +208,24 @@ nav b.lg img{height:28px}
 <section style="padding-block:0"><div class="wrap">
 <div class="facts rv">
 <div><small>Client</small><b>Simba Card</b></div>
-<div><small>My role</small><b>Product designer, UI/UX</b></div>
+<div><small>My role</small><b>UI/UX designer (team contributor)</b></div>
 <div><small>Industry</small><b>Finance</b></div>
 <div><small>Timeline</small><b>2 months</b></div>
 </div>
 </div></section>
 
 <section id="role"><div class="wrap">
-<div class="rhead"><div><span class="kick">My role &amp; contribution</span><h2>I designed it end to end, from trust to the final screen.</h2></div><div class="rchip rv"><small>My role</small><b>Product designer</b><span>UI/UX &middot; Design system</span></div></div>
-<p class="lead">Simba Card needed a banking app people trust on first use. I researched what makes fintech feel safe, shaped the flows and designed every screen, from onboarding to payments, in a system that can grow.</p>
+<div class="rhead"><div><span class="kick">My role &amp; contribution</span><h2>One of the UI/UX designers behind it, from trust to the final screen.</h2></div><div class="rchip rv"><small>My role</small><b>UI/UX designer</b><span>Contributor &middot; Product design team</span></div></div>
+<p class="lead">Simba Card needed a banking app people trust on first use. I worked as one of the UI/UX designers on the product design team, helping research what makes fintech feel safe, shape the flows and design screens from onboarding to payments, in a system that can grow.</p>
 <div class="contrib">
-<div class="cc rv"><b>01</b><h4>Researched trust in fintech</h4><p>Analysed fintech UX and the factors that build user trust, and aligned with security and regulatory needs.</p></div>
-<div class="cc rv"><b>02</b><h4>Defined flows and principles</h4><p>Turned the findings into UX flows and design principles for simple, secure everyday banking.</p></div>
-<div class="cc rv"><b>03</b><h4>Designed onboarding and verification</h4><p>Welcome screens, Emirates ID scan, card validation and OTP, built to feel quick and reassuring.</p></div>
-<div class="cc rv"><b>04</b><h4>Designed payments and cards</h4><p>Send money, beneficiaries, forex rates, statements and card management with fewer steps.</p></div>
-<div class="cc rv"><b>05</b><h4>Built the design system</h4><p>Lora and Nunito type, a dark and gold palette and reusable components for future services.</p></div>
-<div class="cc rv"><b>06</b><h4>Made security feel calm</h4><p>Clear confirmations, progress steps and status messages that reassure without slowing people down.</p></div>
+<div class="cc rv"><b>01</b><h4>Contributed to trust research</h4><p>Analysed fintech UX and the factors that build user trust, and aligned with security and regulatory needs.</p></div>
+<div class="cc rv"><b>02</b><h4>Helped define flows and principles</h4><p>Turned the findings into UX flows and design principles for simple, secure everyday banking.</p></div>
+<div class="cc rv"><b>03</b><h4>Designed onboarding and verification screens</h4><p>Welcome screens, Emirates ID scan, card validation and OTP, built to feel quick and reassuring.</p></div>
+<div class="cc rv"><b>04</b><h4>Designed payment and card screens</h4><p>Send money, beneficiaries, forex rates, statements and card management with fewer steps.</p></div>
+<div class="cc rv"><b>05</b><h4>Contributed to the design system</h4><p>Lora and Nunito type, a dark and gold palette and reusable components for future services.</p></div>
+<div class="cc rv"><b>06</b><h4>Shaped calm security moments</h4><p>Clear confirmations, progress steps and status messages that reassure without slowing people down.</p></div>
 </div>
-<div class="deliv rv"><small>What I delivered</small><span>UX flows</span><span>Onboarding and verification</span><span>Payment flows</span><span>Card management</span><span>High-fidelity screens</span><span>Design system</span></div>
+<div class="deliv rv"><small>What I delivered</small><span>UX flows</span><span>Onboarding and verification</span><span>Payment flows</span><span>Card management</span><span>High-fidelity screens</span><span>Design system contributions</span></div>
 </div></section>
 
 <section id="challenge" class="bg2"><div class="wrap">
@@ -310,17 +315,7 @@ nav b.lg img{height:28px}
 <span class="kick">Conclusion</span>
 <h2>Built to grow into a financial ecosystem.</h2>
 <p class="lead">Simba Card was designed from scratch for barrier-free payments and banking. Its secure core, intuitive experience and scalable design system position it to grow into a broader financial ecosystem.</p>
-<div class="more">
-<h3 class="mh">More case studies</h3>
-<p>Each one has its own brand and its own story.</p>
-<div class="mgrid">
-<a class="mc rv" href="../kuick-studio/" style="--cbg:#05080b;--cbg2:#0a1014;--cfg:#f2f6f5;--cbd:#1b272c;--ca:#f2487a;--cmute:#8d9ea1;--cf:Manrope,sans-serif"><div class="mt"><img src="../img/n-hero2.jpg" alt="Kuick Studio visual editor" width="1440" height="1010" loading="lazy"></div><div class="mb"><small>No-code platform</small><h4>Kuick Studio</h4><p>Build and publish real web and mobile apps without code.</p><span class="go">Read case study &rarr;</span></div></a>
-<a class="mc rv" href="../emaar/" style="--cbg:#ffffff;--cbg2:#f1f5f8;--cfg:#101828;--cbd:#dbe3ec;--ca:#2d62ec;--cmute:#5b6676;--cf:Roboto,sans-serif"><div class="mt"><img src="../img/n-emaar.webp" alt="Emaar AI dashboard" width="1440" height="1010" loading="lazy"></div><div class="mb"><small>AI dashboard</small><h4>Emaar AI dashboard</h4><p>One AI-assisted view of projects, approvals, risks and portfolio insight.</p><span class="go">Read case study &rarr;</span></div></a>
-<a class="mc rv" href="../jade-ai/" style="--cbg:#07100d;--cbg2:#07100d;--cfg:#eaf5ef;--cbd:#1f332b;--ca:#2fd18b;--cmute:#96aea3;--cf:Manrope,sans-serif"><div class="mt"><div class="wm" style="background:radial-gradient(70% 70% at 50% 0,rgba(47,209,139,.4),transparent 70%),#07100d">Jade AI</div></div><div class="mb"><small>Leadership dashboard</small><h4>Jade AI</h4><p>An explainable AI dashboard to discover, hire and coach leaders.</p><span class="go">Read case study &rarr;</span></div></a>
-<div class="mc soon" aria-disabled="true"><div class="mt">05</div><div class="mb"><small>Coming soon</small><h4>Food delivery and logistics app</h4><p>Mobile &middot; Logistics</p></div></div>
-</div>
-<a class="btn o allc" href="../#work">All case studies</a>
-</div>
+<div class="more"><h3 class="mh">More case studies</h3><p>Each one has its own brand and its own story.</p><div class="mgrid"><a class="mc rv" href="../kuick-studio/" style="--cbg:#05080b;--cbg2:#0a1014;--cfg:#f2f6f5;--cbd:#1f2d33;--ca:#f2487a;--cgo:#ffffff;--cf:Manrope,sans-serif"><div class="mt"><img src="../img/n-hero2.jpg" alt="Kuick Studio visual editor" width="1440" height="1010" loading="lazy"></div><div class="mb"><div><small>No-code platform</small><h4>Kuick Studio</h4></div><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a class="mc rv" href="../emaar/" style="--cbg:#ffffff;--cbg2:#f1f5f8;--cfg:#101828;--cbd:#dbe3ec;--ca:#2d62ec;--cgo:#ffffff;--cf:Roboto,sans-serif"><div class="mt"><img src="../img/n-emaar.webp" alt="Emaar AI dashboard" width="1440" height="1010" loading="lazy"></div><div class="mb"><div><small>AI dashboard</small><h4>Emaar AI dashboard</h4></div><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a class="mc rv" href="../jade-ai/" style="--cbg:#f0f3f8;--cbg2:#e6ebf4;--cfg:#0e1a2b;--cbd:#cdd7e6;--ca:#3b5ef7;--cgo:#ffffff;--cf:Poppins,sans-serif"><div class="mt"><img src="../img/n-jade.webp" alt="Jade AI on laptop, tablet and phone" width="1440" height="1010" loading="lazy"></div><div class="mb"><div><small>AI talent dashboard</small><h4>Jade AI</h4></div><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><div class="mc soon" aria-disabled="true" style="--cbg:#17140e;--cbg2:#17140e;--cfg:#f6f1e6;--cbd:#3a3322;--ca:#a9a393;--cf:Lora,serif"><div class="st"><span class="no">05</span><div><small>Next up</small><h4>Food delivery and logistics app</h4></div></div><span class="tag">Coming soon</span></div></div><a class="btn o allc" href="../#work">All case studies</a></div>
 </div></section>
 
 <footer class="ftr"><div class="wrap">
