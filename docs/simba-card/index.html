@@ -15,7 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Nunito:wght@400;600;700;800&family=Manrope:wght@700;800&family=Roboto:wght@500;700;900&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,500&family=Nunito:wght@400;600;700;800&family=Manrope:wght@700;800&family=Roboto:wght@500;700;900&display=swap">
 <style>
 
 :root{color-scheme:dark;--gold:#b8871c;--gold2:#d9a933;--goldL:#e8c466;--bg:#100e0a;--bg2:#17140e;--card:#1d1a13;--ink:#f6f1e6;--mute:#a9a393;--line:#2c271c;--black:#02030a;--coral:#fc6867;--head:Lora,Georgia,"Times New Roman",serif;--body:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;--r:22px}
@@ -24,7 +25,7 @@ html{scroll-behavior:smooth;scroll-padding-top:110px;-webkit-text-size-adjust:10
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 var(--body);overflow-x:hidden;overflow-x:clip;padding-top:env(safe-area-inset-top,0px)}
 img{max-width:100%;display:block}a{color:inherit}
 .wrap{width:100%;max-width:1180px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px)) max(20px,env(safe-area-inset-right,0px))}
-h1,h2,h3,h4{font-family:var(--head);margin:0;letter-spacing:-.015em;line-height:1.1;font-weight:600}
+h1,h2,h3,h4{font-family:var(--head);margin:0;letter-spacing:-.01em;line-height:1.12;font-weight:500}
 section{padding-block:clamp(64px,9vw,120px)}
 .kick{display:inline-flex;align-items:center;gap:10px;font:800 13px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--gold2)}
 .kick::before{content:"";width:28px;height:2px;background:currentColor;border-radius:2px}
@@ -43,7 +44,7 @@ nav b.lg{display:flex;align-items:center;margin-right:auto;padding-right:14px}na
 .hero{position:relative;background:radial-gradient(900px 460px at 50% -60px,rgba(184,135,28,.32),transparent 70%),var(--bg);padding-top:clamp(48px,7vw,96px);padding-bottom:88px;text-align:center;overflow:hidden}
 .pill{display:inline-flex;gap:10px;align-items:center;padding:8px 16px 8px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line);font:600 14px var(--body)}
 .pill b{background:var(--gold);color:#100e0a;padding:4px 10px;border-radius:999px;font:800 12px var(--body);letter-spacing:.1em}
-.hero h1{font-size:clamp(42px,6.8vw,92px);font-weight:600;margin:24px auto 0;letter-spacing:-.03em;line-height:1.02;max-width:14ch}
+.hero h1{font-size:clamp(42px,6.8vw,92px);font-weight:500;margin:24px auto 0;letter-spacing:-.03em;line-height:1.02;max-width:14ch}
 .hero h1 em{font-style:italic;font-weight:500;background:linear-gradient(120deg,#b8871c,#e8c466);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .hero .sub{color:var(--mute);font-size:clamp(17px,1.7vw,21px);max-width:60ch;margin:22px auto 0}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;justify-content:center}
@@ -95,7 +96,7 @@ nav b.lg{display:flex;align-items:center;margin-right:auto;padding-right:14px}na
 .style{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);margin-top:48px}
 .typo,.pal{padding:clamp(24px,3vw,40px);border-radius:24px;background:var(--card);border:1px solid var(--line)}
 .style small.h{display:block;font:800 12px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);margin-bottom:14px}
-.spec{font:600 clamp(54px,7vw,96px)/1.02 var(--head);letter-spacing:-.03em}.spec2{font:700 clamp(40px,5vw,68px)/1.05 var(--body);margin-top:8px;color:var(--goldL)}
+.spec{font:400 clamp(44px,5.6vw,80px)/1.05 var(--head);letter-spacing:-.01em}.spec2{font:400 18px/1.5 var(--body);margin-top:22px;color:var(--mute)}.spec2 b{font-weight:800;color:var(--goldL);font-size:26px;margin-right:10px}
 .aa{color:var(--mute);margin-top:16px;font-size:16px;max-width:38ch}
 .pal{display:grid;gap:28px;align-content:center}
 .sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px}
@@ -280,7 +281,7 @@ nav b.lg img{height:28px}
 <h2>A dark, gold identity built on trust.</h2>
 <p class="lead">Deep black surfaces with warm gold feel premium and calm, and a soft coral is kept for alerts.</p>
 <div class="style rv">
-<div class="typo"><small class="h">Typography</small><div class="spec">Lora</div><div class="spec2">Nunito</div><p class="aa">Lora for titles and key numbers, Nunito for labels, forms and body text.</p></div>
+<div class="typo"><small class="h">Typography</small><div class="spec">Lora, Nunito</div><div class="spec2"><b>Aa</b>Nunito Regular, SemiBold and ExtraBold for labels, forms and body text.</div><p class="aa">Lora is used for titles and key numbers, Nunito for everything people read and fill in.</p></div>
 <div class="pal">
 <div><small class="h">Primary colour</small><div class="sw"><div><i style="background:#b8871c"></i><b>Gold</b>#B8871C</div><div><i style="background:#100e0a"></i><b>Dark</b>#100E0A</div></div></div>
 <div><small class="h">Secondary colour</small><div class="sw"><div><i style="background:#b1841d"></i><b>Gold</b>#B1841D</div><div><i style="background:#02030a"></i><b>Black</b>#02030A</div><div><i style="background:#fc6867"></i><b>Coral</b>#FC6867</div><div><i style="background:#fff"></i><b>White</b>#FFFFFF</div></div></div>
