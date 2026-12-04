@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Poppins:wght@600&family=Lora:wght@500&family=Manrope:wght@700;800&display=swap">
 <style>
 :root{--blue:#2d62ec;--blue2:#1d45b8;--navy:#0a0a0a;--ink:#101828;--mute:#5b6577;--bg:#f1f5f8;--card:#fff;--line:#dfe5ee;--red:#e2445b;--green:#18b26b;--body:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;--r:20px}
 *{box-sizing:border-box}
@@ -227,6 +227,30 @@ nav>.wrap,nav .wrap{overflow:visible!important;position:relative}
 nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 }
 @media(max-width:360px){nav .wrap>a.mback{padding:0 11px;margin-right:6px}}
+
+
+.xmore h3.xmh{font-size:clamp(28px,3.6vw,44px);margin:64px 0 8px}.xmore>p{color:var(--mute);margin:0 0 32px}
+.xmgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.xmc{display:flex;flex-direction:column;padding:12px;border-radius:28px;text-decoration:none;background:var(--cbg);color:var(--cfg);border:1px solid var(--cbd);transition:transform .35s,box-shadow .35s,border-color .35s;min-width:0}
+.xmc:hover{transform:translateY(-6px);border-color:var(--ca);box-shadow:0 30px 60px -30px var(--ca)}
+.xmc .xmt{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/3;background:radial-gradient(90% 80% at 50% 0,color-mix(in srgb,var(--ca) 35%,transparent),transparent 75%),var(--cbg2)}
+.xmc .xmt img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;transition:transform .7s}.xmc:hover .xmt img{transform:scale(1.06)}
+.xmc .xmb{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 10px 10px 12px}
+.xmc small{display:block;font:700 12px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ca)}
+.xmc[style*="--cgrad"] small{background:var(--cgrad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;width:fit-content}
+.xmc h4{font-family:var(--cf);font-size:clamp(22px,2vw,28px);font-weight:700;line-height:1.1;letter-spacing:-.01em;margin-top:8px}
+.xmc .xgo{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--cgrad,var(--ca));color:var(--cgo);transition:transform .35s}
+.xmc .xgo svg{width:22px;height:22px;transition:transform .35s}.xmc:hover .xgo{transform:scale(1.08)}.xmc:hover .xgo svg{transform:translateX(3px)}
+.xmc.xsoon{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;gap:16px;padding:22px 28px;border-style:dashed;pointer-events:none;opacity:.85;border-radius:22px}
+.xmc.xsoon:hover{transform:none;box-shadow:none}.xmc.xsoon h4{margin:4px 0 0;font-size:clamp(18px,1.8vw,22px)}
+.xmc.xsoon .xno{font:700 clamp(28px,3vw,40px)/1 var(--cf);color:var(--cbd)}
+.xmc.xsoon .xst{display:flex;align-items:center;gap:18px}
+.xmc.xsoon .xtag{padding:8px 16px;border-radius:999px;border:1px solid var(--cbd);font:700 12px var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--ca);white-space:nowrap}
+.xallc{display:inline-flex;margin-top:28px}
+@media(max-width:1000px){.xmgrid{grid-template-columns:1fr 1fr}.xmc.xsoon{grid-column:1/-1}}
+@media(max-width:700px){.xmgrid{grid-template-columns:1fr}.xmc.xsoon{flex-direction:column;align-items:flex-start}.xmc .xmt{aspect-ratio:16/11}}
+
+.xmore h3.xmh{font-family:inherit;font-weight:700}.xmore>p{color:var(--mute,#566176)}
 </style>
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta name="author" content="Navin Sharma"><meta property="og:image:alt" content="Emaar AI dashboard UX case study by Navin Sharma"><meta name="twitter:image:alt" content="Emaar AI dashboard UX case study by Navin Sharma">
 <link rel="alternate" hreflang="en" href="https://navinsharma17.github.io/my-portfolio-/emaar/"><link rel="alternate" hreflang="en-IN" href="https://navinsharma17.github.io/my-portfolio-/emaar/"><link rel="alternate" hreflang="en-AE" href="https://navinsharma17.github.io/my-portfolio-/emaar/"><link rel="alternate" hreflang="en-SA" href="https://navinsharma17.github.io/my-portfolio-/emaar/"><link rel="alternate" hreflang="x-default" href="https://navinsharma17.github.io/my-portfolio-/emaar/">
@@ -384,7 +408,7 @@ nav .wrap>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowra
 <span class="kick">Conclusion</span>
 <h2>Ready to grow into a command center.</h2>
 <p class="lead">The dashboard was built from scratch to unify corporate workflows, improve productivity and provide intelligent portfolio insight. With structured processes, AI-driven predictions and a scalable design system, the platform is ready to evolve into a future-ready operational command center.</p>
-<div class="next rv"><div><span class="kick">Next case study</span><h3>Jade AI</h3><p class="lead" style="margin-top:8px">An explainable AI dashboard for leadership intelligence.</p></div><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn b" href="../jade-ai/">Read next &rarr;</a><a class="btn ob" href="../#work">All case studies</a></div></div>
+<div class="xmore"><h3 class="xmh">More case studies</h3><p>Each one has its own brand and its own story.</p><div class="xmgrid"><a class="xmc rv" href="../kuick-studio/" style="--cbg:#05080b;--cbg2:#0a1014;--cfg:#f2f6f5;--cbd:#1f2d33;--ca:#eb205e;--cgo:#ffffff;--cgrad:linear-gradient(120deg,#eb205e,#f69322);--cf:Manrope,sans-serif"><div class="xmt"><img src="../img/n-hero2.jpg" alt="Kuick Studio visual editor" width="1440" height="1010" loading="lazy"></div><div class="xmb"><div><small>No-code platform</small><h4>Kuick Studio</h4></div><span class="xgo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a class="xmc rv" href="../jade-ai/" style="--cbg:#f0f3f8;--cbg2:#e6ebf4;--cfg:#0e1a2b;--cbd:#cdd7e6;--ca:#3b5ef7;--cgo:#ffffff;--cf:Poppins,sans-serif"><div class="xmt"><img src="../img/n-jade.webp" alt="Jade AI on laptop, tablet and phone" width="1440" height="1010" loading="lazy"></div><div class="xmb"><div><small>AI talent dashboard</small><h4>Jade AI</h4></div><span class="xgo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a class="xmc rv" href="../simba-card/" style="--cbg:#100e0a;--cbg2:#100e0a;--cfg:#f6f1e6;--cbd:#3a3322;--ca:#d9a933;--cgo:#100e0a;--cf:Lora,serif"><div class="xmt"><img src="../img/n-simba.webp" alt="Simba Card app" width="1440" height="1010" loading="lazy"></div><div class="xmb"><div><small>Fintech</small><h4>Simba Card</h4></div><span class="xgo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><div class="xmc xsoon" aria-disabled="true" style="--cbg:#fff;--cbg2:#fff;--cfg:#0e1a2b;--cbd:#bcc8dc;--ca:#566176;--cf:Roboto,sans-serif"><div class="xst"><span class="xno">05</span><div><small>Next up</small><h4>Food delivery and logistics app</h4></div></div><span class="xtag">Coming soon</span></div></div><a class="btn o xallc" href="../#work">All case studies</a></div>
 </div></section>
 
 <footer class="ftr"><div class="wrap">
