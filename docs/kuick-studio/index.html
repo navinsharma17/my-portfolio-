@@ -1,0 +1,1011 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Kuick Studio Case Study</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: dark SaaS landing rhythm (centered hero, pill badges, huge product shots, numbered steps, stat band, rounded photo cards). One green-teal accent. Deliberately single dark look. */
+:root{
+  color-scheme:dark;
+  --bg:#05080b; --bg2:#0a1014; --panel:#0e161b; --fg:#f2f6f5; --mute:#8d9ea1; --line:#1b272c;
+  --g1:#F69322; --g2:#EB205E; --ink:#ffffff;
+  --grad:linear-gradient(120deg,#EB205E,#F69322);
+  --disp:'Manrope',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+img{max-width:100%;height:auto}
+.me .av img,.abcard .av img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:top;display:block}
+.ph .float img{height:auto}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--body);margin:0;overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--disp);margin:0;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(64px,10vw,130px);position:relative}
+.pill{display:inline-flex;align-items:center;gap:9px;font:500 13px var(--body);color:var(--fg);border:1px solid var(--line);background:rgba(255,255,255,.03);padding:8px 16px;border-radius:99px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--grad);box-shadow:0 0 12px var(--g1)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;padding:12px 26px 12px 20px;border-radius:999px;border:1px solid transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(90deg,rgba(235,32,94,.5) 0%,rgba(255,255,255,.4) 50%,rgba(246,147,34,.5) 100%) border-box;color:var(--fg);font:600 17px/1 var(--disp);letter-spacing:0}
+.eyebrow svg{width:22px;height:22px;flex:none;color:#fff}
+.lead2 .eyebrow,.case .eyebrow{font-size:15px;padding:10px 20px 10px 16px}
+@media(max-width:600px){.eyebrow{font-size:15px;padding:10px 20px 10px 16px}.eyebrow svg{width:18px;height:18px}}
+h2{font-size:clamp(34px,5.4vw,64px);font-weight:800}
+h2 span,h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.center{text-align:center}.center h2,.center .lead{margin-inline:auto}
+.lead{font-size:clamp(17px,1.9vw,20px);color:var(--mute);max-width:60ch;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 15px var(--body);padding:14px 26px;border-radius:99px;border:1px solid var(--line);color:var(--fg);background:transparent;text-decoration:none;cursor:pointer}
+.btn.p{background:var(--grad);color:var(--ink);border:0}
+:focus-visible{outline:2px solid var(--g1);outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(5,8,11,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+nav .wrap{display:flex;align-items:center;gap:4px;padding-block:12px;overflow-x:auto}
+nav b{font:800 17px var(--disp);margin-right:auto;white-space:nowrap;padding-right:18px;display:flex;gap:9px;align-items:center}
+nav b img{height:30px;width:auto;display:block}
+nav a{font:500 13px var(--body);color:var(--mute);text-decoration:none;padding:7px 12px;border-radius:99px;white-space:nowrap}
+.gbar{background:#02050700;border-bottom:1px solid var(--line)}.gbar .wrap{padding-block:6px}.gl{display:flex;gap:2px;margin-left:auto}.gbar a{font-size:12.5px}nav a.back{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);color:var(--fg);margin-right:12px;font-weight:600;padding:5px 12px}nav a.back:hover{border-color:#EB205E}
+nav a:hover,nav a.on{color:var(--fg);background:rgba(255,255,255,.06)}
+/* hero */
+.hero{text-align:center;padding-top:clamp(56px,9vw,110px);padding-bottom:0;background:radial-gradient(900px 480px at 50% 0,rgba(246,147,34,.16),transparent 70%),radial-gradient(600px 400px at 85% 25%,rgba(235,32,94,.14),transparent 70%)}
+.hero h1{font-size:clamp(42px,8.4vw,98px);font-weight:800;max-width:14ch;margin:20px auto 0}
+.herologo{width:clamp(120px,14vw,170px);height:auto;display:block;margin:0 auto}
+.hero .lead{margin-inline:auto;margin-top:24px}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.facts{display:flex;gap:10px 34px;justify-content:center;flex-wrap:wrap;margin-top:40px;color:var(--mute);font-size:14px}
+.facts b{color:var(--fg);font-weight:600}
+.stage{perspective:1800px;margin-top:64px}
+.tilt{transform:rotateX(var(--rx,7deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out;transform-origin:50% 100%;border-radius:22px 22px 0 0;overflow:hidden;border:1px solid #27363c;border-bottom:0;box-shadow:0 -10px 90px -10px rgba(246,147,34,.28);background:#0b0f17}
+.tilt img{display:block;width:100%;height:auto}
+/* live collaboration */
+.tilt{position:relative}
+.pres{position:absolute;top:0;right:14px;height:30px;display:flex;align-items:center;gap:6px;z-index:5}
+.pres .dot{width:7px;height:7px;border-radius:50%;background:#3fd16e;box-shadow:0 0 8px #3fd16e;animation:pl 1.8s ease-in-out infinite}
+.pres .pt{font:500 11px var(--mono);color:#9fb3b6;margin-right:4px}
+.pres i{width:20px;height:20px;border-radius:50%;background:var(--c);color:#0b0f17;font:700 10px/20px var(--body);text-align:center;font-style:normal;margin-left:-8px;border:2px solid #1a2429;box-sizing:content-box}
+@keyframes pl{50%{opacity:.35}}
+.live{position:absolute;left:0;right:0;top:30px;bottom:0;pointer-events:none;z-index:4;overflow:hidden}
+.cur{position:absolute;left:0;top:0;transition:left var(--t,2s) cubic-bezier(.45,.05,.25,1),top var(--t,2s) cubic-bezier(.45,.05,.25,1)}
+.cur svg{width:20px;height:20px;display:block;filter:drop-shadow(0 2px 3px rgba(0,0,0,.5))}
+.cur b{position:absolute;left:16px;top:16px;font:600 11px var(--body);color:#0b0f17;background:var(--c);padding:3px 9px;border-radius:99px;white-space:nowrap}
+.cur .ghost{position:absolute;left:14px;top:30px;font:600 11px var(--body);background:#0d1a1f;border:1px dashed var(--c);color:#e8f1f0;padding:4px 10px;border-radius:8px;opacity:0;transition:opacity .25s;white-space:nowrap}
+.cur.drag .ghost{opacity:1}
+.cur.click::after{content:"";position:absolute;left:-8px;top:-8px;width:24px;height:24px;border-radius:50%;border:2px solid var(--c);animation:rp .6s ease-out}
+@keyframes rp{from{transform:scale(.3);opacity:1}to{transform:scale(1.6);opacity:0}}
+.sel{position:absolute;border:2px solid var(--c);border-radius:4px;background:color-mix(in srgb,var(--c) 10%,transparent);opacity:0;transition:opacity .3s,left .6s,top .6s,width .6s,height .6s}
+.sel.on{opacity:1}
+.sel span{position:absolute;left:-2px;top:-20px;font:600 10px var(--body);background:var(--c);color:#0b0f17;padding:2px 8px;border-radius:5px 5px 5px 0;white-space:nowrap}
+.feed{position:absolute;left:14px;bottom:14px;z-index:5;display:grid;gap:6px;pointer-events:none;width:min(260px,70%)}
+.feed div{display:flex;align-items:center;gap:8px;font:500 12px var(--body);color:#e8f1f0;background:rgba(10,18,22,.9);border:1px solid #2a4048;padding:7px 12px;border-radius:99px;animation:fi .35s ease-out;backdrop-filter:blur(6px)}
+.feed div i{width:8px;height:8px;border-radius:50%;background:var(--c);flex:0 0 auto}
+.feed div.out{opacity:0;transition:opacity .5s}
+@keyframes fi{from{transform:translateY(8px);opacity:0}}
+@media(max-width:620px){.cur b{font-size:9px;padding:2px 6px}.feed{display:none}.pres .pt{display:none}}
+@media(prefers-reduced-motion:reduce){.cur{transition:none}.pres .dot{animation:none}}
+
+/* hero interactions */
+.hero{position:relative}
+.spot{position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px 320px at var(--sx,50%) var(--sy,25%),rgba(235,32,94,.16),rgba(246,147,34,.08) 45%,transparent 70%);transition:background .15s}
+.hero .wrap{position:relative;z-index:1}
+.herologo{animation:lf 6s ease-in-out infinite}
+@keyframes lf{50%{transform:translateY(-6px)}}
+.rot{margin-top:20px;font:500 15px var(--mono);color:var(--mute)}
+.rot span{color:var(--fg);border-bottom:1px solid rgba(246,147,34,.6);padding-bottom:1px}
+.caret{display:inline-block;width:2px;height:1em;background:var(--g1);margin-left:3px;vertical-align:-2px;animation:cb 1s steps(2) infinite}
+@keyframes cb{50%{opacity:0}}
+.btn{transition:transform .2s ease-out,box-shadow .2s,background .2s}
+.btn.p{position:relative;overflow:hidden}
+.btn.p::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn.p:hover::after{left:130%}
+.chips{position:absolute;inset:0;pointer-events:none;z-index:6}
+.chip{position:absolute;left:var(--x);top:var(--y);pointer-events:auto;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;transform:translate3d(calc(var(--dx,0px) + var(--px,0px)),calc(var(--dy,0px) + var(--py,0px)),0);transition:transform .35s cubic-bezier(.2,.9,.3,1.2)}
+.chip.drag{transition:none;cursor:grabbing;z-index:20}
+.chip .in{display:flex;align-items:center;gap:10px;padding:10px 16px 10px 12px;border-radius:14px;background:rgba(14,22,27,.88);border:1px solid #2b3b42;box-shadow:0 12px 30px -10px rgba(0,0,0,.7);backdrop-filter:blur(8px);font:600 14px var(--body);color:var(--fg);animation:cf var(--d,6s) ease-in-out infinite;animation-delay:var(--l,0s);transition:border-color .2s,box-shadow .2s,scale .2s}
+.chip:hover .in{border-color:rgba(246,147,34,.6)}
+.chip.drag .in{animation-play-state:paused;scale:1.08;rotate:-3deg;border-color:#F69322;box-shadow:0 20px 40px -10px rgba(235,32,94,.5)}
+.chip .ic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--grad);color:#fff}
+.chip .ic svg{width:17px;height:17px}
+@keyframes cf{50%{transform:translateY(-10px)}}
+.hint{display:inline-flex;align-items:center;gap:8px;margin:44px 0 18px;font:500 13px var(--mono);color:var(--mute)}
+.hint svg{width:16px;height:16px;color:var(--g1);animation:hb 1.4s ease-in-out infinite}
+@keyframes hb{50%{transform:translateY(4px)}}
+.tilt.drop{box-shadow:0 -10px 90px -10px rgba(246,147,34,.5),0 0 0 2px rgba(246,147,34,.8)}
+.placed{position:absolute;border:2px solid #2070E0;background:rgba(32,112,224,.14);border-radius:4px;display:grid;place-items:center;font:600 12px var(--body);color:#cfe0ff;animation:pop .45s cubic-bezier(.2,1.4,.4,1);transition:opacity .6s}
+.placed.out{opacity:0}
+.placed span{position:absolute;left:-2px;top:-20px;background:#2070E0;color:#fff;font:600 10px var(--body);padding:2px 8px;border-radius:5px 5px 5px 0}
+.placed::before,.placed::after{content:"";position:absolute;width:7px;height:7px;background:#fff;border:1.5px solid #2070E0;border-radius:2px}
+.placed::before{left:-5px;bottom:-5px}.placed::after{right:-5px;bottom:-5px}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+@media(max-width:1000px){.chips,.hint{display:none}}
+@media(prefers-reduced-motion:reduce){.chip .in,.herologo,.caret,.hint svg{animation:none}}
+
+.me{display:inline-flex;align-items:center;gap:14px 24px;flex-wrap:wrap;justify-content:center;margin-top:44px;padding:0;text-align:left;opacity:.95}
+.me .av{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:800 17px var(--disp);color:#fff;background:linear-gradient(var(--panel),var(--panel)) padding-box,var(--grad) border-box;border:2px solid transparent}
+.me .mt{display:grid;gap:3px}.me .mt span{font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}.me .mt b{font:600 14px var(--disp);color:var(--fg)}
+.me .sep{width:1px;height:28px;background:#2a3a40}
+.cur2{display:inline-flex;align-items:center;gap:6px}.cur2 i{width:7px;height:7px;border-radius:50%;background:#3fd16e;box-shadow:0 0 8px #3fd16e}
+@media(max-width:760px){.me{border-radius:24px;padding:16px;gap:14px 20px}.me .sep{display:none}.me .av{width:44px;height:44px}}
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:48px}
+.abcard{padding:clamp(24px,3vw,40px);border-radius:28px;background:linear-gradient(160deg,#0f171c,#0a1014);border:1px solid #1d2a30;text-align:center}
+.abcard .av{width:168px;height:168px;margin:0 auto 20px;border-radius:50%;display:grid;place-items:center;font:800 38px var(--disp);color:#fff;background:linear-gradient(#0e161b,#0e161b) padding-box,var(--grad) border-box;border:3px solid transparent}
+.abcard h3{font-size:26px}.abcard p{margin-top:6px;color:var(--mute);font-size:15px}
+.abcard .tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}.abcard .tags span{font:500 12px var(--body);padding:6px 12px;border-radius:99px;border:1px solid #26363c;color:#cfdadc}
+.abtxt p{color:var(--mute);font-size:clamp(16px,1.5vw,19px);line-height:1.65}.abtxt p+p{margin-top:16px}.abtxt b{color:var(--fg);font-weight:600}
+.abst{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}.abst div{border-top:1px solid #26363c;padding-top:14px}.abst b{display:block;font:700 18px var(--disp);color:var(--fg)}.abst span{font-size:13px;color:var(--mute)}
+@media(max-width:820px){.about{grid-template-columns:1fr}.abst{grid-template-columns:1fr}}
+
+/* overview board */
+.board{border:1px solid #1d2a30;border-radius:28px;background:#070c0f radial-gradient(circle,#1a272d 1px,transparent 1.5px) 0 0/22px 22px;overflow:hidden}
+.bhead{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid #1d2a30;font:500 12px var(--mono);color:var(--mute)}
+.bhead button{width:34px;height:34px;border-radius:50%;border:1px solid #2a3a40;background:#0e161b;color:var(--fg);cursor:pointer;margin-left:8px;font-size:15px;transition:border-color .2s,transform .2s}
+.bhead button:hover{border-color:var(--g1);transform:translateY(-1px)}
+.bscroll{overflow-x:auto;cursor:grab;scrollbar-width:thin;scrollbar-color:#2a3a40 transparent;padding:34px 0 40px}
+.bscroll.pan{cursor:grabbing;scroll-snap-type:none}
+.btrack{display:flex;align-items:flex-start;gap:44px;padding:0 44px;width:max-content}
+.ab{margin:0;width:min(78vw,640px);flex:none}
+.ab figcaption{display:flex;align-items:center;gap:10px;margin-bottom:14px;font:600 14px var(--disp);color:var(--fg)}
+.ab figcaption i{font:500 11px var(--mono);font-style:normal;color:#fff;background:var(--grad);padding:3px 9px;border-radius:99px}
+.ab .shot{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.ab:hover .shot{transform:translateY(-6px);box-shadow:0 30px 60px -20px rgba(235,32,94,.35)}
+@media(max-width:600px){.bhead span{font-size:11px}.btrack{padding:0 20px;gap:24px}.ab{width:84vw}}
+.ab .shot img{width:100%;height:auto;max-height:720px;object-fit:cover;object-position:top}
+.bscroll img{pointer-events:none;-webkit-user-drag:none;user-select:none}
+.av{position:relative}.pav img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+.av::after{content:"";position:absolute;right:2%;bottom:4%;width:26%;max-width:30px;min-width:13px;aspect-ratio:1;border-radius:50%;background:#3fd16e;border:3px solid #0a1014;box-sizing:border-box;box-shadow:0 0 0 0 rgba(63,209,110,.6);animation:onl 2s ease-out infinite}
+.me .av::after{border-width:2px;width:12px;min-width:12px;right:0;bottom:1px}
+@keyframes onl{70%{box-shadow:0 0 0 9px rgba(63,209,110,0)}100%{box-shadow:0 0 0 0 rgba(63,209,110,0)}}
+@media(prefers-reduced-motion:reduce){.av::after{animation:none}}
+.contact{margin-top:56px;padding-top:36px;border-top:1px solid #1d2a30}
+.contact h3{font-size:22px;margin-bottom:20px;text-align:center}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cc{display:flex;gap:16px;align-items:flex-start;padding:20px;border-radius:20px;background:#0c1317;border:1px solid #1d2a30;color:inherit;text-decoration:none;transition:border-color .2s,transform .2s}
+.cc:hover{border-color:rgba(246,147,34,.5);transform:translateY(-3px)}
+.cc .ci{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--grad);color:#fff;flex:none}
+.cc .ci svg{width:21px;height:21px}
+.cc small{display:block;font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:5px}
+.cc b{display:block;font:700 16px var(--disp);color:var(--fg);overflow-wrap:anywhere}
+.cc em{display:flex;gap:8px;margin-top:12px;font-style:normal}
+.cc em a{font:600 13px var(--body);padding:6px 14px;border-radius:99px;border:1px solid #2a3a40;color:var(--fg);text-decoration:none;transition:background .2s,border-color .2s}
+.cc em button{font:600 13px var(--body);padding:6px 14px;border-radius:99px;border:1px dashed #2f4048;background:transparent;color:var(--mute);cursor:pointer;transition:color .2s,border-color .2s}.cc em button:hover{color:var(--fg);border-color:var(--g1)}.cc em a:hover{border-color:var(--g1);background:rgba(246,147,34,.1)}
+@media(max-width:700px){.cgrid{grid-template-columns:1fr}}
+/* project results */
+#results .insights{position:relative;height:54px;margin-top:34px;display:flex;justify-content:center}
+.insights{animation:ins 6s ease-in-out infinite}
+.insights svg{width:30px;height:30px;transform:rotate(-12deg);filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))}
+.insights span{margin:-2px 0 0 -4px;align-self:flex-start;font:600 14px var(--mono);color:#fff;background:linear-gradient(120deg,#EB205E,#F69322);padding:6px 14px;border-radius:4px}
+@keyframes ins{0%,100%{transform:translateX(-90px)}50%{transform:translateX(90px) translateY(6px)}}
+.rgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:20px;background:#12191e;border-radius:26px;overflow:hidden;border:1px solid #1d2a30}
+.rc{position:relative;background:#0b1115;min-height:480px;padding:36px 32px;overflow:hidden;display:flex;flex-direction:column}
+.rc .big{font:600 clamp(64px,7vw,92px)/1 var(--disp);letter-spacing:-.04em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rc .cap{margin-top:12px;color:var(--mute);font-size:15px}
+.rc .body{color:#b5c3c5;font-size:15px;line-height:1.6;position:relative;z-index:1}
+.rc h3{font:600 clamp(24px,2.3vw,32px)/1.12 var(--disp);letter-spacing:-.02em;position:relative;z-index:1}
+.rc .sub{color:var(--mute);font-size:15px;line-height:1.55;margin-top:auto;padding-top:18px;border-top:1px solid #1d2a30}
+.rc .body:last-child{margin-top:auto}
+.rc .arc{position:absolute;right:0;top:0;width:52%;opacity:.55;pointer-events:none;transform:scale(-1,-1)}
+.rc.ringc{align-items:flex-start}
+.donut{position:relative;width:min(100%,230px);aspect-ratio:1;margin:8px auto 40px;display:grid;place-items:center}
+.donut svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.donut .tr{stroke:#1a262c;fill:none;stroke-width:9}
+.donut .pg{stroke:url(#dgrad);stroke:#F69322;fill:none;stroke-width:9;stroke-linecap:round;stroke-dasharray:327;stroke-dashoffset:327;transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1)}
+.go .pg{stroke-dashoffset:193}
+.bars{list-style:none!important;padding:0!important;display:grid;gap:22px!important;margin-top:auto}.bars li{display:grid;grid-template-columns:1fr auto;gap:8px 12px;font-size:14px;color:#b5c3c5}.bars b{font:600 18px var(--disp);color:var(--fg)}.bars i{grid-column:1/-1;height:6px;border-radius:99px;background:#1a262c;position:relative;overflow:hidden}.bars i::after{content:"";position:absolute;inset:0;width:0;border-radius:99px;background:var(--grad);transition:width 1.4s cubic-bezier(.2,.8,.2,1)}.go .bars i::after{width:var(--w)}
+.donut div{text-align:center}.donut b{display:block;font:600 44px var(--disp);letter-spacing:-.03em}.donut span{font-size:12px;color:var(--mute)}
+.rc.txt .rl{position:absolute;left:32px;right:32px;top:26px;height:14px;background:repeating-linear-gradient(90deg,#26343a 0 1px,transparent 1px 14px);border-top:8px solid #131c21}
+.rc.txt h3{margin-top:34px}
+.rc.txt .body{margin-top:16px}
+.rc ul{list-style:disc;padding-left:18px;margin-top:auto;display:grid;gap:12px;font-size:15px;color:var(--fg);position:relative;z-index:1}
+.rc .kt{margin-top:34px;font:500 12px var(--mono);letter-spacing:.08em;color:var(--mute);display:block}
+.rc .kt+h3{margin-top:12px}
+.rc .rg{position:absolute;right:-70px;bottom:-70px;width:230px;opacity:.28;pointer-events:none;z-index:0}
+.bars li{position:relative;z-index:1}
+@media(max-width:1100px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.rgrid{grid-template-columns:1fr}.rc{min-height:0;gap:20px}.rc .big{font-size:64px}.rc ul,.rc .sub{margin-top:8px}.insights{animation:none}}
+@media(prefers-reduced-motion:reduce){.insights{animation:none}.donut .pg{transition:none}}
+/* design system */
+.dsgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);margin-top:56px;align-items:start}
+@media(max-width:900px){.dsgrid{grid-template-columns:1fr}}
+.dstype{border-radius:28px;padding:clamp(24px,4vw,40px);background:#141414;border:1px solid #2a2a2a;font-family:'Inter',system-ui,sans-serif}
+.dstype .aa{font-size:clamp(90px,12vw,150px);font-weight:700;line-height:1;background:linear-gradient(120deg,#fff,#7a838d);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:-.03em}
+.dstype h3{font-family:'Inter',sans-serif;font-size:26px;margin:6px 0 4px;color:#fff;letter-spacing:-.01em}
+.dsm{color:#7a838d;font-size:14px;margin-bottom:26px}
+.sty{padding:16px 0;border-top:1px solid #2a2a2a}
+.sty small{display:block;font:500 11px var(--mono);letter-spacing:.08em;color:#2070e0;margin-bottom:8px;text-transform:uppercase}
+.t-h{font-weight:700;font-size:24px;line-height:32px;color:#fff}
+.t-s{font-weight:500;font-size:16px;line-height:24px;color:#fff}
+.t-b{font-weight:400;font-size:14px;line-height:22px;color:#d9dde2;max-width:46ch}
+.t-c{font-weight:400;font-size:12px;line-height:18px;color:#7a838d}
+.dsh{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--g1);margin:0 0 14px}
+.sw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:420px){.sw{grid-template-columns:1fr}}
+.sw button{display:flex;align-items:center;gap:12px;padding:8px 14px 8px 8px;border-radius:16px;background:#0d171b;border:1px solid #1d2a30;color:var(--fg);font:inherit;text-align:left;cursor:pointer;min-width:0}
+.sw button:hover{border-color:var(--g1)}
+.sw .chipc{width:48px;height:48px;border-radius:12px;border:1px solid rgba(255,255,255,.12);flex:0 0 auto}
+.sw b{display:block;font:600 13px var(--body);white-space:nowrap}
+.sw small{display:block;font:500 11px var(--mono);color:#8fa3a6}
+.sw em{display:block;font:400 11px var(--body);color:#6e8083;font-style:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.demo{border-radius:20px;padding:18px;background:#202020;border:1px solid #2f2f2f;font-family:'Inter',sans-serif;display:grid;gap:10px}
+.d-tabs{display:flex;gap:6px}
+.d-tabs span{flex:1;text-align:center;font-size:12px;padding:8px;border-radius:6px;background:#282828;color:#7a838d}
+.d-tabs span.on{background:#2070e0;color:#fff}
+.demo label{font-size:12px;color:#7a838d}
+.d-in{background:#282828;border:1px solid #3a3a3a;border-radius:6px;padding:9px 12px;font-size:14px;color:#fff;display:flex;justify-content:space-between}
+.d-in i{font-style:normal;color:#7a838d}
+.d-row{display:flex;gap:8px}
+.d-btn{font:700 13px 'Inter',sans-serif;padding:10px 20px;border-radius:6px;border:1px solid #3a3a3a;background:#282828;color:#fff;cursor:pointer}
+.d-btn.p{background:#2070e0;border-color:#2070e0}
+/* problem v2 */
+.prob2{display:grid;grid-template-columns:minmax(0,1fr) 200px minmax(0,1fr);align-items:stretch;margin-top:56px}
+@media(max-width:980px){.prob2{grid-template-columns:1fr;gap:0}}
+.pcard{border-radius:30px;padding:clamp(22px,3vw,34px);border:1px solid}
+.pcard.bad{background:linear-gradient(180deg,#1b1026 0%,#2b3562 100%);border-color:#3a2f66}
+.pcard.good{background:linear-gradient(180deg,#07211a 0%,#0f5a42 100%);border-color:#1f8a63}
+.pcard h3{font-size:clamp(18px,1.7vw,21px);font-weight:700;display:flex;align-items:center;gap:12px;margin-bottom:22px;letter-spacing:-.01em;line-height:1.25}
+.lg{width:28px;height:28px;border-radius:8px;background:var(--grad);flex:0 0 auto;transform:rotate(12deg)}
+.lg.bad{background:linear-gradient(135deg,#a77bff,#7b4fd6)}
+.pcard ul{list-style:none;padding:0;margin:0;display:grid}
+.pcard li{display:flex;gap:14px;align-items:flex-start;padding:15px 0;border-top:1px solid rgba(255,255,255,.12);font-size:15px;line-height:1.5;color:#e6edf0}
+.pcard li:first-child{border-top:0;padding-top:0}
+.pcard li:last-child{padding-bottom:0}
+.ic{width:20px;height:20px;border-radius:50%;border:1.5px solid rgba(255,255,255,.55);flex:0 0 auto;margin-top:2px;position:relative}
+.ic.x::before,.ic.x::after{content:"";position:absolute;left:50%;top:50%;width:9px;height:1.5px;background:rgba(255,255,255,.7);transform:translate(-50%,-50%) rotate(45deg)}
+.ic.x::after{transform:translate(-50%,-50%) rotate(-45deg)}
+.ic.ok{border-color:#4ade9b;background:rgba(74,222,155,.14)}
+.ic.ok::before{content:"";position:absolute;left:5px;top:3px;width:6px;height:10px;border:solid #4ade9b;border-width:0 2px 2px 0;transform:rotate(45deg) scale(.8)}
+.hub{position:relative;min-height:360px}
+.hub svg{position:absolute;inset:0;width:100%;height:100%}
+.flow{animation:dash 1.6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-20}}
+.core{position:absolute;left:50%;top:50%;width:104px;height:104px;transform:translate(-50%,-50%);border-radius:50%;background:#fff;box-shadow:0 0 0 5px #05080b,0 0 0 7px rgba(255,255,255,.25),0 0 60px rgba(235,32,94,.45);display:grid;place-items:center}
+.core::before{content:"";position:absolute;inset:-12px;border-radius:50%;border:1.5px dashed rgba(255,255,255,.3)}
+.core img{height:62px;width:auto;display:block;position:relative;z-index:1}
+.ptag{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:99px;font:700 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px}
+.ptag i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.ptag.bad{background:rgba(167,123,255,.18);color:#cdb3ff;border:1px solid rgba(167,123,255,.5)}
+.ptag.good{background:rgba(74,222,155,.16);color:#6ff0b2;border:1px solid rgba(74,222,155,.5)}
+@media(max-width:980px){.hub{min-height:120px}.hub svg{display:none}.hub::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1.5px dashed rgba(246,147,34,.5)}}
+@media(prefers-reduced-motion:reduce){.flow{animation:none}}
+/* tools */
+.tools{margin-top:48px}
+.toolsvg{width:100%;height:auto;display:block;overflow:visible}
+.tg{filter:drop-shadow(0 14px 22px rgba(0,0,0,.55))}
+.flow3{animation:dash3 5s linear infinite}
+@keyframes dash3{to{stroke-dashoffset:-406}}
+.gbtn{display:inline-flex;align-items:center;gap:14px;margin-top:30px;padding:8px 8px 8px 26px;border-radius:99px;background:linear-gradient(100deg,#b3274f,#c0392f 60%,#e8892a);color:#fff;font:600 16px var(--body);text-decoration:none;border:1px solid rgba(255,255,255,.14)}
+.gbtn i{width:46px;height:46px;border-radius:50%;background:#f1f3f2;color:#0b1410;display:grid;place-items:center;font-style:normal;font-size:20px}
+.gbtn:hover i{transform:rotate(45deg);transition:transform .25s}
+.tlegend{display:none;list-style:none;padding:0;margin:26px 0 0;gap:0}
+.tlegend li{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.tile2{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;flex:0 0 auto}
+.tile2 svg{width:24px;height:24px}
+.tlegend b{display:block;font:700 15px var(--disp)}.tlegend small{display:block;color:var(--mute);font-size:13px}
+@media(max-width:760px){.lab{display:none}.tlegend{display:grid}.toolsvg{max-width:420px;margin:0 auto}}
+@media(prefers-reduced-motion:reduce){.flow3{animation:none}}
+/* marquee */
+.marq{border-block:1px solid var(--line);overflow:hidden;padding-block:22px;background:var(--bg2)}
+.marq div{display:flex;gap:56px;width:max-content;animation:mv 38s linear infinite;font:700 clamp(18px,2.4vw,26px) var(--disp);color:#4b5d61;letter-spacing:-.01em;white-space:nowrap}
+.marq span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;background:var(--grad);margin-right:56px;vertical-align:middle}
+@keyframes mv{to{transform:translateX(-50%)}}
+/* shots */
+.shot{border-radius:22px;overflow:hidden;border:1px solid #243138;background:#0b0f17;position:relative;box-shadow:0 40px 90px -40px rgba(0,0,0,.9)}
+.shot img{display:block;width:100%;height:auto}
+.shot:not(.cmp)::before,.tilt::before{content:"";display:block;height:30px;background:radial-gradient(circle at 16px 15px,#ff6b62 4.5px,transparent 5px),radial-gradient(circle at 34px 15px,#ffc247 4.5px,transparent 5px),radial-gradient(circle at 52px 15px,#3fd16e 4.5px,transparent 5px),linear-gradient(#1a2429,#141c20);border-bottom:1px solid #263338}
+.zoomable{cursor:zoom-in}
+.zoomable::after{content:"Enlarge";position:absolute;right:14px;bottom:14px;font:500 11px var(--mono);background:rgba(5,8,11,.85);border:1px solid var(--line);padding:6px 11px;border-radius:99px;opacity:0;transition:opacity .2s}
+.zoomable:hover::after,.zoomable:focus-visible::after{opacity:1}
+.glow{position:relative}
+.glow::before{content:"";position:absolute;inset:8% 6%;background:var(--grad);filter:blur(90px);opacity:.18;z-index:0;border-radius:50%}
+.glow>*{position:relative;z-index:1}
+/* overview feature rows (no card boxes) */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,90px);align-items:center}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,56px);margin-top:56px}
+@media(max-width:760px){.trio{grid-template-columns:1fr}}
+.trio>div{border-top:2px solid var(--line);padding-top:22px;position:relative}
+.trio>div::before{content:"";position:absolute;left:0;top:-2px;width:56px;height:2px;background:var(--grad)}
+.trio b{font:500 13px var(--mono);color:var(--g1)}
+.trio h4{font-size:clamp(20px,2vw,24px);margin:10px 0 8px}
+.trio p{color:var(--mute);font-size:15px;max-width:34ch}
+.rows{display:grid;margin-top:34px}
+.rows div{display:grid;grid-template-columns:48px 1fr;gap:16px;padding-block:22px;border-top:1px solid var(--line)}
+.rows div:last-child{border-bottom:1px solid var(--line)}
+.rows b{font:500 13px var(--mono);color:var(--g1);padding-top:4px}
+.rows h4{font-size:20px;margin-bottom:6px}
+.rows p{color:var(--mute);font-size:15px}
+/* role */
+.roles{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
+.roles div{padding:28px 24px 8px 0}
+.roles div+div{padding-left:24px;border-left:1px solid var(--line)}
+.roles h4{font-size:20px;margin:14px 0 8px}
+.roles p{color:var(--mute);font-size:15px}
+.roles em{font:500 12px var(--mono);color:var(--g1);font-style:normal}
+@media(max-width:900px){.roles{grid-template-columns:1fr 1fr}.roles div:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:560px){.roles{grid-template-columns:1fr}.roles div,.roles div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+.lead2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);margin-top:48px;padding-top:40px;border-top:1px solid var(--line)}
+@media(max-width:760px){.lead2{grid-template-columns:1fr}}
+.lead2 h3{font-size:clamp(22px,2.6vw,30px);margin:12px 0 10px}
+.lead2 p{color:var(--mute)}
+/* problem */
+.prob{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px);margin-top:56px}
+@media(max-width:760px){.prob{grid-template-columns:1fr}}
+.prob>div{border-radius:32px;padding:clamp(28px,4vw,48px)}
+.prob .bad{background:#120d0d;border:1px solid #2a1818}
+.prob .good{background:linear-gradient(160deg,#2a1710,#1d1270);border:1px solid #4a2a1a}
+.prob h3{font-size:clamp(24px,3vw,34px);margin:14px 0 22px}
+.prob ul{list-style:none;padding:0;margin:0;display:grid;gap:14px;color:#b6c4c6}
+.prob li{padding-left:26px;position:relative}
+.prob .bad li::before{content:"×";position:absolute;left:0;color:#ff7b6b;font-weight:700}
+.prob .good li::before{content:"✓";position:absolute;left:0;color:var(--g1);font-weight:700}
+.quote{font:700 clamp(22px,2.6vw,32px)/1.3 var(--disp);letter-spacing:-.015em;max-width:34ch;margin:0 auto;color:#dfe9e8}
+/* flow diagram */
+.fdia{margin-top:48px;border-top:1px solid #1d2a30;border-bottom:1px solid #1d2a30;background:#070c0f radial-gradient(circle,#1a272d 1px,transparent 1.5px) 0 0/22px 22px;overflow:hidden}
+.fdia .bhead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px max(22px,calc((100% - 1148px)/2));border-bottom:1px solid #16222a;font:500 12px var(--mono);color:var(--mute)}
+.fleg{display:inline-flex;align-items:center;gap:8px}.fleg i{width:8px;height:8px;border-radius:50%;background:var(--grad)}
+.fscroll{overflow-x:auto;padding:10px 0 24px;scrollbar-width:thin;scrollbar-color:#2a3a40 transparent}
+.fsizer{margin:0 auto;position:relative}
+.fstage{position:absolute;left:0;top:0;transform-origin:0 0}
+.fsvg{position:absolute;inset:0;pointer-events:none}
+.fsvg .ln{fill:none;stroke:url(#lnn);stroke-width:2;stroke-dasharray:6 5;animation:dash 1.6s linear infinite}
+.fsvg .ln.out{stroke:#5b6a70}
+.fsvg .ptxt{fill:#8d9ea1;font:500 10px var(--mono);letter-spacing:.16em}
+.fn{position:absolute}
+.fn .shot{border-radius:12px;box-shadow:0 18px 40px -20px rgba(0,0,0,.9);transition:transform .3s,border-color .3s,box-shadow .3s}
+.fn:hover .shot{transform:translateY(-4px);border-color:#EB205E;box-shadow:0 24px 50px -20px rgba(235,32,94,.45)}
+.fn .shot img{display:block;width:100%;height:auto;pointer-events:none}
+.fn .shot::after{display:none}
+.fn .shot::before{height:18px;background:radial-gradient(circle at 11px 9px,#ff6b62 3px,transparent 3.5px),radial-gradient(circle at 24px 9px,#ffc247 3px,transparent 3.5px),radial-gradient(circle at 37px 9px,#3fd16e 3px,transparent 3.5px),#161f24}
+.fn b{display:block;margin-top:10px;font:700 15px var(--disp);letter-spacing:-.01em;color:#fff}
+.fn>span{display:block;font:500 11px var(--mono);color:var(--mute);margin-top:2px}
+.start{position:absolute;padding:6px 14px;border-radius:999px;border:1px solid #3a2a31;background:rgba(235,32,94,.1);font:500 11px var(--mono);color:#ffb3c6}
+.fc{position:absolute;padding:16px 16px 14px;border-radius:16px;background:#0e161b;border:1px solid #243138;box-shadow:0 18px 40px -22px rgba(0,0,0,.9)}
+.fc h5{display:flex;align-items:center;gap:8px;margin:0 0 12px;font:700 14px var(--disp);color:#fff;letter-spacing:-.01em}
+.fc h6{margin:14px 0 8px;font:500 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--g1)}
+.fc .cn{margin:10px 0 0;font:500 11px var(--mono);color:var(--mute)}
+.nb{font:600 10px var(--mono);font-style:normal;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--grad);color:#fff}
+.chs{display:flex;flex-wrap:wrap;gap:6px}
+.c2{padding:5px 10px;border-radius:999px;border:1px solid #2a3a40;background:#121c22;font:500 11.5px var(--body);color:#d4dfe0}
+.c2.k{border-color:#4a2a37;background:rgba(235,32,94,.1);color:#ffd0dc}
+.av2{width:40px;height:40px;border-radius:50%;background:var(--grad);display:grid;place-items:center;margin:0 auto 12px}
+.inp{display:block;height:20px;border-radius:6px;border:1px solid #2b3b42;background:#0b1316;margin-bottom:8px}
+.btn2{display:block;height:24px;border-radius:12px;background:var(--grad);font:600 11px/24px var(--body);font-style:normal;color:#fff;text-align:center;margin-top:4px}
+.oauth{display:grid;gap:8px}.oauth span{display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:10px;border:1px solid #2a3a40;background:#121c22;font:600 12.5px var(--body);color:#fff}
+.menu{list-style:none;margin:0;padding:0;display:grid;gap:6px;font:500 13px var(--body);color:#d4dfe0}
+.menu>li{padding:8px 12px;border-radius:10px;background:#121c22;border:1px solid #1f2d33}
+.menu>li.out{color:#ff8fab;border-color:#4a2a37;background:rgba(235,32,94,.08)}
+.menu>li.open{border-color:#4a3a2a}.menu>li.open .chs{margin-top:8px}
+.menu>li.foot.set{border-style:solid;border-color:#7a4a2a;background:rgba(246,147,34,.1);color:#ffd9ae}
+.menu>li.foot{margin-top:6px;border-style:dashed;color:var(--mute)}
+.menu small{display:block;margin-top:3px;font:500 10.5px var(--mono);color:var(--mute)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tiles i{display:grid;place-items:center;height:48px;border-radius:10px;background:linear-gradient(135deg,#1c2a31,#121c22);border:1px solid #243138}
+.tiles i.add{border:1.5px dashed #EB205E;background:rgba(235,32,94,.08);color:#ff8fab;font:600 22px var(--body);font-style:normal}
+.spanel{position:absolute;border:1px dashed #2a3a40;border-radius:22px;background:rgba(255,255,255,.02)}
+.spanel>b{position:absolute;left:20px;top:12px;font:500 11px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#8d9ea1}
+@media(max-width:700px){.fdia .bhead .fleg{display:none}}
+/* personas */
+.pwrap{display:grid;grid-template-columns:1fr;gap:22px;margin-top:44px}
+.plist{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+@media(max-width:760px){.plist{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}.plist::-webkit-scrollbar{display:none}}
+.pc{display:flex;align-items:center;gap:11px;text-align:left;padding:6px 16px 6px 6px;border-radius:999px;background:#0d1270;border:1px solid #232b45;color:var(--fg);font:inherit;cursor:pointer;flex:0 0 auto;transition:background .2s,border-color .2s,transform .2s}
+.pc:hover{border-color:#4b5390;transform:translateY(-1px)}
+.pc img{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;filter:grayscale(.55);transition:filter .25s}
+.pc[aria-pressed="true"] img,.pc:hover img{filter:none}
+.pc .cap{display:block;min-width:0;white-space:nowrap}
+.pc .cap h3{font-size:14px;margin:0;letter-spacing:-.01em}
+.pc .cap small{display:block;font:500 11px var(--mono);color:#8f97c2;margin-top:1px}
+.pc[aria-pressed="true"]{background:linear-gradient(120deg,rgba(99,102,241,.32),rgba(168,85,247,.2));border-color:#8b8dfa}
+.pdet{padding:clamp(20px,3.4vw,40px);border-radius:30px;background:radial-gradient(600px 300px at 0 0,rgba(99,102,241,.16),transparent 70%),linear-gradient(160deg,#10142b,#0a0f1a);border:1px solid #2a3350}
+.phead{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:clamp(16px,2.6vw,30px);padding-bottom:clamp(20px,3vw,30px);border-bottom:1px solid #232b45}
+@media(max-width:860px){.phead{grid-template-columns:auto 1fr}.phead blockquote{grid-column:1/-1}}
+.pav{width:clamp(84px,10vw,120px);aspect-ratio:1;border-radius:50%;padding:3px;background:var(--grad);position:relative}
+.pav img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;border:3px solid #0d1124}
+.pname{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#a9abff}
+.pdet h3{font-size:clamp(26px,3vw,36px);margin:6px 0 0;letter-spacing:-.02em;color:#fff}
+.pdet blockquote{margin:0;position:relative;padding-left:clamp(0px,2.4vw,28px);border-left:0;font:700 clamp(17px,1.7vw,21px)/1.4 var(--disp);letter-spacing:-.01em;color:#dfe3ff}
+@media(min-width:861px){.pdet blockquote{border-left:2px solid #3b4380;padding-left:28px}}
+.pcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(20px,3vw,30px)}
+@media(max-width:860px){.pcols{grid-template-columns:1fr}}
+.pcol{padding:20px 22px;border-radius:20px;background:#0c1124;border:1px solid #232b45}
+.pcol h4{display:flex;align-items:center;gap:10px;font:600 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#c3c5ff;margin:0 0 14px}
+.pcol h4 i{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:rgba(99,102,241,.18);color:#a9abff;flex:0 0 auto}
+.pcol h4 svg{width:16px;height:16px}
+.pcol ul{margin:0;padding:0;list-style:none;color:#b7bddb;font-size:14.5px;display:grid;gap:10px}
+.pcol li{position:relative;padding-left:18px}
+.pcol li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:#6b6ee8}
+.pcol.sol{background:linear-gradient(160deg,rgba(99,102,241,.2),rgba(168,85,247,.1));border-color:#4a4f9c}
+.pcol.sol li::before{background:var(--grad)}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+/* real cases */
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,5vw,72px);align-items:center;margin-top:clamp(56px,8vw,100px)}
+.case.flip .ph{order:2}
+@media(max-width:860px){.case,.case.flip{grid-template-columns:1fr}.case.flip .ph{order:0}}
+.ph{position:relative}
+.ph .main{border-radius:32px;overflow:hidden;border:1px solid #1d2a30;padding:9% 8% 20% 8%;background:radial-gradient(500px 300px at 20% 0,rgba(246,147,34,.28),transparent 70%),radial-gradient(500px 300px at 100% 100%,rgba(235,32,94,.24),transparent 70%),#0a1519}
+.ph .main .win{border-radius:12px;overflow:hidden;border:1px solid #2b3b42;box-shadow:0 30px 60px -20px rgba(0,0,0,.95);background:#0b0f17}
+.ph .main .win::before{content:"";display:block;height:24px;background:radial-gradient(circle at 13px 12px,#ff6b62 3.5px,transparent 4px),radial-gradient(circle at 27px 12px,#ffc247 3.5px,transparent 4px),radial-gradient(circle at 41px 12px,#3fd16e 3.5px,transparent 4px),#161f24}
+.ph .main img{width:100%;height:auto;display:block}
+.ph .float{position:absolute;right:-4%;bottom:-8%;width:62%;border-radius:16px;overflow:hidden;border:1px solid #2b3b42;box-shadow:0 30px 60px -20px rgba(0,0,0,.9)}
+.ph .float img{display:block;width:100%}
+.ph .float::before{content:"";display:block;height:20px;background:radial-gradient(circle at 11px 10px,#ff6b62 3px,transparent 3.5px),radial-gradient(circle at 24px 10px,#ffc247 3px,transparent 3.5px),radial-gradient(circle at 37px 10px,#3fd16e 3px,transparent 3.5px),#161f24}
+.flip .ph .float{right:auto;left:-4%}
+@media(max-width:560px){.ph .float{right:0}.flip .ph .float{left:0}}
+.live2{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(10px,2vw,24px);padding-top:clamp(24px,3vw,40px);border-top:1px solid #2a3350}
+@media(max-width:860px){.live2{grid-template-columns:1fr}}
+.live2 .kicker{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#a9abff}
+.live2 h3{font-size:clamp(24px,3vw,34px)!important;margin:10px 0 12px!important;background:none!important;-webkit-text-fill-color:#fff;color:#fff}
+.live2 p{color:var(--mute);margin:0}
+.live2 .steps3 div{border-left-color:#8b8dfa}.live2 .steps3 b{color:#a9abff}
+.live2 .ph .main{--a:rgba(99,102,241,.38);--b:rgba(168,85,247,.28);border-radius:26px;overflow:hidden;border:1px solid #2a3350;padding:8% 7% 18% 7%;background:radial-gradient(420px 260px at 15% 0,var(--a),transparent 70%),radial-gradient(420px 260px at 100% 100%,var(--b),transparent 70%),radial-gradient(circle,#ffffff14 1px,transparent 1.4px) 0 0/22px 22px,#0b1020}
+.live2 .ph .main .win{background:#0b0f17}
+.case h3{font-size:clamp(28px,3.6vw,42px);margin:14px 0 16px}
+.case p{color:var(--mute)}
+.steps3{display:grid;gap:14px;margin-top:26px}
+.steps3 div{padding-left:18px;border-left:2px solid var(--g1)}
+.steps3 b{display:block;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--g1);margin-bottom:3px}
+.steps3 span{color:#c0cfd0;font-size:15px}
+/* how it works */
+.how{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:56px;align-items:start}
+@media(max-width:900px){.how{grid-template-columns:1fr}}
+.tabs{display:grid;gap:0}
+.stp{background:none;border:0;border-top:1px solid var(--line);text-align:left;padding:20px 0;color:var(--mute);cursor:pointer;font:inherit;display:grid;grid-template-columns:44px 1fr;gap:6px}
+.stp:last-child{border-bottom:1px solid var(--line)}
+.stp b{font:500 13px var(--mono);color:#42565a;padding-top:6px}
+.stp h4{font-size:21px;color:inherit}
+.stp p{grid-column:2;font-size:14.5px;display:none;margin-top:6px}
+.stp[aria-selected="true"]{color:var(--fg)}
+.stp[aria-selected="true"] b{color:var(--g1)}
+.stp[aria-selected="true"] p{display:block;color:var(--mute)}
+@media(max-width:900px){.tabs{grid-template-columns:repeat(3,1fr)}.stp{border-top:2px solid var(--line);padding:14px 8px 0 0;grid-template-columns:1fr}.stp p{display:none!important}.stp[aria-selected="true"]{border-top-color:var(--g1)}.stp h4{font-size:15px}}
+.sname{font:500 12px var(--mono);color:var(--mute);margin-top:14px}
+/* information architecture */
+.stairs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:64px;position:relative;align-items:start}
+.stairs::before{content:"";position:absolute;left:3%;right:3%;top:0;height:2px;background:var(--grad);opacity:.35}
+.lv{position:relative;padding-top:34px;transition:opacity .25s,transform .35s}
+.lv:nth-child(2){padding-top:60px}.lv:nth-child(3){padding-top:86px}.lv:nth-child(4){padding-top:112px}.lv:nth-child(5){padding-top:138px}
+.lv::after{content:"";position:absolute;left:8px;top:10px;bottom:auto;width:2px;height:calc(100% - 10px);background:linear-gradient(var(--g1),transparent 70%);opacity:.25;z-index:-1}
+.lv::before{content:"";position:absolute;top:-8px;left:0;width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--g1);box-shadow:0 0 18px rgba(246,147,34,.5)}
+.lv .num{font:800 clamp(64px,8vw,104px)/.9 var(--disp);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px rgba(246,147,34,.55);transition:all .3s}
+.lv h4{font-size:clamp(20px,2vw,24px);margin:8px 0 6px}
+.lv .sub{font-size:13px;color:var(--mute);margin-bottom:14px;min-height:2.6em}
+.lv ul{list-style:none;padding:0;margin:0;display:grid;gap:7px}
+.lv li{font:500 13.5px var(--body);color:#d0dedd;padding:9px 12px;border-radius:12px;background:rgba(255,255,255,.04);display:flex;align-items:center;gap:9px}
+.lv li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--g1);flex:0 0 auto}
+.stairs:hover .lv{opacity:.45}
+.stairs .lv:hover{opacity:1;transform:translateY(-6px)}
+.lv:hover .num{-webkit-text-stroke-color:transparent;background:var(--grad);-webkit-background-clip:text;background-clip:text}
+.lv:hover li{background:rgba(246,147,34,.1)}
+@media(max-width:1000px){.stairs{grid-template-columns:1fr 1fr;row-gap:40px}.stairs::before{display:none}.lv,.lv:nth-child(n){padding-top:34px}.stairs:hover .lv{opacity:1}}
+@media(max-width:560px){.stairs{grid-template-columns:1fr}}
+/* compare */
+.cmp{position:relative;aspect-ratio:1800/950;--p:50%;user-select:none;margin-top:52px}
+.cmp>*{position:absolute;inset:0}
+.cmp img{width:100%;height:100%;object-fit:cover}
+.cmp .wf{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.cmp .wf svg{width:100%;height:100%;display:block}
+.cmp .bar{inset:0 auto 0 var(--p);width:2px;background:var(--g1);pointer-events:none}
+.cmp .bar::after{content:"\2194";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--grad);color:var(--ink);display:grid;place-items:center;font-size:20px;font-weight:700}
+.cmp input{opacity:0;cursor:ew-resize;width:100%;height:100%;margin:0}
+.tag{position:absolute;top:14px;font:500 11px var(--mono);letter-spacing:.1em;background:rgba(5,8,11,.88);color:#fff;padding:7px 12px;border-radius:99px;z-index:2;border:1px solid #2b3b42}
+.cmp .tl{left:14px}.cmp .tr{right:14px}
+/* stats */
+
+.lf{margin-top:48px}
+.lfsteps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}
+.lfsteps button{background:var(--panel);border:1px solid var(--line);color:var(--mute);border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:center;cursor:pointer;font:600 14px var(--body);text-align:left;transition:.2s}
+.lfsteps button b{font:700 12px var(--mono);color:var(--mute)}
+.lfsteps button.on{color:var(--fg);border-color:transparent;background:linear-gradient(var(--panel),var(--panel)) padding-box,var(--grad) border-box;border:1px solid transparent}
+.lfsteps button.on b{color:var(--g1)}
+.lfstage{position:relative;aspect-ratio:1440/1010;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 80px rgba(0,0,0,.5);background:#111}
+.lfstage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.lfstage img:first-child{opacity:1}
+.lfbadge{position:absolute;right:14px;bottom:14px;padding:7px 14px;border-radius:99px;background:rgba(5,8,11,.85);color:#fff;font:700 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid rgba(255,255,255,.2)}
+.lfctl{display:flex;gap:16px;align-items:center;margin-top:18px}
+.lfctl button{border:0;border-radius:99px;padding:11px 20px;background:var(--grad);color:#fff;font:700 14px var(--body);cursor:pointer;white-space:nowrap}
+.lfctl input{flex:1;accent-color:#EB205E;height:6px}
+.lfcap{text-align:center;color:var(--mute);margin-top:16px;font-size:15px;min-height:46px}
+@media(max-width:700px){.lfsteps{grid-template-columns:repeat(2,1fr)}}
+
+.cmpw{margin-top:44px}.cmps{overflow-x:auto;border:1px solid var(--line);border-radius:22px;background:var(--panel)}
+.ct{width:100%;min-width:760px;border-collapse:collapse;font-size:14px}
+.ct th,.ct td{padding:15px 14px;text-align:center;border-top:1px solid var(--line)}
+.ct thead th{border-top:0;font:700 14px var(--disp);color:var(--fg);padding:20px 14px}
+.ct tbody th{text-align:left;font-weight:500;color:#cfdadc;width:30%;padding-left:22px}
+.ct .k{background:linear-gradient(180deg,rgba(235,32,94,.16),rgba(246,147,34,.08));color:var(--fg)}
+.ct thead .k{display:table-cell}.ct thead .k img{height:18px;width:auto;vertical-align:middle;margin-right:8px}
+.ct .bf td,.ct .bf th{font-size:12.5px;color:var(--mute)}.ct .bf .k{color:#ffd9a8}
+.m{display:inline-block;width:18px;height:18px;border-radius:50%;border:2px solid #4b5b61;vertical-align:middle;position:relative}
+.m.f{background:#4ade9b;border-color:#4ade9b}.k .m.f{box-shadow:0 0 14px rgba(74,222,155,.5)}
+.m.p{border-color:#F69322;background:linear-gradient(90deg,#F69322 50%,transparent 50%)}
+.leg{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-top:16px;color:var(--mute);font-size:13px}.leg span{display:flex;align-items:center;gap:8px}.leg .m{width:14px;height:14px}
+
+/* table v2 */
+.cmps{background:linear-gradient(180deg,#0f181d,#0b1317);border-radius:26px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.ct{border-collapse:separate;border-spacing:0}
+.ct thead th{padding:26px 12px 18px;vertical-align:bottom}
+.ct .lchip{display:inline-flex;align-items:center;justify-content:center;min-width:52px;height:52px;padding:0 12px;border-radius:16px;background:#fff;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.ct .lchip .lgo{display:block}
+.ct .ini{font:800 14px var(--disp);color:#44505a;letter-spacing:-.02em}
+.ct .nm{display:block;margin-top:10px;font:700 14px var(--disp)}
+.ct thead .k{position:relative;background:linear-gradient(180deg,rgba(235,32,94,.30),rgba(246,147,34,.10));border-radius:20px 20px 0 0;border:1px solid rgba(246,147,34,.45);border-bottom:0;padding-top:34px}
+.ct thead .k img{margin:0;vertical-align:baseline}
+.ct .rb{position:absolute;top:-1px;left:50%;transform:translateX(-50%);background:var(--grad);color:#fff;font:700 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:0 0 10px 10px;white-space:nowrap}
+.ct tbody td.k{background:linear-gradient(180deg,rgba(235,32,94,.10),rgba(246,147,34,.05));border-left:1px solid rgba(246,147,34,.45);border-right:1px solid rgba(246,147,34,.45)}
+.ct tbody tr:last-child td.k{border-bottom:1px solid rgba(246,147,34,.45);border-radius:0 0 20px 20px}
+.ct tbody tr:not(.bf):hover th,.ct tbody tr:not(.bf):hover td:not(.k){background:rgba(255,255,255,.035)}
+.ct tbody th{color:#e3ecee;font-size:14.5px}
+.m{width:26px;height:26px;border-radius:9px;border:0;display:inline-grid;place-items:center}
+.m.f{background:rgba(74,222,155,.18);box-shadow:inset 0 0 0 1.5px rgba(74,222,155,.55)}
+.m.f::after{content:"";width:6px;height:11px;border:solid #4ade9b;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.k .m.f{background:rgba(74,222,155,.28);box-shadow:inset 0 0 0 1.5px #4ade9b,0 0 18px rgba(74,222,155,.45)}
+.m.p{background:rgba(246,147,34,.14);box-shadow:inset 0 0 0 1.5px rgba(246,147,34,.55)}
+.m.p::after{content:"";width:11px;height:11px;border-radius:50%;background:linear-gradient(90deg,#F69322 50%,transparent 50%);box-shadow:inset 0 0 0 1.5px #F69322}
+.m.n{background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.14)}
+.m.n::after{content:"";width:10px;height:2px;border-radius:2px;background:#5b6b72}
+.leg .m{width:20px;height:20px;border-radius:7px}.leg .m.f::after{width:5px;height:9px;border-width:0 2px 2px 0}.leg .m.p::after{width:9px;height:9px}.leg .m.n::after{width:8px}
+.cins{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.cins article{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px}
+.cins b{font:700 13px var(--mono);color:var(--g1)}.cins h4{font:700 19px var(--disp);margin:10px 0 8px}.cins p{color:#b5c3c5;font-size:14.5px;line-height:1.6;margin:0}
+.honest{margin-top:18px;border:1px dashed #3b4a50;border-radius:20px;padding:22px 26px}.honest h4{font:700 15px var(--disp);margin:0 0 6px}.honest p{margin:0;color:#b5c3c5;font-size:14.5px;line-height:1.6}
+.src{margin-top:22px;font-size:12.5px;color:var(--mute);line-height:1.6;text-align:center;max-width:860px;margin-inline:auto}.src a{color:#cfdadc}
+.svbtn{margin-top:auto;align-self:flex-start;border:0;border-radius:99px;padding:11px 18px;background:var(--grad);color:#fff;font:700 13px var(--body);cursor:pointer;position:relative;z-index:2}
+.survey{margin-top:22px;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:24px 28px}.survey h4{font:700 16px var(--disp);margin:0 0 10px}.survey ol{margin:0;padding-left:20px;color:#b5c3c5;font-size:14.5px;line-height:1.8}
+@media(max-width:800px){.cins{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px;text-align:center}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr;row-gap:36px}}
+.stats b{display:block;font:800 clamp(48px,7vw,88px)/1 var(--disp);letter-spacing:-.04em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats span{color:var(--mute);font-size:14px}
+/* gallery */
+.gal{columns:3 320px;column-gap:18px;margin-top:56px}
+.gal figure{margin:0 0 18px;break-inside:avoid}
+.gal figcaption{font:500 12px var(--mono);color:var(--mute);margin-top:10px;padding-left:4px}
+/* faq */
+.faq{max-width:820px;margin:56px auto 0}
+.faq details{border-top:1px solid var(--line);padding:22px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:48px 1fr 24px;align-items:center;font:700 clamp(18px,2.2vw,22px) var(--disp);letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary b{font:500 13px var(--mono);color:var(--g1)}
+.faq summary::after{content:"+";font-size:26px;color:var(--g1);justify-self:end;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:14px 24px 0 48px;color:var(--mute)}
+/* closing */
+.close{text-align:center;border-radius:40px;padding:clamp(56px,8vw,104px) 24px;background:radial-gradient(520px 320px at 15% 0,rgba(235,32,94,.28),transparent 70%),radial-gradient(520px 320px at 85% 100%,rgba(246,147,34,.26),transparent 70%),linear-gradient(180deg,#0d1519,#080d10);border:1px solid #1f2e34;position:relative;overflow:hidden;isolation:isolate}
+.close::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,#ffffff0d 1px,transparent 1px) 0 0/48px 48px;-webkit-mask-image:radial-gradient(ellipse at center,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at center,#000 20%,transparent 75%)}
+.close .orb{position:absolute;z-index:-1;border-radius:50%;border:1px solid rgba(246,147,34,.25);animation:orb 9s ease-in-out infinite}
+.close .o1{width:320px;height:320px;left:-120px;bottom:-140px}.close .o2{width:200px;height:200px;right:-60px;top:-70px;border-color:rgba(235,32,94,.3);animation-delay:-4s}
+@keyframes orb{50%{transform:translateY(-16px) scale(1.04)}}
+.close .herologo{position:static;width:clamp(110px,12vw,150px);margin:0 auto}
+.close h2{margin:24px auto 0;max-width:16ch}
+.byl{display:grid;justify-items:center;gap:6px;margin-top:30px}
+.byl .bav{width:92px;height:92px;border-radius:50%;padding:3px;background:var(--grad);position:relative;margin-bottom:10px}
+.byl .bav img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:top;border:3px solid #0a1014;box-sizing:border-box;display:block}
+.byl .bav::after{content:"";position:absolute;right:4px;bottom:4px;width:18px;height:18px;border-radius:50%;background:#3fd16e;border:3px solid #0a1014;box-sizing:border-box;animation:onl 2s ease-out infinite}
+.byl small{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.byl b{font:800 clamp(30px,4.4vw,46px)/1.05 var(--disp);letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.byl span{margin-top:8px;display:inline-flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center;font:600 15px var(--body);color:#fff;padding:9px 20px;border-radius:99px;background:rgba(255,255,255,.07);border:1px solid #33454c}
+.byl span i{font-style:normal;color:var(--mute);font-weight:500}
+.close .cta{margin-top:32px}
+section:has(.close){padding-bottom:0}
+.finale{position:relative;overflow:hidden;isolation:isolate;padding-block:clamp(72px,9vw,128px);background:radial-gradient(700px 420px at 12% 0,rgba(235,32,94,.26),transparent 70%),radial-gradient(700px 420px at 88% 100%,rgba(246,147,34,.24),transparent 70%),linear-gradient(180deg,#0d1519,#080d10);border-top:1px solid #1f2e34}
+.finale::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/56px 56px,linear-gradient(90deg,#ffffff0d 1px,transparent 1px) 0 0/56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 15%,transparent 78%);mask-image:radial-gradient(ellipse at 50% 30%,#000 15%,transparent 78%)}
+.finale .orb{position:absolute;z-index:-1;border-radius:50%;border:1px solid rgba(246,147,34,.25);animation:orb 9s ease-in-out infinite}
+.finale .o1{width:420px;height:420px;left:-150px;bottom:-160px}.finale .o2{width:260px;height:260px;right:-70px;top:60px;border-color:rgba(235,32,94,.3);animation-delay:-4s}
+.fhead{text-align:center}.fhead .herologo{width:clamp(110px,12vw,150px);margin:0 auto}.fhead h2{margin:24px auto 0;max-width:16ch}
+.fsep{height:1px;margin:clamp(48px,6vw,80px) auto clamp(40px,5vw,64px);max-width:var(--max,1200px);background:linear-gradient(90deg,transparent,#2a3a40,transparent)}
+.finale .about{margin-top:44px}
+.ftr{margin-top:0;border-top:1px solid #1b272c;padding:36px 0 30px}
+.ftr .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px 48px}
+.ftr .fb{display:flex;align-items:center;gap:12px;font:700 18px var(--disp);color:var(--fg)}
+.ftr .fb img{height:34px;width:auto}
+.ftr p{margin:14px 0 0;color:var(--mute);font-size:14px;max-width:34ch}
+.ftr h5{margin:0 0 14px;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.ftr ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:14px}
+.ftr a{color:#cfdadc;text-decoration:none;transition:color .2s}.ftr a:hover{color:var(--g1)}
+.ftr .fbot{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:24px;border-top:1px solid #1b272c;color:var(--mute);font-size:13px}
+@media(max-width:760px){.ftr .wrap{grid-template-columns:1fr}.byl{border-radius:24px}}
+@media(prefers-reduced-motion:reduce){.close .orb{animation:none}}
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(2,4,6,.94);z-index:50;display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.lb[hidden]{display:none}
+.lb .lbn{top:50%;transform:translateY(-50%);width:52px;height:52px;padding:0;display:grid;place-items:center;font-size:22px;background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(6px);z-index:2}
+.lb .lbn:hover{background:var(--grad);border-color:transparent}
+.lb .lbp{left:max(14px,env(safe-area-inset-left,0px));right:auto}
+.lb .lbx2{right:max(14px,env(safe-area-inset-right,0px))}
+.lb .lbn[hidden]{display:none}
+.lbdots{display:flex;gap:7px;justify-content:center;margin-top:12px;flex-wrap:wrap}
+.lbdots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.3);cursor:pointer}
+.lbdots i.on{background:var(--g1);width:22px;border-radius:99px}
+@media(max-width:700px){.lb .lbn{top:auto;bottom:18px;transform:none;width:46px;height:46px}.lb .lbp{left:18px}.lb .lbx2{right:18px}}
+.lb img{max-width:100%;max-height:calc(100vh - 90px);border-radius:12px}
+.lb p{color:#c4d2d3;font:500 13px var(--mono);margin-top:12px;text-align:center}
+.lb button{position:absolute;top:max(14px,env(safe-area-inset-top,0px));right:max(14px,env(safe-area-inset-right,0px));background:var(--grad);color:var(--ink);border:0;border-radius:99px;padding:10px 18px;font:700 14px var(--body);cursor:pointer}
+.reveal{transform:translateY(26px);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{transform:none;transition:none}.tilt{transition:none}.marq div{animation:none}.pc img{transition:none}}
+
+/* hero: fit logo-to-byline in one screen */
+.hero{padding-top:clamp(28px,4.2vw,56px)}
+.herologo{width:clamp(96px,9vw,128px)}
+.hero .wrap>div[style*="margin-top:18px"]{margin-top:12px!important}
+.hero .eyebrow{display:none}
+.hero h1{font-size:clamp(34px,5.6vw,76px);max-width:none;margin:14px auto 0;line-height:1.04}
+.hero h1 span{white-space:nowrap}
+.hero .lead{margin-top:14px;font-size:clamp(15px,1.25vw,18px);max-width:640px}
+.hero .rot{margin-top:14px}
+.hero .cta{margin-top:18px}
+.hero .me{margin-top:22px}
+@media(max-width:700px){.hero h1{font-size:clamp(30px,9vw,44px)}}
+</style>
+
+<nav aria-label="Site and case study"><div class="gbar"><div class="wrap"><a class="back" href="../" aria-label="Back to portfolio home">&larr; Home</a><span class="gl"><a href="../#work">Case studies</a><a href="../#about">About</a><a href="../#experience">Experience</a><a href="../#tools">Toolkit</a><a href="../#contact">Contact</a></span></div></div><div class="wrap"><b><img src="img/mark.svg" alt="" width="16" height="30">Kuick Studio</b>
+<a href="#overview">Overview</a><a href="#role">Role</a><a href="#problem">Problem</a><a href="#persona">Users</a><a href="#flow">Flow</a><a href="#ia">Structure</a><a href="#lowfi">Wireframes</a><a href="#system">System</a><a href="#tools">Tools</a><a href="#final">Screens</a><a href="#compare">Compare</a><a href="#results">Results</a><a href="#faq">Decisions</a></div></nav>
+
+<header class="hero" id="hero"><div class="wrap">
+  <img class="herologo" src="img/logo.svg" alt="Kuick Studio logo" width="164" height="91"><div style="margin-top:18px"><span class="pill"><i></i>Imagine, Create, Deploy – All in Minutes!</span></div><span class="eyebrow" style="margin-top:22px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></svg>UI/UX case study · No-code platform</span>
+  <h1>Build real apps without writing <span>a line of code.</span></h1>
+  <p class="lead">Kuick Studio lets designers, freelancers and product owners build web and mobile apps visually, connect data, and publish. This is how I designed it.</p>
+  <div class="rot" aria-live="off">Make <span id="rot">a booking app</span><i class="caret"></i> in minutes</div>
+  <div class="cta"><a class="btn p" href="#flow">See the user flow →</a><a class="btn" href="#final">Browse final screens</a></div>
+  <div class="me"><span class="av"><img src="img/navin.jpg" alt="Navin Sharma" width="420" height="420"></span><div class="mt"><b>Navin Sharma</b><span>Senior UX/UI Designer</span></div><span class="sep"></span><div class="mt"><span class="cur2"><i></i>Available</span><b>Immediately</b></div><span class="sep"></span><div class="mt"><span>Experience</span><b>About 10 years</b></div><span class="sep"></span><div class="mt"><span>Focus</span><b>Enterprise · SaaS · Web · Mobile</b></div></div>
+  <div class="stage" id="stage"><div class="tilt" id="tilt"><img src="img/n-hero2.jpg" alt="Kuick Studio visual editor with a landing page being designed" width="1440" height="1010">
+    <div class="pres" aria-label="Four collaborators online"><span class="dot"></span><span class="pt">4 collaborating</span><i style="--c:#ff6b8b">D</i><i style="--c:#4d94ff">F</i><i style="--c:#ffc247">P</i><i style="--c:#a78bfa">O</i></div>
+    <div class="live" id="live" aria-hidden="true"></div>
+    <div class="feed" id="feed" aria-hidden="true"></div></div></div>
+</div></header>
+
+<div class="marq" aria-hidden="true"><div><span>Visual editor</span><span>Action flows</span><span>Database connections</span><span>API tester</span><span>Workspaces and teams</span><span>Publish to web and mobile</span><span>Visual editor</span><span>Action flows</span><span>Database connections</span><span>API tester</span><span>Workspaces and teams</span><span>Publish to web and mobile</span></div></div>
+
+<section id="overview"><div class="wrap">
+  <div class="center reveal"><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Overview</span><h2 style="margin-top:16px;max-width:18ch">One workspace for the whole build</h2>
+    <p class="lead">Layout, logic, data and publishing used to live in separate tools. Kuick Studio brings the loop into one place, and I designed the experience from the editor to workspace settings.</p></div>
+  <div class="board reveal" style="margin-top:56px"><div class="bhead"><span>7 screens · drag or swipe</span><div><button type="button" id="bprev" aria-label="Previous">←</button><button type="button" id="bnext" aria-label="Next">→</button></div></div><div class="bscroll" id="bscroll" tabindex="0" aria-label="Screens board"><div class="btrack"><figure class="ab"><figcaption><i>01</i>Workspace · All workspaces</figcaption><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen" data-cap="Workspace · All workspaces"><img src="img/n-workspace.jpg" alt="Workspace · All workspaces" loading="lazy"></div></figure><figure class="ab"><figcaption><i>02</i>Project settings · General setup</figcaption><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen" data-cap="Project settings · General setup"><img src="img/n-general.jpg" alt="Project settings · General setup" loading="lazy"></div></figure><figure class="ab"><figcaption><i>03</i>Editor · Full page design</figcaption><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen" data-cap="Editor · Full page design"><img src="img/n-editor.jpg" alt="Editor · Full page design" loading="lazy"></div></figure><figure class="ab"><figcaption><i>04</i>Action flow · Visual logic</figcaption><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen" data-cap="Action flow · Visual logic"><img src="img/n-flow.jpg" alt="Action flow · Visual logic" loading="lazy"></div></figure><figure class="ab"><figcaption><i>05</i>Run · Web and mobile preview</figcaption><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen" data-cap="Run · Web and mobile preview"><img src="img/n-run.jpg" alt="Run · Web and mobile preview" loading="lazy"></div></figure><figure class="ab"><figcaption><i>06</i>Project settings · Analytics</figcaption><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen" data-cap="Project settings · Analytics"><img src="img/n-analytics.jpg" alt="Project settings · Analytics" loading="lazy"></div></figure><figure class="ab"><figcaption><i>07</i>Timeline · Scenes and layers</figcaption><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen" data-cap="Timeline · Scenes and layers"><img src="img/n-timeline.jpg" alt="Timeline · Scenes and layers" loading="lazy"></div></figure></div></div></div>
+  <div class="trio">
+    <div class="reveal"><b>01</b><h4>Visual development</h4><p>Components, canvas and a properties panel keep layout work visual.</p></div>
+    <div class="reveal"><b>02</b><h4>Backend and data</h4><p>Connect databases, test APIs and manage files without leaving the product.</p></div>
+    <div class="reveal"><b>03</b><h4>Enterprise readiness</h4><p>Workspaces, teams and connection management for real organizations.</p></div>
+  </div>
+</div></section>
+
+<section id="role" style="background:var(--bg2)"><div class="wrap">
+  <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>My role</span><h2 style="margin-top:16px;max-width:18ch">I led the design, end to end</h2>
+  <p class="lead">I led Kuick Studio's design from the first problem statement to the final screens, and mentored a small group of junior designers on the design system, design guidelines and layouts along the way.</p>
+  <div class="roles">
+    <div class="reveal"><em>01</em><h4>Structure</h4><p>Audiences, information architecture and the full set of user flows.</p></div>
+    <div class="reveal"><em>02</em><h4>Wireframes</h4><p>Layout skeletons for the editor, logic builder, data and settings.</p></div>
+    <div class="reveal"><em>03</em><h4>High fidelity</h4><p>A consistent dark interface with tokens, components and every state.</p></div>
+    <div class="reveal"><em>04</em><h4>Hand-off</h4><p>States and pseudo states documented so engineering builds it as designed.</p></div>
+  </div>
+  <div class="lead2 reveal"><div><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Leadership</span><h3>Owned the project from start to finish</h3><p>I set the design direction, made the key product and layout decisions, and kept every module consistent with one system.</p></div><div><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></svg>Mentoring</span><h3>Grew the team's design skills</h3><p>I coached junior designers on building the design system, writing the design guidelines and structuring layouts, and reviewed their work against the same standards.</p></div></div>
+</div></section>
+
+<section id="problem"><div class="wrap">
+  <div class="center"><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></svg>Problem statement</span><p class="quote" style="margin-top:20px">How might we let non-technical creators build and ship real apps, and still give them the control serious work needs?</p></div>
+  <div class="prob2 reveal">
+    <div class="pcard bad"><span class="ptag bad"><i></i>The problem</span><h3>What breaks without it</h3><ul><li><i class="ic x"></i><span>Small ideas wait weeks in a developer queue</span></li><li><i class="ic x"></i><span>UI, logic, data and publishing live in separate tools</span></li><li><i class="ic x"></i><span>Hand-offs lose design detail on the way to code</span></li><li><i class="ic x"></i><span>Simple builders hit a ceiling once logic gets real</span></li><li><i class="ic x"></i><span>No one sees how an app works or who changed it</span></li></ul></div>
+    <div class="hub" aria-hidden="true">
+      <svg viewBox="0 0 200 360" preserveAspectRatio="none"><g fill="none" stroke="#F69322" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="5 5" class="flow"><path d="M0 70H34q10 0 10 10v30q0 10 10 10h22q10 0 10 10v10q0 10 10 10"/><path d="M0 180H72"/><path d="M0 290H34q10 0 10-10v-30q0-10 10-10h22q10 0 10-10v-10q0-10 10-10"/><path d="M200 70H166q-10 0-10 10v30q0 10-10 10h-22q-10 0-10 10v10q0 10-10 10"/><path d="M200 180H128"/><path d="M200 290H166q-10 0-10-10v-30q0-10-10-10h-22q-10 0-10-10v-10q0-10-10-10"/></g></svg>
+      <div class="core"><img src="img/mark.svg" alt=""></div>
+    </div>
+    <div class="pcard good"><span class="ptag good"><i></i>The solution</span><h3>How Kuick Studio solves it</h3><ul><li><i class="ic ok"></i><span>Build and publish visually, with no developer needed</span></li><li><i class="ic ok"></i><span>One workspace for screens, logic, data and publishing</span></li><li><i class="ic ok"></i><span>What you design on the canvas is what ships</span></li><li><i class="ic ok"></i><span>Triggers, actions, APIs and databases when apps get serious</span></li><li><i class="ic ok"></i><span>Visual action flows and team settings keep it readable and controlled</span></li></ul></div>
+  </div>
+  </div></section>
+
+<section id="persona" style="background:var(--bg2)"><div class="wrap">
+  <div class="center"><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 010 6.8M18 14.3c2.2.7 3.5 2.5 3.5 5.7"/></svg>Personas</span><h2 style="margin-top:16px;max-width:20ch">Who it is for, and how they use it</h2><p class="lead">Pick a person to see the problem they face and a real-life scenario of them using Kuick Studio.</p></div>
+  <div class="pwrap">
+    <div class="plist" id="pgrid" role="tablist" aria-label="Personas"><button class="pc" role="tab" data-i="0" aria-pressed="true"><img src="img/pp0.jpg" alt="" width="44" height="44" loading="lazy"><span class="cap"><h3>UI/UX Designer</h3><small>Dana</small></span></button><button class="pc" role="tab" data-i="1" aria-pressed="false"><img src="img/pp1.jpg" alt="" width="44" height="44" loading="lazy"><span class="cap"><h3>Freelancer</h3><small>Farid</small></span></button><button class="pc" role="tab" data-i="2" aria-pressed="false"><img src="img/pp2.jpg" alt="" width="44" height="44" loading="lazy"><span class="cap"><h3>Product Owner</h3><small>Emeka</small></span></button><button class="pc" role="tab" data-i="3" aria-pressed="false"><img src="img/pp3.jpg" alt="" width="44" height="44" loading="lazy"><span class="cap"><h3>Startup Founder</h3><small>Omar</small></span></button><button class="pc" role="tab" data-i="4" aria-pressed="false"><img src="img/pp4.jpg" alt="" width="44" height="44" loading="lazy"><span class="cap"><h3>Ops Manager</h3><small>Lena</small></span></button><button class="pc" role="tab" data-i="5" aria-pressed="false"><img src="img/pp5.jpg" alt="" width="44" height="44" loading="lazy"><span class="cap"><h3>Agency Owner</h3><small>Marco</small></span></button></div>
+    <div class="pdet" id="pdet" aria-live="polite">
+      <div class="phead"><div class="pav"><img id="p-img" alt="" width="360" height="360"></div><div class="pid"><span class="pname" id="p-name"></span><h3 id="p-title"></h3></div><blockquote id="p-q"></blockquote></div>
+      <div class="pcols">
+        <div class="pcol"><h4><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></svg></i>The problem</h4><ul id="p-p"></ul></div>
+        <div class="pcol"><h4><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg></i>Goals</h4><ul id="p-g"></ul></div>
+        <div class="pcol sol"><h4><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg></i>How Kuick Studio solves it</h4><ul id="p-a"></ul></div>
+      </div>
+      <div class="live2"><div class="ph"><div class="main"><div class="win"><img id="s-main" alt="" loading="lazy"></div></div><div class="float"><img id="s-float" alt="" loading="lazy"></div></div>
+        <div class="lt"><span class="kicker">In real life</span><h3 id="s-title"></h3><p id="s-text"></p><div class="steps3" id="s-steps"></div></div></div>
+    </div>
+  </div>
+  <p class="note">Illustrative personas and scenarios based on the product's target audiences. Portraits are generic stock photos used as placeholders; the screens are real Kuick Studio screens.</p>
+</div></section>
+
+<section id="flow" style="background:var(--bg2)"><div class="wrap">
+  <div class="center"><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="12" r="2.5"/><circle cx="5" cy="18" r="2.5"/><path d="M7.5 6H12a3 3 0 013 3v0M7.5 18H12a3 3 0 003-3v0"/></svg>User flow</span><h2 style="margin-top:16px">One place to set up and manage the whole product</h2><p class="lead">From sign-in to a published app or website, everything is managed inside one environment. Follow the flow below, then the four steps that sit on top of it.</p></div>
+  </div>
+<div class="fdia reveal"><div class="bhead"><span>Complete application flow</span><span class="fleg"><i></i>Open any screen to enlarge</span></div><div class="fscroll" id="fscroll"><div class="fsizer" id="fsizer"><div class="fstage" id="fstage" style="width:1320px;height:1400px"><svg class="fsvg" viewBox="0 0 1320 1400" width="1320" height="1400" aria-hidden="true"><defs><linearGradient id="lnn" gradientUnits="userSpaceOnUse" x1="0" x2="1320" y1="0" y2="0"><stop offset="0" stop-color="#EB205E"/><stop offset="1" stop-color="#F69322"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4z" fill="#F69322"/></marker></defs><path class="ln" d="M250 170H275V215"/><path class="ln" d="M250 385H275V215"/><path class="ln" d="M275 215H294" marker-end="url(#ah)"/><path class="ln" d="M520 402V416" marker-end="url(#ah)"/><path class="ln" d="M550 215H604" marker-end="url(#ah)"/><path class="ln" d="M840 215H894" marker-end="url(#ah)"/><path class="ln" d="M1150 362V565"/><path class="ln" d="M445 565H1150"/><path class="ln" d="M445 565V614" marker-end="url(#ah)"/><path class="ln" d="M770 565V614" marker-end="url(#ah)"/><path class="ln out" d="M20 600H8V170"/><path class="ln" d="M8 170H16" marker-end="url(#ah)"/><path class="ln" d="M590 1225H605V1345H1125V1294" marker-end="url(#ah)"/><path class="ln out" d="M135 698V1345H605"/><text x="455" y="557" class="ptxt">DESIGN</text><text x="780" y="557" class="ptxt">TOP BAR</text><text x="620" y="1337" class="ptxt">SETTINGS &middot; LEFT BAR</text><text x="148" y="1337" class="ptxt">SETTINGS &middot; AVATAR MENU</text><text x="24" y="592" class="ptxt" transform="rotate(0)"></text></svg><span class="start" style="left:20px;top:22px">Opens the Kuick Studio URL</span><div class="fc " style="left:20px;top:70px;width:230px"><h5>Login</h5><div class="av2"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-4 4-5.5 7-5.5s6 1.5 7 5.5"/></svg></div><i class="inp"></i><i class="inp"></i><i class="btn2">Log in</i><p class="cn">Existing profile</p></div><div class="fc " style="left:20px;top:300px;width:230px"><h5>No profile yet?</h5><p class="cn" style="margin:0 0 10px">Create one with</p><div class="oauth"><span><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></svg>Google</span><span><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</span></div></div><div class="fc " style="left:20px;top:500px;width:230px"><h5>Profile menu &middot; top right</h5><ul class="menu"><li>Manage workspace</li><li>Manage settings</li><li class="out">Sign out</li></ul><p class="cn">Available from every screen</p></div><div class="fn" style="left:300px;top:140px;width:250px"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge My Workspace" data-cap="My Workspace &middot; Where every login lands"><img src="img/n-workspace.jpg" alt="My Workspace" loading="lazy" width="1800" height="950"></div><b>My Workspace</b><span>Where every login lands</span></div><div class="fc ws" style="left:300px;top:420px;width:250px"><h5>Inside the workspace</h5><div class="chs"><span class="c2 ">All projects</span><span class="c2 ">General info</span><span class="c2 ">Teams</span><span class="c2 ">Account details</span></div></div><div class="fc " style="left:610px;top:140px;width:230px"><h5>All projects</h5><div class="tiles"><i></i><i></i><i></i><i class="add">+</i></div><p class="cn">Add new project</p></div><div class="fn" style="left:900px;top:140px;width:300px"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge Design canvas" data-cap="Design canvas &middot; Opens with the new project"><img src="img/n-chat.jpg" alt="Design canvas" loading="lazy" width="1800" height="950"></div><b>Design canvas</b><span>Opens with the new project</span></div><div class="fc " style="left:300px;top:620px;width:290px"><h5>Canvas &middot; left panel</h5><ul class="menu m2"><li>Page</li><li class="open">Add to page<div class="chs"><span class="c2 ">Page layouts</span><span class="c2 ">Elements</span><span class="c2 ">Components</span><span class="c2 ">Form components</span><span class="c2 ">Modals</span><span class="c2 ">Skeletons</span><span class="c2 ">Quick states</span></div></li><li>App services</li><li>APIs</li><li>Icons</li><li>Design system<small>Theme</small></li><li>Templates</li><li class="foot">Keyboard shortcuts</li><li class="foot">Reload<small>Discards unsaved changes</small></li><li class="foot set">Settings</li></ul></div><div class="fc top" style="left:620px;top:620px;width:300px"><h5>Top bar</h5><div class="chs"><span class="c2 ">Publish</span><span class="c2 ">Run</span><span class="c2 ">Save</span><span class="c2 ">Dark mode</span><span class="c2 ">Light mode</span></div><h6>Connectors &middot; child platforms</h6><div class="chs"><span class="c2 k">Kuick Diagram</span><span class="c2 k">Kuick Connect</span><span class="c2 k">Kuick Postman</span><span class="c2 k">Kuick Drive</span><span class="c2 k">Kuick API Builder</span><span class="c2 k">Kuick Workflow</span></div><p class="cn">Used together with Kuick Studio</p></div><div class="spanel" style="left:950px;top:600px;width:350px;height:690px"><b>Settings page</b></div><div class="fc " style="left:970px;top:640px;width:310px"><h5><i class="nb">1</i>General settings</h5><div class="chs"><span class="c2 ">Project setup</span><span class="c2 ">Currency</span><span class="c2 ">Language</span><span class="c2 ">Time zone</span><span class="c2 ">Theme</span><span class="c2 ">Environment</span><span class="c2 ">Storage</span><span class="c2 ">Members</span></div></div><div class="fc " style="left:970px;top:820px;width:310px"><h5><i class="nb">2</i>Mobile app development</h5><div class="chs"><span class="c2 ">Technology setup</span><span class="c2 ">App assets</span><span class="c2 ">Push notification</span><span class="c2 ">Publish permission</span><span class="c2 ">Deploy</span></div></div><div class="fc " style="left:970px;top:1000px;width:310px"><h5><i class="nb">3</i>Web app development</h5><div class="chs"><span class="c2 ">Technology setup</span><span class="c2 ">Web assets</span><span class="c2 ">Push notification</span><span class="c2 ">Pusher</span><span class="c2 ">SEO</span></div></div><div class="fc " style="left:970px;top:1148px;width:310px"><h5><i class="nb">4</i>Integrations</h5><div class="chs"><span class="c2 ">Google Analytics</span><span class="c2 ">Google Maps</span><span class="c2 ">AdMob</span></div></div></div></div></div></div>
+<p class="note" style="text-align:center;padding:0 16px">Screens shown are real Kuick Studio screens; the other nodes are simplified sketches of each area.</p>
+<div class="wrap" style="margin-top:56px"><div class="how">
+    <div class="tabs" role="tablist" id="steps"></div>
+    <div class="glow"><div class="shot zoomable" id="f-shot" tabindex="0" role="button" aria-label="Enlarge screen"><img id="f-img" alt="" width="1800" height="950"></div><p class="sname" id="f-name"></p></div>
+  </div>
+
+  
+</div></section>
+
+<section id="ia"><div class="wrap">
+  <div class="center"><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="2.5" y="16" width="6" height="5" rx="1"/><rect x="15.5" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M5.5 16v-4h13v4"/></svg>Information architecture</span><h2 style="margin-top:16px">Five levels, one mental model</h2><p class="lead">The product opens up one layer at a time, from the workspace down to the data. Hover a level to focus on it.</p></div>
+  <div class="stairs reveal">
+    <div class="lv"><div class="num">1</div><h4>Workspace</h4><p class="sub">Where teams and work live</p><ul><li>My projects</li><li>General info</li><li>Team</li><li>Connections</li></ul></div>
+    <div class="lv"><div class="num">2</div><h4>Project</h4><p class="sub">One app, set up and shipped</p><ul><li>Project setup</li><li>Pages and scenes</li><li>Publish and code</li></ul></div>
+    <div class="lv"><div class="num">3</div><h4>Editor</h4><p class="sub">Where screens get built</p><ul><li>Add to page</li><li>Properties</li><li>Color picker</li></ul></div>
+    <div class="lv"><div class="num">4</div><h4>Logic</h4><p class="sub">What happens, and when</p><ul><li>Triggers</li><li>Actions</li><li>States</li></ul></div>
+    <div class="lv"><div class="num">5</div><h4>Data</h4><p class="sub">What powers every screen</p><ul><li>DB connections</li><li>API tester</li><li>Storage</li></ul></div>
+  </div>
+</div></section>
+
+<section id="lowfi" style="background:var(--bg2)"><div class="wrap">
+  <div class="center"><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l3-1L19 7l-2-2L4 18z"/><path d="M15 5l2 2"/></svg>Low to high fidelity</span><h2 style="margin-top:16px">From skeleton to finished editor</h2><p class="lead">Drag the slider or press play to watch the editor grow from a rough sketch into the final screen.</p></div>
+  <div class="lf reveal" id="lf">
+    <div class="lfsteps" role="tablist">
+      <button class="on" data-i="0"><b>01</b><span>Sketch</span></button>
+      <button data-i="1"><b>02</b><span>Wireframe</span></button>
+      <button data-i="2"><b>03</b><span>Mid fidelity</span></button>
+      <button data-i="3"><b>04</b><span>Final design</span></button>
+    </div>
+    <div class="lfstage">
+      <img src="img/lf-sketch.jpg" alt="Hand-drawn sketch of the editor layout" width="1440" height="1010">
+      <img src="img/lf-wire.jpg" alt="Wireframe of the editor" width="1440" height="1010">
+      <img src="img/lf-mid.jpg" alt="Mid fidelity editor with placeholders" width="1440" height="1010">
+      <img src="img/lf-final.jpg" alt="Final Kuick Studio editor" width="1440" height="1010">
+      <span class="lfbadge" id="lfb">Sketch</span>
+    </div>
+    <div class="lfctl"><button id="lfplay" aria-label="Play">&#9654; Play</button><input type="range" min="0" max="300" value="0" id="lfin" aria-label="Move from sketch to final design"></div>
+    <p class="lfcap" id="lfcap"></p>
+  </div>
+  </div></section>
+
+<section id="system"><div class="wrap">
+  <div class="center reveal"><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 100 18c1.4 0 2-1 1.5-2-.6-1.2.2-2.5 1.6-2.5H17a4 4 0 004-4c0-5-4-9.5-9-9.5z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="14.5" cy="7" r="1"/></svg>Design guidelines</span><h2 style="margin-top:16px">The system behind every screen</h2><p class="lead">One typeface, a tight set of text styles and a small palette. I led the system and built it together with the junior designers I mentored.</p></div>
+  <div class="dsgrid reveal">
+    <div class="dstype">
+      <div class="aa">Aa</div>
+      <h3>Inter</h3><p class="dsm">Typeface for the whole product. Weights 400, 500 and 700.</p>
+      <div class="sty"><small>Heading · 700 · 24 / 32</small><div class="t-h">Build your app visually</div></div>
+      <div class="sty"><small>Subheading · 500 · 16 / 24</small><div class="t-s">Components, canvas and properties</div></div>
+      <div class="sty"><small>Body · 400 · 14 / 22</small><div class="t-b">Drag a component onto the canvas, then tune layout and size in the properties panel on the right.</div></div>
+      <div class="sty"><small>Caption · 400 · 12 / 18</small><div class="t-c">Enable computed view · Width · Overflow type</div></div>
+    </div>
+    <div class="dscol">
+      <h4 class="dsh">Color palette</h4>
+      <div class="sw" id="sw"></div>
+      <h4 class="dsh" style="margin-top:26px">In use</h4>
+      <div class="demo">
+        <div class="d-tabs"><span class="on">Design</span><span>Actions</span><span>State</span></div>
+        <label>Width</label><div class="d-in">100 <i>vw</i></div>
+        <div class="d-row"><button class="d-btn p">Publish</button><button class="d-btn">Save</button></div>
+      </div>
+    </div>
+  </div>
+  <p class="note center">Colors are sampled from the final screens. Confirm exact values against the Figma tokens.</p>
+</div></section>
+
+<section id="tools" style="background:var(--bg2)"><div class="wrap">
+  <div class="center reveal"><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 005 5L21 13l-8 8-4-4 8-8z" /><path d="M4 20l4-4"/></svg>Toolkit</span><h2 style="margin-top:16px;max-width:16ch">Everything I used to build it</h2><p class="lead">The design tools behind Kuick Studio, from the first workshop to the final hand-off.</p>
+  <a class="gbtn" href="#final">See the final screens <i>&#8599;</i></a></div>
+  <div class="tools reveal"><svg class="toolsvg" viewBox="0 0 1200 640" role="img" aria-label="Tools used: Figma, Gemini, Photoshop, Illustrator, Miro, Figma AI, After Effects, ChatGPT, Claude Code and Claude">
+<defs><linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient><radialGradient id="hg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F69322" stop-opacity=".22"/><stop offset="1" stop-color="#F69322" stop-opacity="0"/></radialGradient><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EB205E"/><stop offset=".5" stop-color="#F69322"/><stop offset="1" stop-color="#e8f1f0"/></linearGradient></defs>
+<circle cx="600" cy="310" r="260" fill="url(#hg)"/>
+<g fill="none" stroke="#8a6c63" stroke-opacity=".7" stroke-width="2"><path d="M156 110H324"/><path d="M416 110C500 110 520 250 548 290"/><path d="M286 310H538"/><path d="M156 510H324"/><path d="M416 510C500 510 520 370 548 330"/><path d="M1044 110H876"/><path d="M784 110C700 110 680 250 652 290"/><path d="M914 310H662"/><path d="M1044 510H876"/><path d="M784 510C700 510 680 370 652 330"/></g>
+<g fill="none" stroke="#F69322" stroke-width="3" stroke-linecap="round" stroke-dasharray="26 380" class="flow3"><path d="M156 110H324"/><path d="M416 110C500 110 520 250 548 290"/><path d="M286 310H538"/><path d="M156 510H324"/><path d="M416 510C500 510 520 370 548 330"/><path d="M1044 110H876"/><path d="M784 110C700 110 680 250 652 290"/><path d="M914 310H662"/><path d="M1044 510H876"/><path d="M784 510C700 510 680 370 652 330"/></g>
+<g class="tg" transform="translate(64 64)"><rect width="92" height="92" rx="26" fill="#1e1e1e"/><g transform="translate(31.7 24.6) scale(.75)"><path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" fill="#1ABCFE"/><path d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z" fill="#0ACF83"/><path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z" fill="#FF7262"/><path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" fill="#F24E1E"/><path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" fill="#A259FF"/></g><rect width="92" height="92" rx="26" fill="url(#gl)"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></g><g class="lab"><text x="110" y="182" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="16" fill="#e8f1f0">Figma</text><text x="110" y="202" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#8d9ea1">UI design and hand-off</text></g><g class="tg" transform="translate(324 64)"><defs><linearGradient id="gg1" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#4285F4"/><stop offset=".55" stop-color="#9B72CB"/><stop offset="1" stop-color="#D96570"/></linearGradient></defs><rect width="92" height="92" rx="26" fill="#1b1b20"/><path transform="translate(14.8 14.8) scale(2.6)" d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81" fill="url(#gg1)"/><rect width="92" height="92" rx="26" fill="url(#gl)"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></g><g class="lab"><text x="370" y="182" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="16" fill="#e8f1f0">Gemini</text><text x="370" y="202" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#8d9ea1">Research and ideas</text></g><g class="tg" transform="translate(194 264)"><clipPath id="c2"><rect width="92" height="92" rx="26"/></clipPath><g clip-path="url(#c2)"><rect width="92" height="92" fill="#31A8FF"/><path transform="scale(3.8333)" d="M9.85 8.42c-.37-.15-.77-.21-1.18-.2-.26 0-.49 0-.68.01-.2-.01-.34 0-.41.01v3.36c.14.01.27.02.39.02h.53c.39 0 .78-.06 1.15-.18.32-.09.6-.28.82-.53.21-.25.31-.59.31-1.03.01-.31-.07-.62-.23-.89-.17-.26-.41-.46-.7-.57zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.899c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.391 11.65c-.399.56-.959.98-1.609 1.22-.68.25-1.43.34-2.25.34-.24 0-.4 0-.5-.01s-.24-.01-.43-.01v3.209c.01.07-.04.131-.11.141H5.52c-.08 0-.12-.041-.12-.131V6.42c0-.07.03-.11.1-.11.17 0 .33 0 .56-.01.24-.01.49-.01.76-.02s.56-.01.87-.02c.31-.01.61-.01.91-.01.82 0 1.5.1 2.06.31.5.17.96.45 1.34.82.32.32.57.71.73 1.14.149.42.229.85.229 1.3.001.86-.199 1.57-.6 2.13zm7.091 3.89c-.28.4-.671.709-1.12.891-.49.209-1.09.318-1.811.318-.459 0-.91-.039-1.359-.129-.35-.061-.7-.17-1.02-.32-.07-.039-.121-.109-.111-.189v-1.74c0-.029.011-.07.041-.09.029-.02.06-.01.09.01.39.23.8.391 1.24.49.379.1.779.15 1.18.15.38 0 .65-.051.83-.141.16-.07.27-.24.27-.42 0-.141-.08-.27-.24-.4-.16-.129-.489-.279-.979-.471-.51-.18-.979-.42-1.42-.719-.31-.221-.569-.51-.761-.85-.159-.32-.239-.67-.229-1.021 0-.43.12-.84.341-1.21.25-.4.619-.72 1.049-.92.469-.239 1.059-.349 1.769-.349.41 0 .83.03 1.24.09.3.04.59.12.86.23.039.01.08.05.1.09.01.04.02.08.02.12v1.63c0 .04-.02.08-.05.1-.09.02-.14.02-.18 0-.3-.16-.62-.27-.96-.34-.37-.08-.74-.13-1.12-.13-.2-.01-.41.02-.601.07-.129.03-.24.1-.31.2-.05.08-.08.18-.08.27s.04.18.101.26c.09.11.209.2.34.27.229.12.47.23.709.33.541.18 1.061.43 1.541.73.33.209.6.49.789.83.16.318.24.67.23 1.029.011.471-.129.94-.389 1.331z" fill="#001E36"/></g><rect width="92" height="92" rx="26" fill="url(#gl)"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></g><g class="lab"><text x="240" y="382" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="16" fill="#e8f1f0">Photoshop</text><text x="240" y="402" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#8d9ea1">Image polish</text></g><g class="tg" transform="translate(64 464)"><clipPath id="c3"><rect width="92" height="92" rx="26"/></clipPath><g clip-path="url(#c3)"><rect width="92" height="92" fill="#FF9A00"/><path transform="scale(3.8333)" d="M10.53 10.73c-.1-.31-.19-.61-.29-.92-.1-.31-.19-.6-.27-.89-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29-.15.48-.3.98-.46 1.48-.14.51-.29.98-.44 1.4h2.54c-.06-.211-.14-.46-.23-.721-.09-.269-.18-.559-.27-.859zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zM14.7 16.83h-2.091c-.069.01-.139-.04-.159-.11l-.82-2.38H7.91l-.76 2.35c-.02.09-.1.15-.19.141H5.08c-.11 0-.14-.061-.11-.18L8.19 7.38c.03-.1.06-.21.1-.33.04-.21.06-.43.06-.65-.01-.05.03-.1.08-.11h2.59c.08 0 .12.03.13.08l3.65 10.3c.03.109 0 .16-.1.16zm3.4-.15c0 .11-.039.16-.129.16H16.01c-.1 0-.15-.061-.15-.16v-7.7c0-.1.041-.14.131-.14h1.98c.09 0 .129.05.129.14v7.7zm-.209-9.03c-.231.24-.571.37-.911.35-.33.01-.65-.12-.891-.35-.23-.25-.35-.58-.34-.92-.01-.34.12-.66.359-.89.242-.23.562-.35.892-.35.391 0 .689.12.91.35.22.24.34.56.33.89.01.34-.11.67-.349.92z" fill="#330000"/></g><rect width="92" height="92" rx="26" fill="url(#gl)"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></g><g class="lab"><text x="110" y="582" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="16" fill="#e8f1f0">Illustrator</text><text x="110" y="602" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#8d9ea1">Icons and vectors</text></g><g class="tg" transform="translate(324 464)"><rect width="92" height="92" rx="26" fill="#FFD02F"/><path transform="translate(18.4 18.4) scale(2.3)" d="M17.392 0H13.9L17 4.808 10.444 0H6.949l3.102 6.3L3.494 0H0l3.05 8.131L0 24h3.494L10.05 6.985 6.949 24h3.494L17 5.494 13.899 24h3.493L24 3.672 17.392 0z" fill="#050038"/><rect width="92" height="92" rx="26" fill="url(#gl)"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></g><g class="lab"><text x="370" y="582" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="16" fill="#e8f1f0">Miro</text><text x="370" y="602" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#8d9ea1">Workshops and maps</text></g><g class="tg" transform="translate(1044 64)"><defs><linearGradient id="fa5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A259FF"/><stop offset="1" stop-color="#1ABCFE"/></linearGradient></defs><rect width="92" height="92" rx="26" fill="url(#fa5)"/><g transform="translate(31.7 24.6) scale(.75)" fill="#fff"><path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0zM0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0zM19 0v19h9.5a9.5 9.5 0 1 0 0-19H19zM0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5zM0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/></g><path transform="translate(60 12) scale(.9)" d="M12 1l2.2 6.8L21 10l-6.8 2.2L12 19l-2.2-6.8L3 10l6.8-2.2z" fill="#fff"/><rect width="92" height="92" rx="26" fill="url(#gl)"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></g><g class="lab"><text x="1090" y="182" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="16" fill="#e8f1f0">Figma AI</text><text x="1090" y="202" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#8d9ea1">Layout ideas</text></g><g class="tg" transform="translate(784 64)"><clipPath id="c6"><rect width="92" height="92" rx="26"/></clipPath><g clip-path="url(#c6)"><rect width="92" height="92" fill="#9999FF"/><path transform="scale(3.8333)" d="M8.54 10.73c-.1-.31-.19-.61-.29-.92s-.19-.6-.27-.89c-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29-.15.48-.3.98-.46 1.48-.13.51-.29.98-.44 1.4h2.54c-.06-.21-.14-.46-.23-.72-.09-.27-.18-.56-.27-.86zm8.58-.29c-.55-.03-1.07.26-1.33.76-.12.23-.19.47-.22.72h2.109c.26 0 .45 0 .57-.01.08-.01.16-.03.23-.08v-.1c0-.13-.021-.25-.061-.37-.178-.56-.708-.94-1.298-.92zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.04 16.511h-2.09c-.07.01-.14-.041-.16-.11l-.82-2.4H5.92l-.76 2.36c-.02.09-.1.15-.19.14H3.09c-.11 0-.14-.06-.11-.18L6.2 7.39c.03-.1.06-.19.1-.31.04-.21.06-.43.06-.65-.01-.05.03-.1.08-.11h2.59c.07 0 .12.03.13.08l3.65 10.25c.03.11.001.161-.1.161zm7.851-3.991c-.021.189-.031.33-.041.42-.01.07-.069.13-.14.13-.06 0-.17.01-.33.021-.159.02-.35.029-.579.029-.23 0-.471-.04-.73-.04h-3.17c.039.31.14.62.31.89.181.271.431.48.729.601.4.17.841.26 1.281.25.35-.011.699-.04 1.039-.11.311-.039.61-.119.891-.23.05-.039.08-.02.08.08v1.531c0 .039-.01.08-.021.119-.021.03-.04.051-.069.07-.32.14-.65.24-1 .3-.471.09-.94.13-1.42.12-.761 0-1.4-.12-1.92-.35-.49-.211-.921-.541-1.261-.95-.319-.39-.55-.83-.69-1.31-.14-.471-.209-.961-.209-1.461 0-.539.08-1.07.25-1.59.16-.5.41-.96.75-1.37.33-.4.739-.72 1.209-.95.471-.23 1.03-.31 1.67-.31.531-.01 1.06.09 1.55.31.41.18.77.45 1.05.8.26.34.47.72.601 1.14.129.4.189.81.189 1.22 0 .24-.01.45-.019.64z" fill="#00005B"/></g><rect width="92" height="92" rx="26" fill="url(#gl)"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></g><g class="lab"><text x="830" y="182" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="16" fill="#e8f1f0">After Effects</text><text x="830" y="202" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#8d9ea1">Motion and micro-interactions</text></g><g class="tg" transform="translate(914 264)"><rect width="92" height="92" rx="26" fill="#10a37f"/><path transform="translate(16 16) scale(2.5)" d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z" fill="#fff"/><rect width="92" height="92" rx="26" fill="url(#gl)"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></g><g class="lab"><text x="960" y="382" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="16" fill="#e8f1f0">ChatGPT</text><text x="960" y="402" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#8d9ea1">Copy and ideas</text></g><g class="tg" transform="translate(1044 464)"><rect width="92" height="92" rx="26" fill="#1f1e1d"/><path transform="translate(16 16) scale(2.5)" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z" fill="#D97757"/><rect width="92" height="92" rx="26" fill="url(#gl)"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></g><g class="lab"><text x="1090" y="582" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="16" fill="#e8f1f0">Claude Code</text><text x="1090" y="602" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#8d9ea1">Working prototypes</text></g><g class="tg" transform="translate(784 464)"><rect width="92" height="92" rx="26" fill="#D97757"/><path transform="translate(16 16) scale(2.5)" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z" fill="#fff"/><rect width="92" height="92" rx="26" fill="url(#gl)"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></g><g class="lab"><text x="830" y="582" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="16" fill="#e8f1f0">Claude</text><text x="830" y="602" text-anchor="middle" font-family="Inter,sans-serif" font-size="12.5" fill="#8d9ea1">Writing and analysis</text></g>
+<circle cx="600" cy="310" r="64" fill="#10181c" stroke="url(#rg)" stroke-width="6"/><circle cx="600" cy="310" r="52" fill="#1b252a"/>
+<image href="img/mark.svg" x="578" y="272" width="44" height="76"/>
+</svg><ul class="tlegend"><li><span class="tile2" style="background:none;width:44px;height:44px"><svg viewBox="0 0 92 92" style="width:44px;height:44px"><rect width="92" height="92" rx="26" fill="#1e1e1e"/><g transform="translate(31.7 24.6) scale(.75)"><path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" fill="#1ABCFE"/><path d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z" fill="#0ACF83"/><path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z" fill="#FF7262"/><path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" fill="#F24E1E"/><path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" fill="#A259FF"/></g><rect width="92" height="92" rx="26" fill="#ffffff10"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></svg></span><span><b>Figma</b><small>UI design and hand-off</small></span></li><li><span class="tile2" style="background:none;width:44px;height:44px"><svg viewBox="0 0 92 92" style="width:44px;height:44px"><defs><linearGradient id="ggLGemini" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#4285F4"/><stop offset=".55" stop-color="#9B72CB"/><stop offset="1" stop-color="#D96570"/></linearGradient></defs><rect width="92" height="92" rx="26" fill="#1b1b20"/><path transform="translate(14.8 14.8) scale(2.6)" d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81" fill="url(#ggLGemini)"/><rect width="92" height="92" rx="26" fill="#ffffff10"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></svg></span><span><b>Gemini</b><small>Research and ideas</small></span></li><li><span class="tile2" style="background:none;width:44px;height:44px"><svg viewBox="0 0 92 92" style="width:44px;height:44px"><clipPath id="cLPhotoshop"><rect width="92" height="92" rx="26"/></clipPath><g clip-path="url(#cLPhotoshop)"><rect width="92" height="92" fill="#31A8FF"/><path transform="scale(3.8333)" d="M9.85 8.42c-.37-.15-.77-.21-1.18-.2-.26 0-.49 0-.68.01-.2-.01-.34 0-.41.01v3.36c.14.01.27.02.39.02h.53c.39 0 .78-.06 1.15-.18.32-.09.6-.28.82-.53.21-.25.31-.59.31-1.03.01-.31-.07-.62-.23-.89-.17-.26-.41-.46-.7-.57zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.899c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.391 11.65c-.399.56-.959.98-1.609 1.22-.68.25-1.43.34-2.25.34-.24 0-.4 0-.5-.01s-.24-.01-.43-.01v3.209c.01.07-.04.131-.11.141H5.52c-.08 0-.12-.041-.12-.131V6.42c0-.07.03-.11.1-.11.17 0 .33 0 .56-.01.24-.01.49-.01.76-.02s.56-.01.87-.02c.31-.01.61-.01.91-.01.82 0 1.5.1 2.06.31.5.17.96.45 1.34.82.32.32.57.71.73 1.14.149.42.229.85.229 1.3.001.86-.199 1.57-.6 2.13zm7.091 3.89c-.28.4-.671.709-1.12.891-.49.209-1.09.318-1.811.318-.459 0-.91-.039-1.359-.129-.35-.061-.7-.17-1.02-.32-.07-.039-.121-.109-.111-.189v-1.74c0-.029.011-.07.041-.09.029-.02.06-.01.09.01.39.23.8.391 1.24.49.379.1.779.15 1.18.15.38 0 .65-.051.83-.141.16-.07.27-.24.27-.42 0-.141-.08-.27-.24-.4-.16-.129-.489-.279-.979-.471-.51-.18-.979-.42-1.42-.719-.31-.221-.569-.51-.761-.85-.159-.32-.239-.67-.229-1.021 0-.43.12-.84.341-1.21.25-.4.619-.72 1.049-.92.469-.239 1.059-.349 1.769-.349.41 0 .83.03 1.24.09.3.04.59.12.86.23.039.01.08.05.1.09.01.04.02.08.02.12v1.63c0 .04-.02.08-.05.1-.09.02-.14.02-.18 0-.3-.16-.62-.27-.96-.34-.37-.08-.74-.13-1.12-.13-.2-.01-.41.02-.601.07-.129.03-.24.1-.31.2-.05.08-.08.18-.08.27s.04.18.101.26c.09.11.209.2.34.27.229.12.47.23.709.33.541.18 1.061.43 1.541.73.33.209.6.49.789.83.16.318.24.67.23 1.029.011.471-.129.94-.389 1.331z" fill="#001E36"/></g><rect width="92" height="92" rx="26" fill="#ffffff10"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></svg></span><span><b>Photoshop</b><small>Image polish</small></span></li><li><span class="tile2" style="background:none;width:44px;height:44px"><svg viewBox="0 0 92 92" style="width:44px;height:44px"><clipPath id="cLIllustrator"><rect width="92" height="92" rx="26"/></clipPath><g clip-path="url(#cLIllustrator)"><rect width="92" height="92" fill="#FF9A00"/><path transform="scale(3.8333)" d="M10.53 10.73c-.1-.31-.19-.61-.29-.92-.1-.31-.19-.6-.27-.89-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29-.15.48-.3.98-.46 1.48-.14.51-.29.98-.44 1.4h2.54c-.06-.211-.14-.46-.23-.721-.09-.269-.18-.559-.27-.859zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zM14.7 16.83h-2.091c-.069.01-.139-.04-.159-.11l-.82-2.38H7.91l-.76 2.35c-.02.09-.1.15-.19.141H5.08c-.11 0-.14-.061-.11-.18L8.19 7.38c.03-.1.06-.21.1-.33.04-.21.06-.43.06-.65-.01-.05.03-.1.08-.11h2.59c.08 0 .12.03.13.08l3.65 10.3c.03.109 0 .16-.1.16zm3.4-.15c0 .11-.039.16-.129.16H16.01c-.1 0-.15-.061-.15-.16v-7.7c0-.1.041-.14.131-.14h1.98c.09 0 .129.05.129.14v7.7zm-.209-9.03c-.231.24-.571.37-.911.35-.33.01-.65-.12-.891-.35-.23-.25-.35-.58-.34-.92-.01-.34.12-.66.359-.89.242-.23.562-.35.892-.35.391 0 .689.12.91.35.22.24.34.56.33.89.01.34-.11.67-.349.92z" fill="#330000"/></g><rect width="92" height="92" rx="26" fill="#ffffff10"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></svg></span><span><b>Illustrator</b><small>Icons and vectors</small></span></li><li><span class="tile2" style="background:none;width:44px;height:44px"><svg viewBox="0 0 92 92" style="width:44px;height:44px"><rect width="92" height="92" rx="26" fill="#FFD02F"/><path transform="translate(18.4 18.4) scale(2.3)" d="M17.392 0H13.9L17 4.808 10.444 0H6.949l3.102 6.3L3.494 0H0l3.05 8.131L0 24h3.494L10.05 6.985 6.949 24h3.494L17 5.494 13.899 24h3.493L24 3.672 17.392 0z" fill="#050038"/><rect width="92" height="92" rx="26" fill="#ffffff10"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></svg></span><span><b>Miro</b><small>Workshops and maps</small></span></li><li><span class="tile2" style="background:none;width:44px;height:44px"><svg viewBox="0 0 92 92" style="width:44px;height:44px"><defs><linearGradient id="faLFigmaAI" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A259FF"/><stop offset="1" stop-color="#1ABCFE"/></linearGradient></defs><rect width="92" height="92" rx="26" fill="url(#faLFigmaAI)"/><g transform="translate(31.7 24.6) scale(.75)" fill="#fff"><path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0zM0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0zM19 0v19h9.5a9.5 9.5 0 1 0 0-19H19zM0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5zM0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/></g><path transform="translate(60 12) scale(.9)" d="M12 1l2.2 6.8L21 10l-6.8 2.2L12 19l-2.2-6.8L3 10l6.8-2.2z" fill="#fff"/><rect width="92" height="92" rx="26" fill="#ffffff10"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></svg></span><span><b>Figma AI</b><small>Layout ideas</small></span></li><li><span class="tile2" style="background:none;width:44px;height:44px"><svg viewBox="0 0 92 92" style="width:44px;height:44px"><clipPath id="cLAfterEffects"><rect width="92" height="92" rx="26"/></clipPath><g clip-path="url(#cLAfterEffects)"><rect width="92" height="92" fill="#9999FF"/><path transform="scale(3.8333)" d="M8.54 10.73c-.1-.31-.19-.61-.29-.92s-.19-.6-.27-.89c-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29-.15.48-.3.98-.46 1.48-.13.51-.29.98-.44 1.4h2.54c-.06-.21-.14-.46-.23-.72-.09-.27-.18-.56-.27-.86zm8.58-.29c-.55-.03-1.07.26-1.33.76-.12.23-.19.47-.22.72h2.109c.26 0 .45 0 .57-.01.08-.01.16-.03.23-.08v-.1c0-.13-.021-.25-.061-.37-.178-.56-.708-.94-1.298-.92zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.04 16.511h-2.09c-.07.01-.14-.041-.16-.11l-.82-2.4H5.92l-.76 2.36c-.02.09-.1.15-.19.14H3.09c-.11 0-.14-.06-.11-.18L6.2 7.39c.03-.1.06-.19.1-.31.04-.21.06-.43.06-.65-.01-.05.03-.1.08-.11h2.59c.07 0 .12.03.13.08l3.65 10.25c.03.11.001.161-.1.161zm7.851-3.991c-.021.189-.031.33-.041.42-.01.07-.069.13-.14.13-.06 0-.17.01-.33.021-.159.02-.35.029-.579.029-.23 0-.471-.04-.73-.04h-3.17c.039.31.14.62.31.89.181.271.431.48.729.601.4.17.841.26 1.281.25.35-.011.699-.04 1.039-.11.311-.039.61-.119.891-.23.05-.039.08-.02.08.08v1.531c0 .039-.01.08-.021.119-.021.03-.04.051-.069.07-.32.14-.65.24-1 .3-.471.09-.94.13-1.42.12-.761 0-1.4-.12-1.92-.35-.49-.211-.921-.541-1.261-.95-.319-.39-.55-.83-.69-1.31-.14-.471-.209-.961-.209-1.461 0-.539.08-1.07.25-1.59.16-.5.41-.96.75-1.37.33-.4.739-.72 1.209-.95.471-.23 1.03-.31 1.67-.31.531-.01 1.06.09 1.55.31.41.18.77.45 1.05.8.26.34.47.72.601 1.14.129.4.189.81.189 1.22 0 .24-.01.45-.019.64z" fill="#00005B"/></g><rect width="92" height="92" rx="26" fill="#ffffff10"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></svg></span><span><b>After Effects</b><small>Motion and micro-interactions</small></span></li><li><span class="tile2" style="background:none;width:44px;height:44px"><svg viewBox="0 0 92 92" style="width:44px;height:44px"><rect width="92" height="92" rx="26" fill="#10a37f"/><path transform="translate(16 16) scale(2.5)" d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z" fill="#fff"/><rect width="92" height="92" rx="26" fill="#ffffff10"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></svg></span><span><b>ChatGPT</b><small>Copy and ideas</small></span></li><li><span class="tile2" style="background:none;width:44px;height:44px"><svg viewBox="0 0 92 92" style="width:44px;height:44px"><rect width="92" height="92" rx="26" fill="#1f1e1d"/><path transform="translate(16 16) scale(2.5)" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z" fill="#D97757"/><rect width="92" height="92" rx="26" fill="#ffffff10"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></svg></span><span><b>Claude Code</b><small>Working prototypes</small></span></li><li><span class="tile2" style="background:none;width:44px;height:44px"><svg viewBox="0 0 92 92" style="width:44px;height:44px"><rect width="92" height="92" rx="26" fill="#D97757"/><path transform="translate(16 16) scale(2.5)" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z" fill="#fff"/><rect width="92" height="92" rx="26" fill="#ffffff10"/><rect x=".5" y=".5" width="91" height="91" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18"/></svg></span><span><b>Claude</b><small>Writing and analysis</small></span></li></ul></div>
+</div></section>
+
+<section id="final"><div class="wrap">
+  <div class="center"><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Final screens</span><h2 style="margin-top:16px">The finished product</h2><p class="lead">Click any screen to view it full size.</p></div>
+  <div class="gal" id="gallery">
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-workspace.jpg" alt="Workspace · All workspaces" loading="lazy"></div><figcaption>Workspace · All workspaces</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-editor.jpg" alt="Editor · Full page design" loading="lazy"></div><figcaption>Editor · Full page design</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-general.jpg" alt="Project settings · General setup" loading="lazy"></div><figcaption>Project settings · General setup</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-analytics.jpg" alt="Project settings · Analytics" loading="lazy"></div><figcaption>Project settings · Analytics</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-maps.jpg" alt="App settings · Google Maps" loading="lazy"></div><figcaption>App settings · Google Maps</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-fullwidth.jpg" alt="Add to page · Section library" loading="lazy"></div><figcaption>Add to page · Section library</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-hero.jpg" alt="Editor · Drag a Full Width section" loading="lazy"></div><figcaption>Editor · Drag a Full Width section</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-chat.jpg" alt="Editor · Chat AI assistant" loading="lazy"></div><figcaption>Editor · Chat AI assistant</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-layout.jpg" alt="Page layout · Layout state" loading="lazy"></div><figcaption>Page layout · Layout state</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-props.jpg" alt="Properties · Computed view" loading="lazy"></div><figcaption>Properties · Computed view</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-imgprops.jpg" alt="Image properties" loading="lazy"></div><figcaption>Image properties</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-tree.jpg" alt="Tree structure · Layers" loading="lazy"></div><figcaption>Tree structure · Layers</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-responsive.jpg" alt="Responsive screen selector" loading="lazy"></div><figcaption>Responsive screen selector</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-timeline.jpg" alt="Timeline · Scenes and layers" loading="lazy"></div><figcaption>Timeline · Scenes and layers</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-flow.jpg" alt="Action flow · API call" loading="lazy"></div><figcaption>Action flow · API call</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-mapper.jpg" alt="Data set mapper" loading="lazy"></div><figcaption>Data set mapper</figcaption></figure>
+    <figure class="reveal"><div class="shot zoomable" tabindex="0" role="button" aria-label="Enlarge screen"><img src="img/n-run.jpg" alt="Run · Web and mobile preview" loading="lazy"></div><figcaption>Run · Web and mobile preview</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="compare" style="background:var(--bg2)"><div class="wrap">
+  <div class="center reveal"><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>How it compares</span><h2 style="margin-top:16px;max-width:20ch">Kuick Studio next to the tools people already know</h2><p class="lead">Bubble, FlutterFlow, Webflow and Retool each do something well. This is where Kuick Studio fits, and where it does not.</p></div>
+  <div class="cmpw reveal"><div class="cmps" tabindex="0" aria-label="Comparison table, scrolls sideways on small screens"><table class="ct"><thead><tr><th></th><th class="k"><span class="rb">This case study</span><span class="lchip"><img src="img/mark.svg" alt="" width="18" height="34" style="height:34px;width:auto"></span><span class="nm">Kuick Studio</span></th><th><span class="lchip"><svg class="lgo" viewBox="0 0 256 276" style="height:26px;width:auto" aria-hidden="true"><path fill="#262626" d="M156.688 71.53c-24.76 0-49.164 10.63-67.795 31.529V0H52.024v173.519c0 56.326 45.661 101.988 101.988 101.988S256 229.845 256 173.519S213.014 71.531 156.688 71.531m-2.676 164.694c-34.632 0-62.707-28.075-62.707-62.706s28.075-62.707 62.707-62.707c34.631 0 62.706 28.075 62.706 62.707s-28.075 62.706-62.706 62.706"/><path fill="#00f" d="M25.22 225.066c-13.93 0-25.22 11.292-25.22 25.22s11.291 25.22 25.22 25.22s25.22-11.292 25.22-25.22s-11.291-25.22-25.22-25.22"/></svg></span><span class="nm">Bubble</span></th><th><span class="lchip"><span class="lgo ini" aria-hidden="true">FF</span></span><span class="nm">FlutterFlow</span></th><th><span class="lchip"><svg class="lgo" viewBox="0 0 512 129" style="height:16px;width:auto" aria-hidden="true"><path fill="#4353ff" d="M165.325 50.358c0-9.185-8.932-18.94-24.387-18.94c-17.356 0-36.422 12.732-39.336 38.132c-2.977 25.654 12.985 37.056 29.074 37.056s24.514-6.271 33.129-14.632c-7.412-9.312-16.976-5.004-18.813-4.054c-2.027 1.013-4.624 2.407-9.945 2.407c-6.208 0-12.542-2.787-12.542-14.379c39.78-3.927 42.82-16.406 42.82-25.59m-19.7 1.52c-.253 2.85-1.393 7.728-21.536 10.451c4.244-15.075 12.351-16.215 16.089-16.215c3.484 0 5.7 2.723 5.447 5.764m-67.397 2.47s-8.55 26.857-9.248 29.074c-.253-2.28-6.524-50.484-6.524-50.484c-14.569 0-22.36 10.388-26.477 21.347c0 0-10.389 26.92-11.275 29.2c-.064-2.09-1.584-28.883-1.584-28.883c-.887-13.43-13.175-21.6-23.12-21.6l12.035 73.034c15.266-.063 23.5-10.388 27.808-21.347c0 0 9.184-23.753 9.564-24.83c.064 1.013 6.588 46.177 6.588 46.177c15.329 0 23.564-9.692 27.998-20.27l21.473-52.764c-15.14 0-23.12 10.324-27.238 21.346m143.345-23.057c-9.438 0-16.659 5.131-22.74 12.669v-.063L204.281 0c-12.542 0-22.74 10.895-24.704 27.11l-9.502 78.356c7.222 0 14.886-2.09 19.003-7.411c3.674 4.75 9.185 8.551 17.356 8.551c21.157 0 35.662-24.577 35.662-47.634c-.126-21.03-10.325-27.68-20.523-27.68m-1.963 37.69c-2.217 12.858-9.375 21.6-16.28 21.6c-6.967 0-9.944-3.105-9.944-3.105c1.33-11.275 2.153-18.179 4.687-24.133s8.551-15.456 14.822-15.456c6.144 0 8.932 8.171 6.715 21.093M294.924 33h-14.759l.064-.76c1.013-9.628 3.293-14.695 10.831-15.518c5.131-.507 7.411-3.168 7.981-6.081c.444-2.28 1.837-10.199 1.837-10.199c-29.644-.19-38.955 12.606-41.362 32.115l-.064.444h-.317c-4.814 0-10.134 5.447-11.021 12.351l-.317 2.534h9.882l-8.298 68.537l-2.534 12.289c.317 0 .697.063 1.013.063c13.873-.507 22.74-11.465 24.704-27.364l6.461-53.525h4.624c4.56 0 9.882-4.56 10.832-12.162zm76.772-1.266c-17.04 0-33.129 12.542-38.07 32.241c-4.94 19.7 2.534 43.01 27.618 43.01c25.02 0 39.463-24.26 39.463-44.467c0-20.08-13.619-30.784-29.011-30.784m6.904 36.612c-.887 8.931-4.814 22.487-15.582 22.487c-10.832 0-9.312-15.836-8.235-23.374c1.14-8.044 5.638-19.51 15.33-19.51c8.677 0 9.5 10.325 8.487 20.397m106.29-13.999s-8.552 26.857-9.249 29.074c-.253-2.28-6.524-50.484-6.524-50.484c-14.569 0-22.36 10.388-26.477 21.347c0 0-10.389 26.92-11.275 29.2c-.064-2.09-1.584-28.883-1.584-28.883c-.887-13.43-13.175-21.6-23.12-21.6l11.972 73.034c15.265-.063 23.5-10.388 27.807-21.347c0 0 9.185-23.753 9.502-24.83c.063 1.013 6.587 46.177 6.587 46.177c15.33 0 23.564-9.692 27.998-20.27L512 33.002c-15.076 0-23.057 10.324-27.11 21.346M308.86.443l-12.416 100.145l-2.533 12.352c.316 0 .696.064 1.013.064c13.365-.19 22.867-11.909 24.64-26.668l7.158-57.452c2.154-17.546-8.298-28.44-17.862-28.44"/></svg></span><span class="nm">Webflow</span></th><th><span class="lchip"><svg class="lgo" viewBox="0 0 256 256" style="height:26px;width:auto" aria-hidden="true"><path fill="#262626" d="M244.272 213.333c6.477 0 11.728 5.252 11.728 11.728v7.482C256 245.498 245.498 256 232.543 256H140.79c-12.954 0-23.457-10.502-23.457-23.457v-7.482c0-6.476 5.252-11.728 11.728-11.728zm-11.73-128c12.956 0 23.458 10.502 23.458 23.457v60.815c0 6.477-5.251 11.728-11.728 11.728H23.457C10.502 181.333 0 170.831 0 157.876V97.062c0-6.478 5.251-11.729 11.728-11.729zM115.21 0c12.954 0 23.457 10.502 23.457 23.457v18.148c0 6.477-5.252 11.728-11.728 11.728H11.729C5.25 53.333 0 48.083 0 41.605V23.457C0 10.502 10.502 0 23.457 0z"/></svg></span><span class="nm">Retool</span></th></tr></thead><tbody><tr><th scope="row">Customer-facing web apps</th><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m p" role="img" aria-label="Partly" title="Partly"></i></td><td><i class="m p" role="img" aria-label="Partly" title="Partly"></i></td></tr><tr><th scope="row">Native iOS and Android publishing</th><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m n" role="img" aria-label="No" title="No"></i></td><td><i class="m p" role="img" aria-label="Partly" title="Partly"></i></td></tr><tr><th scope="row">Visual logic without code</th><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m p" role="img" aria-label="Partly" title="Partly"></i></td><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td></tr><tr><th scope="row">Connects to your own databases and APIs</th><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m p" role="img" aria-label="Partly" title="Partly"></i></td><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td></tr><tr><th scope="row">Companion tools: diagrams, API testing, workflow, drive</th><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m n" role="img" aria-label="No" title="No"></i></td><td><i class="m n" role="img" aria-label="No" title="No"></i></td><td><i class="m n" role="img" aria-label="No" title="No"></i></td><td><i class="m p" role="img" aria-label="Partly" title="Partly"></i></td></tr><tr><th scope="row">One workspace from design canvas to publish</th><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m p" role="img" aria-label="Partly" title="Partly"></i></td><td><i class="m p" role="img" aria-label="Partly" title="Partly"></i></td><td><i class="m p" role="img" aria-label="Partly" title="Partly"></i></td><td><i class="m p" role="img" aria-label="Partly" title="Partly"></i></td></tr><tr><th scope="row">Mature community and plugin marketplace</th><td><i class="m n" role="img" aria-label="No" title="No"></i></td><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td><td><i class="m f" role="img" aria-label="Yes" title="Yes"></i></td></tr><tr class="bf"><th scope="row">Built for</th><td class="k">Web and mobile apps</td><td>Web and native mobile apps</td><td>Native mobile and web (Flutter)</td><td>Websites and CMS</td><td>Internal tools and AI agents</td></tr></tbody></table></div><p class="leg"><span><i class="m f"></i>Core strength</span><span><i class="m p"></i>Partly or not the focus</span><span><i class="m n"></i>Not offered</span></p></div>
+  <div class="cins reveal">
+    <article><b>01</b><h4>One workspace, start to finish</h4><p>Design canvas, action flows, data mapping, API calls, run preview and publishing all sit in one product. Most alternatives need a second tool for at least one of those steps.</p></article>
+    <article><b>02</b><h4>A family of companion tools</h4><p>Quick Diagram, Connect, Postman, Drive, API Builder and Workflow plug straight into the studio. The others leave diagrams, API testing and automation to separate products.</p></article>
+    <article><b>03</b><h4>Web and mobile from one project</h4><p>Webflow stops at websites and Retool leans internal. Bubble and FlutterFlow also cover mobile, so the edge here is that one project and one canvas serve both outputs.</p></article>
+  </div>
+  <div class="honest reveal"><h4>Where the others lead</h4><p>Bubble, FlutterFlow, Webflow and Retool have larger communities, plugin marketplaces and years of production use. Bubble now offers native mobile too, and FlutterFlow and Webflow both offer real-time co-editing. Kuick Studio wins on how connected the experience is, not on ecosystem size.</p></div>
+  <p class="src reveal">Competitor details are from public product pages in December 2026: <a href="https://bubble.io/blog/native-mobile-ga/" target="_blank" rel="noopener">Bubble</a>, <a href="https://docs.flutterflow.io/resources/projects/collaboration" target="_blank" rel="noopener">FlutterFlow</a>, <a href="https://webflow.com/collaboration?apply=1" target="_blank" rel="noopener">Webflow</a>, <a href="https://retool.com/" target="_blank" rel="noopener">Retool</a>. Plans and features change, so check each vendor. The Kuick Studio column reflects the product I designed.</p>
+</div></section>
+
+<section id="results"><div class="wrap">
+  <div class="center reveal"><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg> Results and market context</span><h2 style="margin-top:16px;max-width:20ch">Why this matters, and how I will measure it</h2><p class="lead">The market is moving to no-code. These figures come from Gartner. Kuick Studio&#8217;s own numbers will come from the survey below.</p></div>
+  <div class="insights" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 3l7 17 2.5-7L20 10.5z" fill="#F69322"/></svg><span>Insights</span></div>
+  <div class="rgrid reveal">
+    <article class="rc"><div class="big">70%</div><p class="cap">Of new enterprise apps will use low-code or no-code by 2025</p><svg class="arc" viewBox="0 0 300 300" fill="none" aria-hidden="true"><circle cx="300" cy="300" r="260" stroke="#F69322" stroke-opacity=".35" stroke-width="40" stroke-dasharray="2 7"/></svg><p class="body">Gartner's prediction, up from under 25% in 2020. Kuick Studio puts layout, logic, data and publishing in one workspace for this shift.</p></article>
+    <article class="rc ringc"><div class="donut"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="tr"/><circle cx="60" cy="60" r="52" class="pg"/></svg><div><b>41%</b><span>Build tech outside IT</span></div></div><h3>Builders are not only developers</h3><p class="sub">Share of employees outside IT who customize or build data or technology solutions (Gartner, 2021).</p></article>
+    <article class="rc txt"><div class="rl" aria-hidden="true"></div><h3>The audience is growing</h3><p class="body">Gartner forecasts for who will use these tools.</p><ul class="bars"><li style="--w:60%"><span>Low-code users outside IT, 2021</span><b>60%</b><i></i></li><li style="--w:80%"><span>Low-code users outside IT, 2026</span><b>80%</b><i></i></li><li style="--w:50%"><span>New low-code clients from business buyers, 2025</span><b>50%</b><i></i></li></ul><svg class="rg" viewBox="0 0 240 240" fill="none" stroke-width="1.5" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#EB205E"/><stop offset="1" stop-color="#F69322"/></linearGradient></defs><circle cx="120" cy="120" r="110" stroke="#F69322" stroke-opacity=".8"/><circle cx="120" cy="120" r="92" stroke="#F69322" stroke-opacity=".8"/><circle cx="120" cy="120" r="74" stroke="#F69322" stroke-opacity=".8"/><circle cx="120" cy="120" r="56" stroke="#F69322" stroke-opacity=".8"/><circle cx="120" cy="120" r="38" stroke="#F69322" stroke-opacity=".8"/><circle cx="120" cy="120" r="20" stroke="#F69322" stroke-opacity=".8"/></svg></article>
+    <article class="rc txt"><div class="rl" aria-hidden="true"></div><span class="kt">// SUCCESS METRICS</span><h3>What I will measure with real users</h3><ul><li>Time from sign-up to first published app</li><li>First build completed without help</li><li>Hand-offs to engineering avoided</li></ul><button type="button" class="svbtn" id="svbtn">Copy survey questions</button><svg class="rg" viewBox="0 0 240 240" fill="none" stroke-width="1.5" aria-hidden="true"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F69322"/><stop offset="1" stop-color="#EB205E"/></linearGradient></defs><circle cx="120" cy="120" r="110" stroke="#EB205E" stroke-opacity=".8"/><circle cx="120" cy="120" r="92" stroke="#EB205E" stroke-opacity=".8"/><circle cx="120" cy="120" r="74" stroke="#EB205E" stroke-opacity=".8"/><circle cx="120" cy="120" r="56" stroke="#EB205E" stroke-opacity=".8"/><circle cx="120" cy="120" r="38" stroke="#EB205E" stroke-opacity=".8"/><circle cx="120" cy="120" r="20" stroke="#EB205E" stroke-opacity=".8"/></svg></article>
+  </div>
+  <div class="survey reveal"><h4>Survey template for Kuick Studio users</h4><ol><li>How long did it take you to publish your first app? (minutes)</li><li>Did you finish your first build without asking for help? (yes or no)</li><li>How many hand-offs to a developer did you avoid on your last project?</li><li>Rate how easy Kuick Studio was to use, from 1 (very hard) to 5 (very easy).</li><li>What is the one thing that slowed you down most?</li></ol></div>
+  <p class="src reveal">Sources: Gartner, <a href="https://www.gartner.com/en/newsroom/press-releases/2021-02-15-gartner-forecasts-worldwide-low-code-development-technologies-market-to-grow-23-percent-in-2021" target="_blank" rel="noopener">low-code forecast press release</a> (2021: 41% outside IT, half of new clients from business buyers by 2025); Gartner predictions for 70% of new apps and 80% of users outside IT by 2026, as reported by <a href="https://www.computerworld.com/article/1616390/low-code-development-platforms-to-grow-25-in-2023.html" target="_blank" rel="noopener">Computerworld</a>.</p>
+</div></section>
+
+<section id="faq" style="background:var(--bg2)"><div class="wrap">
+  <div class="center"><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></svg>Design decisions</span><h2 style="margin-top:16px">Why it looks and works this way</h2></div>
+  <div class="faq">
+    <details open><summary><b>01</b>Why a dark interface?</summary><p>Builders stay in the editor for long sessions. A dark UI keeps focus on the canvas, where the user's own design is the brightest thing on screen.</p></details>
+    <details><summary><b>02</b>Why a three-panel editor?</summary><p>Components on the left, canvas in the middle and properties on the right match how designers already work, so the tool feels familiar from the first minute.</p></details>
+    <details><summary><b>03</b>Why visual action flows?</summary><p>Logic becomes a readable chain of triggers and actions. People who don't code can follow it, and teammates can review it at a glance.</p></details>
+    <details><summary><b>04</b>Why one workspace for everything?</summary><p>Moving between separate tools loses context. Keeping data, logic, settings and publishing together shortens the path from idea to live app.</p></details>
+    <details><summary><b>05</b>What was the hardest trade-off?</summary><p>Power versus simplicity. Non-technical users need a calm interface, but real apps need deep control. I kept the main screens simple and revealed advanced options, such as layout detail and action conditions, only when a user reaches for them.</p></details>
+    <details><summary><b>06</b>How did you keep a team consistent?</summary><p>I led the design system and the design guidelines, and mentored junior designers on building components and layouts. Shared tokens, documented states and regular reviews meant every module followed the same rules.</p></details>
+    <details><summary><b>07</b>How did the design scale?</summary><p>A shared set of tokens, components and states, including pseudo states, keeps every module consistent and easy to hand off.</p></details>
+  </div>
+</div></section>
+
+<section class="finale" id="about"><span class="orb o1"></span><span class="orb o2"></span><div class="wrap">
+  <div class="fhead reveal"><img class="herologo" src="img/logo.svg" alt="Kuick Studio logo" width="164" height="91"><h2>Imagine, Create, Deploy. <span>All in minutes.</span></h2></div>
+  <div class="fsep" aria-hidden="true"></div>
+
+  <div class="center reveal"><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>About me</span><h2 style="margin-top:16px;max-width:20ch;font-size:clamp(28px,3.6vw,44px)">The designer behind Kuick Studio</h2></div>
+  <div class="about reveal">
+    <div class="abcard"><span class="av"><img src="img/navin.jpg" alt="Navin Sharma" width="420" height="420"></span><h3>Navin Sharma</h3><p>Senior UX/UI Designer</p><div class="tags"><span>Saudi Aramco, Dhahran</span><span>Design systems</span><span>Enterprise UX</span></div></div>
+    <div class="abtxt"><p>I'm a <b>Senior UX/UI Designer with about ten years</b> of experience designing enterprise, SaaS, web and mobile products. I recently completed a UX Specialist contract with <b>Saudi Aramco</b> in Dhahran, focused on enterprise application UX and design systems, and I'm available to start immediately.</p>
+    <p>On Kuick Studio I <b>led the design end to end</b>, from the first user flows to the final screens, and mentored junior designers on the design system, the guidelines and the layouts. I also use AI tools such as Figma AI, ChatGPT, Gemini and Claude as part of my design workflow.</p>
+    <div class="abst"><div><b>About 10 years</b><span>Product design</span></div><div><b>Enterprise and SaaS</b><span>Web and mobile</span></div><div><b>Design systems</b><span>Built and mentored</span></div></div></div>
+  </div>
+  <div class="contact reveal" id="contact"><h3>Get in touch</h3><div class="cgrid"><div class="cc"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-7M12 13a3 3 0 016 0v4"/></svg></span><span><small>LinkedIn</small><b>navin-sharma-uiuxdesigner</b><em><a href="https://www.linkedin.com/in/navin-sharma-uiuxdesigner/" target="_blank" rel="noopener">Visit profile</a><button type="button" data-copy="https://www.linkedin.com/in/navin-sharma-uiuxdesigner/">Copy link</button></em></span></div><div class="cc"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Email</small><b>navinrock2011@gmail.com</b><em><a href="mailto:navinrock2011@gmail.com?subject=Hello%20Navin" target="_blank" rel="noopener">Send email</a><button type="button" data-copy="navinrock2011@gmail.com">Copy</button></em></span></div><div class="cc"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span><span><small>Saudi Arabia · phone and WhatsApp</small><b>+966 570345744</b><em><a href="tel:+966570345744" target="_blank" rel="noopener">Call</a><a href="https://wa.me/966570345744" target="_blank" rel="noopener">WhatsApp</a><button type="button" data-copy="+966 570345744">Copy</button></em></span></div><div class="cc"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span><span><small>India · phone and WhatsApp</small><b>+91 8789508973</b><em><a href="tel:+918789508973" target="_blank" rel="noopener">Call</a><a href="https://wa.me/918789508973" target="_blank" rel="noopener">WhatsApp</a><button type="button" data-copy="+91 8789508973">Copy</button></em></span></div></div></div><div class="cta" style="margin-top:44px;justify-content:center"><a class="btn" href="#overview">Back to the start ↑</a></div>
+</div></section>
+<footer class="ftr"><div class="wrap">
+  <div><div class="fb"><img src="img/mark.svg" alt="" width="18" height="34">Kuick Studio</div><p>A UI/UX case study of a no-code platform for building web and mobile apps. Designed by Navin Sharma.</p></div>
+  <div><h5>Case study</h5><ul><li><a href="#overview">Overview</a></li><li><a href="#role">My role</a></li><li><a href="#problem">Problem</a></li><li><a href="#flow">User flow</a></li><li><a href="#lowfi">Wireframes</a></li><li><a href="#final">Final screens</a></li><li><a href="#compare">Comparison</a></li><li><a href="#results">Results</a></li></ul></div>
+  <div><h5>Contact</h5><ul><li><a href="mailto:navinrock2011@gmail.com" target="_blank" rel="noopener">navinrock2011@gmail.com</a></li><li><a href="https://www.linkedin.com/in/navin-sharma-uiuxdesigner/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://wa.me/966570345744" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+  <div class="fbot"><span>© Navin Sharma · Senior UX/UI Designer</span><span>Kuick Studio case study</span></div>
+</div></footer>
+
+<div class="lb" id="lb" hidden><button class="lbn lbp" id="lb-p" aria-label="Previous screen">&#8592;</button><div style="text-align:center;max-width:100%"><img id="lb-img" alt=""><p id="lb-cap"></p><div class="lbdots" id="lb-d"></div></div><button class="lbn lbx2" id="lb-n" aria-label="Next screen">&#8594;</button><button id="lb-x">Close</button></div>
+
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var st=$('#stage'),tl=$('#tilt');
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  st.addEventListener('mousemove',function(e){var r=st.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5;tl.style.setProperty('--ry',(x*7)+'deg');tl.style.setProperty('--rx',(2+(.5-(e.clientY-r.top)/r.height)*3)+'deg')});
+  st.addEventListener('mouseleave',function(){tl.style.removeProperty('--ry');tl.style.removeProperty('--rx')});
+}else{tl.style.setProperty('--rx','0deg')}
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1}):null;
+$$('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+var P=[
+ {t:'UI/UX Designer',q:'"I have the design done. I just need it to work."',g:['Turn a finished design into a working app','Keep control of spacing, color and states','Show clients something real, fast'],p:['Hand-off to developers loses design detail','Simple builders limit visual control','Weeks of waiting just to test an idea'],a:['A canvas and properties panel built for designers','Color picker, default design and pseudo states','Publish to web and mobile from one place']},
+ {t:'Freelancer',q:'"Every client needs their own setup, and I am a team of one."',g:['Deliver more projects on my own','Reuse patterns across client work','Hand over a finished, maintainable app'],p:['Developer costs eat into margin','Switching between tools for UI, logic and data','Client credentials scattered around'],a:['Workflow groups and workspaces per client','Database and API connections in one place','Visual logic clients can read and change']},
+ {t:'Product Owner',q:'"I only need a simple tool, but there is no engineering time."',g:['Validate an idea before asking for budget','Connect existing company data','Decide who on the team can edit'],p:['Small tools sit in the backlog for months','No visibility into how a tool works','Access and security worries'],a:['Team and general info settings','Action flows anyone can follow','Connections with status and tests']},
+ {t:'Startup Founder',q:'"I need something people can use this month, not next year."',g:['Launch an MVP quickly on a small budget','Change the product as customers respond','Look credible to early users and investors'],p:['Hiring a dev team is slow and expensive','Early versions are hard to change','Tool sprawl across the stack'],a:['Build, connect and publish in one workspace','Edit screens and logic without a release cycle','Polished, consistent output from the design system']},
+ {t:'Operations Manager',q:'"Our process lives in spreadsheets and email threads."',g:['Replace manual steps with a simple app','Automate approvals and notifications','Keep company data in one place'],p:['Manual work causes errors and delays','IT is booked out for small requests','Data is spread across files and inboxes'],a:['Forms, tables and lists from ready components','Trigger and action flows for approvals','Database connections and file storage built in']},
+ {t:'Agency Owner',q:'"We ship many client apps and need one repeatable way to do it."',g:['Deliver faster across many clients','Keep quality consistent across projects','Let the whole team work in the same tool'],p:['Every project starts from scratch','Quality varies between team members','Client access and permissions get messy'],a:['A shared design system and reusable patterns','Team settings and a workspace per client','One tool for the designer and the builder']}
+];
+var SC=[
+ {t:'From mockup to a working prototype',x:'A designer has a booking app designed and a client waiting for something clickable.',m:['n-hero','Editor screen'],f:['n-flow','Action flow'],s:[['Build','Drops containers, forms and tables onto the canvas and sets layout in the properties panel.'],['Connect','Adds an On Click trigger that saves the booking.'],['Share','Publishes a live version for the client to test.']]},
+ {t:'One workspace per client',x:'A freelancer builds order trackers for small shops and needs each client\'s data kept apart.',m:['n-general','Project general setup'],f:['n-mapper','Data set mapper'],s:[['Organize','Creates a workflow group for each client inside one workspace.'],['Connect','Adds the client\'s database and tests the connection.'],['Verify','Maps the data set to the screens and checks it before going live.']]},
+ {t:'An approval tool without a ticket',x:'A product owner\'s team needs a simple approval flow, and engineering has no capacity this quarter.',m:['n-flow','Action flow'],f:['n-workspace','Workspace'],s:[['Design','Lays out the request form and the review list.'],['Automate','Chains actions on a visual flow anyone on the team can read.'],['Control','Manages who can edit through team settings.']]},
+ {t:'An MVP people can try this month',x:'A founder wants something real in front of early users before the next funding conversation.',m:['n-run','Run on web and mobile'],f:['n-fullwidth','Add to page sections'],s:[['Build','Puts the core screens together from ready components.'],['Publish','Chooses web or mobile and ships a first version.'],['Iterate','Changes screens and logic as feedback comes in, with no release cycle.']]},
+ {t:'Replacing a spreadsheet process',x:'An operations manager runs approvals through spreadsheets and email threads.',m:['n-flow','Action flow'],f:['n-mapper','Data set mapper'],s:[['Capture','Builds request forms and tables from ready components.'],['Automate','Adds trigger and action flows for approvals and notifications.'],['Store','Maps company data into the screens so everything stays in one place.']]},
+ {t:'One repeatable setup for every client',x:'An agency ships many client apps and wants one consistent way to build them.',m:['n-workspace','Workspace'],f:['n-layout','Page layout'],s:[['Organize','Sets up a workspace and workflow group per client.'],['Standardize','Reuses the shared design system and layout patterns.'],['Collaborate','Lets designers and builders work in the same project.']]}
+];
+var pb=$$('#pgrid .pc');
+function showP(i){var d=P[i];pb.forEach(function(b,k){b.setAttribute('aria-pressed',k===i)});$('#p-title').textContent=d.t;$('#p-img').src=pb[i].querySelector('img').src;$('#p-name').textContent=pb[i].querySelector('small').textContent+' \u00b7 persona';$('#p-q').textContent=d.q;var c=SC[i];$('#s-title').textContent=c.t;$('#s-text').textContent=c.x;var sm=$('#s-main'),sf=$('#s-float');sm.src='img/'+c.m[0]+'.jpg';sm.alt=c.m[1];sf.src='img/'+c.f[0]+'.jpg';sf.alt=c.f[1];$('#s-steps').innerHTML=c.s.map(function(z){return '<div><b>'+z[0]+'</b><span>'+z[1]+'</span></div>'}).join('');
+ [['p-g',d.g],['p-p',d.p],['p-a',d.a]].forEach(function(x){$('#'+x[0]).innerHTML=x[1].map(function(t){return '<li>'+t+'</li>'}).join('')})}
+pb.forEach(function(b,k){b.addEventListener('click',function(){showP(k)})});showP(0);
+var F=[
+ {t:'Open the workspace',x:'Sign in and land in a workspace that holds projects, workflow groups and connections.',img:'n-workspace',n:'Workspace · All workspaces'},
+ {t:'Build the screens',x:'Drag components onto the canvas and tune layout, size and overflow in the properties panel.',img:'n-fullwidth',n:'Editor · Add to page sections'},
+ {t:'Add logic and data',x:'Pick a trigger, chain actions on a visual flow, then connect databases and test APIs.',img:'n-flow',n:'Action flow · Trigger and actions'},
+ {t:'Publish',x:'Choose a platform, check the connection and publish a web or mobile build.',img:'n-run',n:'Run · Web and mobile preview'}
+];
+var sw=$('#steps');
+F.forEach(function(s,k){var b=document.createElement('button');b.className='stp';b.setAttribute('role','tab');b.innerHTML='<b>0'+(k+1)+'</b><h4>'+s.t+'</h4><p>'+s.x+'</p>';b.addEventListener('click',function(){showF(k)});sw.appendChild(b)});
+function showF(k){var s=F[k];$$('.stp').forEach(function(b,i){b.setAttribute('aria-selected',i===k)});var im=$('#f-img');im.src='img/'+s.img+'.jpg';im.alt=s.n;$('#f-name').textContent=s.n;$('#f-shot').dataset.cap=s.n}
+showF(0);
+
+
+
+(function(){var sc=$('#fscroll'),sz=$('#fsizer'),st=$('#fstage');if(!sc)return;var W=1320,H=1400;
+function fit(){var cw=sc.clientWidth,k=cw>=860?Math.min((cw-96)/W,.9):0.62;st.style.transform='scale('+k+')';sz.style.width=W*k+'px';sz.style.height=H*k+'px'}
+fit();window.addEventListener('resize',fit)})();
+/* live collaboration demo */
+(function(){
+var live=$('#live'),feed=$('#feed');if(!live)return;
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var ARR='<svg viewBox="0 0 20 20"><path d="M2 2l6 15 2.2-6.2L16.5 8.6z" fill="var(--c)" stroke="#0b0f17" stroke-width="1.2" stroke-linejoin="round"/></svg>';
+var U=[
+ {n:'Dana',c:'#ff6b8b',w:[[14,32,'drag','Container'],[40,42,'drop','Dana added a Container'],[54,58],[22,64,'drag','Form'],[46,30,'drop','Dana added a Form']]},
+ {n:'Farid',c:'#4d94ff',w:[[86,28,'click','Farid changed padding'],[90,46],[84,62,'click','Farid set width to 100%'],[88,36,'click']]},
+ {n:'Priya',c:'#ffc247',w:[[40,10],[56,34,'sel','Priya is editing Section',[32,22,38,38]],[64,50],[36,72,'sel','Priya is editing Footer',[30,60,44,22]]]},
+ {n:'Omar',c:'#a78bfa',w:[[70,88],[48,76,'click','Omar opened Action Flow'],[16,48],[62,62,'click','Omar connected a database']]}
+];
+function say(u,t){if(!t)return;var d=document.createElement('div');d.style.setProperty('--c',u.c);d.innerHTML='<i></i>'+t;feed.appendChild(d);while(feed.children.length>3)feed.removeChild(feed.firstChild);setTimeout(function(){d.classList.add('out');setTimeout(function(){d.remove()},600)},3600)}
+U.forEach(function(u,k){
+ var el=document.createElement('div');el.className='cur';el.style.setProperty('--c',u.c);el.innerHTML=ARR+'<b>'+u.n+'</b><span class="ghost"></span>';live.appendChild(el);
+ var sel=document.createElement('div');sel.className='sel';sel.style.setProperty('--c',u.c);sel.innerHTML='<span>'+u.n+'</span>';live.appendChild(sel);
+ var i=0;function place(w){el.style.left=w[0]+'%';el.style.top=w[1]+'%'}
+ place(u.w[0]);if(reduce)return;
+ function step(){i=(i+1)%u.w.length;var w=u.w[i],t=1.6+Math.random()*1.2;el.style.setProperty('--t',t+'s');place(w);
+  el.classList.remove('drag','click');sel.classList.remove('on');
+  setTimeout(function(){
+   if(w[2]==='drag'){el.classList.add('drag');$('.ghost',el).textContent=w[3]||''}
+   if(w[2]==='drop'){say(u,w[3])}
+   if(w[2]==='click'){el.classList.remove('click');void el.offsetWidth;el.classList.add('click');say(u,w[3])}
+   if(w[2]==='sel'){var r=w[4];sel.style.left=r[0]+'%';sel.style.top=r[1]+'%';sel.style.width=r[2]+'%';sel.style.height=r[3]+'%';sel.classList.add('on');say(u,w[3])}
+  },t*1000);
+  setTimeout(step,t*1000+1100+Math.random()*900)}
+ setTimeout(step,500+k*700)
+});
+})();
+
+/* hero micro-interactions */
+(function(){
+var hero=$('#hero');if(!hero)return;
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* typed word */
+var rot=$('#rot'),W=['a booking app','an order tracker','an approval flow','a client portal','a team dashboard'],wi=0,ci=W[0].length,del=true;
+function tick(){var w=W[wi];if(del){ci--;rot.textContent=w.slice(0,ci);if(ci<=0){del=false;wi=(wi+1)%W.length;setTimeout(tick,250);return}setTimeout(tick,40)}else{var n=W[wi];ci++;rot.textContent=n.slice(0,ci);if(ci>=n.length){del=true;setTimeout(tick,1700);return}setTimeout(tick,75)}}
+if(!reduce)setTimeout(tick,1800);
+/* spotlight, parallax, magnetic buttons */
+$$('.cta .btn',hero).forEach(function(b){if(reduce)return;b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.28)+'px)'});b.addEventListener('pointerleave',function(){b.style.transform=''})});
+})();
+
+/* overview board pan */
+(function(){var sc=document.getElementById('bscroll');if(!sc)return;var d=false,sx=0,sl=0,mv=0;
+sc.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;d=true;mv=0;sx=e.clientX;sl=sc.scrollLeft;sc.classList.add('pan')});
+window.addEventListener('pointermove',function(e){if(!d)return;var dx=e.clientX-sx;mv=Math.max(mv,Math.abs(dx));sc.scrollLeft=sl-dx});
+window.addEventListener('pointerup',function(){d=false;sc.classList.remove('pan')});
+sc.addEventListener('click',function(e){if(mv>5){e.stopPropagation();e.preventDefault();mv=0}},true);
+function go(k){sc.scrollBy({left:k*(sc.querySelector('.ab').offsetWidth+44),behavior:'smooth'})}
+document.getElementById('bprev').addEventListener('click',function(){go(-1)});document.getElementById('bnext').addEventListener('click',function(){go(1)});})();
+/* copy buttons */
+(function(){document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var t=b.dataset.copy,o=b.textContent;function ok(){b.textContent='Copied';setTimeout(function(){b.textContent=o},1200)}
+ try{navigator.clipboard.writeText(t).then(ok,function(){b.textContent=t;setTimeout(function(){b.textContent=o},2500)})}catch(e){b.textContent=t;setTimeout(function(){b.textContent=o},2500)}})})})();
+/* results animate */
+(function(){var g=document.querySelector('.rgrid');if(!g)return;
+if(!('IntersectionObserver' in window)){g.classList.add('go');return}
+var o=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){g.classList.add('go');o.disconnect()}})},{threshold:.35});o.observe(g)})();
+/* design system swatches */
+(function(){var C=[['Primary blue','#2070E0','Actions, selection, active tabs'],['Surface 900','#141414','Status bar, deepest layer'],['Surface 800','#202020','Side panels'],['Surface 700','#282828','Tiles, inputs, cards'],['Canvas dark','#494949','Workspace behind the page'],['White','#FFFFFF','Page canvas, primary text'],['Muted text','#7A838D','Captions, helper text']];
+var sw=document.getElementById('sw');if(!sw)return;
+C.forEach(function(c){var b=document.createElement('button');b.type='button';b.innerHTML='<span class="chipc" style="background:'+c[1]+'"></span><span style="min-width:0"><b>'+c[0]+'</b><small>'+c[1]+'</small><em>'+c[2]+'</em></span>';
+ b.addEventListener('click',function(){var sm=b.querySelector('small');function ok(){sm.textContent='Copied';setTimeout(function(){sm.textContent=c[1]},1100)}
+  try{navigator.clipboard.writeText(c[1]).then(ok,function(){})}catch(e){}});sw.appendChild(b)});})();
+(function(){var st=$('#lf'),imgs=st.querySelectorAll('.lfstage img'),btns=st.querySelectorAll('.lfsteps button'),inp=$('#lfin'),bd=$('#lfb'),cap=$('#lfcap'),pl=$('#lfplay');
+var N=['Sketch','Wireframe','Mid fidelity','Final design'],C=['Rough pencil sketch: just the three-panel idea. Components on the left, canvas in the middle, properties on the right.','Wireframe: proportions, spacing and hierarchy locked in, with boxes standing in for content and images.','Mid fidelity: real structure and labels, a single accent colour, and placeholders where imagery will go.','Final design: dark editor UI, real components, imagery and live properties, as shipped in Kuick Studio.'];
+function set(v){var k=v/100;imgs.forEach(function(im,i){im.style.opacity=i===0?1:Math.max(0,Math.min(1,k-(i-1)))});var r=Math.round(k);if(k>2.85)r=3;btns.forEach(function(b,i){b.classList.toggle('on',i===r)});bd.textContent=N[r];cap.textContent=C[r];inp.value=v}
+var t=null;function stop(){if(t){cancelAnimationFrame(t);t=null;pl.innerHTML='&#9654; Play'}}
+function go(to,dur,cb){stop();var from=+inp.value,t0=null;pl.innerHTML='&#10074;&#10074; Pause';function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/dur);set(from+(to-from)*(p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2));if(p<1)t=requestAnimationFrame(f);else{t=null;pl.innerHTML='&#9654; Play';if(cb)cb()}}t=requestAnimationFrame(f)}
+inp.addEventListener('input',function(){stop();set(+inp.value)});
+btns.forEach(function(b){b.addEventListener('click',function(){go(+b.dataset.i*100,700)})});
+pl.addEventListener('click',function(){if(t){stop();return}set(0);go(300,7000)});
+set(0);
+if('IntersectionObserver' in window){var seen=false;new IntersectionObserver(function(e,o){if(e[0].isIntersecting&&!seen){seen=true;setTimeout(function(){go(300,7000)},500);o.disconnect()}},{threshold:.5}).observe(st)}
+})();
+var lb=$('#lb'),lbi=$('#lb-img'),lbc=$('#lb-cap'),lbd=$('#lb-d'),grp=[],gi=0,tx=null;
+function show(i){gi=(i+grp.length)%grp.length;var sh=grp[gi],im=$('img',sh);lbi.src=im.src;lbi.alt=im.alt;var fc=sh.parentNode.querySelector('figcaption');lbc.textContent=(sh.dataset.cap||(fc?fc.textContent.replace(/^\d+/,''):im.alt))+(grp.length>1?'  \u00b7  '+(gi+1)+' / '+grp.length:'');$$('i',lbd).forEach(function(d,k){d.className=k===gi?'on':''})}
+function open(sh){var sec=sh.closest('section')||document;grp=$$('.zoomable',sec).filter(function(z){return $('img',z)&&$('img',z).getAttribute('src')});gi=Math.max(0,grp.indexOf(sh));var multi=grp.length>1;$('#lb-p').hidden=$('#lb-n').hidden=!multi;lbd.innerHTML=multi&&grp.length<=12?grp.map(function(){return'<i></i>'}).join(''):'';lb.hidden=false;show(gi);$('#lb-x').focus()}
+function close(){lb.hidden=true;lbi.removeAttribute('src')}
+function step(d){if(grp.length>1)show(gi+d)}
+$('#lb-p').addEventListener('click',function(){step(-1)});$('#lb-n').addEventListener('click',function(){step(1)});
+lbd.addEventListener('click',function(e){var k=$$('i',lbd).indexOf(e.target);if(k>-1)show(k)});
+lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>50)step(dx<0?1:-1)});
+document.addEventListener('click',function(e){var sh=e.target.closest&&e.target.closest('.zoomable');if(sh)open(sh);else if(e.target===lb||e.target.id==='lb-x'||(e.target.parentNode===lb&&e.target.tagName==='DIV'))close()});
+document.addEventListener('keydown',function(e){if(!lb.hidden){if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)}if(e.key==='Escape'&&!lb.hidden)close();if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('zoomable')){e.preventDefault();open(e.target)}});
+var links=$$('nav a[href^="#"]');var secs=links.map(function(a){return $(a.getAttribute('href'))});
+if(io){var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){s&&so.observe(s)})}
+})();
+
+(function(){var b=document.getElementById('svbtn');if(!b)return;b.addEventListener('click',function(){var t=Array.prototype.map.call(document.querySelectorAll('.survey li'),function(l,i){return (i+1)+'. '+l.textContent}).join('\n');var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy survey questions'},1800)};try{navigator.clipboard.writeText(t).then(done,done)}catch(e){done()}})})();
+</script>
+
+</body></html>
