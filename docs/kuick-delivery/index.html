@@ -261,6 +261,30 @@ h2{max-width:22ch}
 figure.cut .ph img{aspect-ratio:412/880;object-fit:cover;object-position:top;border-bottom-left-radius:0;border-bottom-right-radius:0}
 .stage2{align-items:center}
 @media(max-width:760px){.facts.rv{transform:none!important;margin-top:28px}#role{padding-top:56px!important}}
+
+.dl{margin-top:56px;padding:clamp(24px,4vw,52px);border-radius:32px;background:linear-gradient(150deg,#2a3042,#151828);color:#fff;position:relative;overflow:hidden}
+.dl::before{content:"";position:absolute;right:-120px;top:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(226,55,68,.5),transparent 70%)}
+.dlh{position:relative;max-width:720px}.dlh small{font:800 12px var(--body);letter-spacing:.16em;text-transform:uppercase;color:#ff8a94}
+.dlh h3{font-size:clamp(28px,3.6vw,46px);margin:12px 0;color:#fff}.dlh p{color:#c3c8d8;font-size:17px}
+.dlb{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.dk{position:relative;padding:22px;border-radius:22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(4px);transition:transform .3s,background .3s;min-width:0}
+.dk:hover{transform:translateY(-5px);background:rgba(255,255,255,.12)}
+.dk.hot{background:linear-gradient(150deg,#e23744,#b81c3a);border-color:transparent}
+.dk .num{position:absolute;right:20px;top:16px;font:800 13px var(--body);letter-spacing:.1em;color:rgba(255,255,255,.4)}
+.dk h4{font-size:19px;margin-top:16px;color:#fff;line-height:1.2}.dk h4 em{font-style:normal;font-size:1.5em;font-weight:800;margin-right:4px}.dk p{color:#c3c8d8;font-size:14.5px;margin-top:6px}.dk.hot p{color:#ffe0e4}
+.gr{height:96px;display:flex;align-items:center}
+.jr svg{width:100%;height:96px}.jr path[stroke="#e23744"]{stroke:#ff6b78}.jr g{fill:#151828}
+.wf{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-content:center}.wf i{height:36px;border-radius:7px;border:2px dashed rgba(255,255,255,.4);display:block}.wf i:nth-child(2){height:48px}.wf i:nth-child(4){background:rgba(255,255,255,.14)}
+.hf{position:relative;justify-content:center;gap:8px}.mp{width:58px;height:92px;border-radius:12px;background:#fff;padding:8px 6px;display:flex;flex-direction:column;gap:5px;box-shadow:0 12px 24px -10px rgba(0,0,0,.45);transform:rotate(-8deg) translateY(4px)}
+.mp i{display:block;border-radius:3px;background:#f0f0f4;height:12px}.mp i:first-child{height:34px;background:#ffd0d5}.mp i:last-child{background:#ff0033;height:11px}
+.mp.m2{transform:translateY(-6px);z-index:2}.mp.m3{transform:rotate(8deg) translateY(4px)}
+.tr{gap:0;justify-content:space-between;padding:0 4px}.tr .d{flex:1;height:4px;background:rgba(255,255,255,.2);position:relative;display:block}.tr .d::after{content:"";position:absolute;right:-8px;top:-7px;width:18px;height:18px;border-radius:50%;background:#151828;border:3px solid rgba(255,255,255,.3);z-index:1}
+.tr .d.on{background:#e23744}.tr .d.on::after{background:#e23744;border-color:#fff}.tr .d:last-child{flex:0}.tr .d:last-child::after{right:auto;left:-9px}
+.es svg{width:100%;height:80px}
+.ds{gap:10px}.ds b{font:800 46px/1 Inter;color:#fff;margin-right:6px}.ds i{width:30px;height:30px;border-radius:50%;display:block;border:2px solid rgba(255,255,255,.7)}
+.dlt{position:relative;display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:28px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);color:#c3c8d8;font-size:15px}.dlt b{font:800 28px/1 var(--head);color:#fff;margin-right:6px}
+@media(max-width:900px){.dlb{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.dlb{grid-template-columns:1fr}}
 @media(max-width:900px){.dg{grid-template-columns:1fr}}
 </style>
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta name="author" content="Navin Sharma"><meta property="og:image:alt" content="Kuick Delivery food delivery app UX case study by Navin Sharma"><meta name="twitter:image:alt" content="Kuick Delivery food delivery app UX case study by Navin Sharma">
@@ -309,7 +333,18 @@ figure.cut .ph img{aspect-ratio:412/880;object-fit:cover;object-position:top;bor
 <div class="cc rv"><b>05</b><h4>Designed live order tracking</h4><p>Five clear states with a map, driver, call and chat, and an arrival time.</p></div>
 <div class="cc rv"><b>06</b><h4>Built the design system</h4><p>Inter type, a red and navy palette, buttons, tags and friendly empty states.</p></div>
 </div>
-<div class="deliv rv"><small>What I delivered</small><span>User journey</span><span>Wireframes</span><span>20+ high-fidelity screens</span><span>Live tracking flow</span><span>Empty and permission states</span><span>Design system</span></div>
+<div class="dl rv" id="delivered">
+<div class="dlh"><small>What I delivered</small><h3>Every screen, flow and state you see here, I designed.</h3><p>Not a template and not a team. One designer, taking an idea all the way to a product that is ready to build.</p></div>
+<div class="dlb">
+<div class="dk big"><div class="gr jr"><svg viewBox="0 0 320 90" fill="none"><path d="M20 62 C70 62 70 24 120 24 S170 66 220 50 S280 22 300 30" stroke="#e23744" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/><g fill="#fff" stroke="#e23744" stroke-width="3"><circle cx="20" cy="62" r="9"/><circle cx="120" cy="24" r="9"/><circle cx="220" cy="50" r="9"/></g><circle cx="300" cy="30" r="11" fill="#e23744"/><path d="M295 30l4 4 7-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><b class="num">01</b><h4>User journey</h4><p>From the first craving to food at the door, mapped step by step.</p></div>
+<div class="dk"><div class="gr wf"><i></i><i></i><i></i><i></i><i></i><i></i></div><b class="num">02</b><h4>Wireframes</h4><p>Layouts tested on paper before any colour.</p></div>
+<div class="dk hot"><div class="gr hf"><span class="mp"><i></i><i></i><i></i></span><span class="mp m2"><i></i><i></i><i></i></span><span class="mp m3"><i></i><i></i><i></i></span></div><b class="num">03</b><h4><em>20+</em> high-fidelity screens</h4><p>Pixel-polished, every state covered.</p></div>
+<div class="dk"><div class="gr tr"><i class="d on"></i><i class="d on"></i><i class="d on"></i><i class="d on"></i><i class="d"></i></div><b class="num">04</b><h4>Live tracking flow</h4><p>Five states, one calm order timeline.</p></div>
+<div class="dk"><div class="gr es"><svg viewBox="0 0 120 60" fill="none"><circle cx="30" cy="30" r="20" fill="#fdecee"/><path d="M20 26h20l-2 14H22z" stroke="#e23744" stroke-width="3" stroke-linejoin="round"/><circle cx="26" cy="46" r="2.5" fill="#e23744"/><circle cx="36" cy="46" r="2.5" fill="#e23744"/><circle cx="88" cy="30" r="20" fill="#e8f9f1"/><path d="M79 30l7 7 13-14" stroke="#08c878" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><b class="num">05</b><h4>Empty and permission states</h4><p>Friendly screens for the moments nothing is there yet.</p></div>
+<div class="dk"><div class="gr ds"><b>Aa</b><i style="background:#e23744"></i><i style="background:#242a3c"></i><i style="background:#6dc54a"></i></div><b class="num">06</b><h4>Design system</h4><p>Type, colour and components that scale.</p></div>
+</div>
+<div class="dlt"><span><b>20+</b> screens</span><span><b>5</b> tracking states</span><span><b>6</b> deliverables</span><span><b>1</b> designer</span></div>
+</div>
 </div></section>
 
 <section id="challenge" class="bg2"><div class="wrap">
