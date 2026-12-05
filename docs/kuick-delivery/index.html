@@ -580,11 +580,10 @@ function go(i){cur=i;rs.forEach(function(r,k){r.classList.toggle('on',k===i);r.c
  var r=rs[i],n=r.querySelector('.rn'),y=n.offsetTop+(r.offsetTop)-0;var top=r.offsetTop+(r.offsetHeight-50)/2;road.style.setProperty('--y',top+'px');
  var f=document.getElementById('rlf');f.style.setProperty('--h',((top+25)/road.offsetHeight*100)+'%');f.style.height=(top+25)+'px';
  document.getElementById('rct').textContent=T[i];document.getElementById('rcn').textContent='Step '+(i+1)+' of '+rs.length}
-function rst(){pg.style.animation='none';void pg.offsetWidth;if(!R)pg.style.animation='rpg 3s linear forwards'}
-pg.addEventListener('animationend',function(){if(hov||document.hidden){rst();return}go((cur+1)%rs.length);rst()});
+var tm=null,vis=false;function rst(){clearTimeout(tm);pg.style.animation='none';void pg.offsetWidth;if(!vis)return;if(!R)pg.style.animation='rpg 3s linear forwards';tm=setTimeout(function(){go((cur+1)%rs.length);rst()},3000)}
 rs.forEach(function(r,k){r.addEventListener('click',function(){go(k);rst()})});
-var wr=document.getElementById('flow');wr.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')hov=true});wr.addEventListener('pointerleave',function(){hov=false});
-new IntersectionObserver(function(es){if(es[0].isIntersecting)rst();else pg.style.animation='none'},{threshold:.2}).observe(wr);
+var wr=document.getElementById('flow');
+new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis)rst();else{clearTimeout(tm);pg.style.animation='none'}},{threshold:.05}).observe(wr);
 go(0);addEventListener('resize',function(){go(cur)});
 })();</script>
 <script>(function(){var d=document.getElementById('devs');if(!d||matchMedia('(prefers-reduced-motion:reduce)').matches||!matchMedia('(hover:hover)').matches)return;d.addEventListener('mousemove',function(e){var r=d.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5;d.style.setProperty('--tx',(x*14).toFixed(1)+'px');d.style.setProperty('--ry',(x*6).toFixed(1)+'deg')});d.addEventListener('mouseleave',function(){d.style.setProperty('--tx','0px');d.style.setProperty('--ry','0deg')})})();</script><script>
