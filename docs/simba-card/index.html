@@ -282,7 +282,30 @@ nav b.lg img{height:28px}
 #nsl .m b{font-weight:600;font-size:22px;letter-spacing:.12em;padding-left:.12em}
 #nsl .n{font-weight:600;font-size:clamp(18px,3.4vw,24px);letter-spacing:.02em}#nsl .s{margin-top:-14px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#8d99a8;font-weight:500}
 @keyframes nslp{0%{stroke-dashoffset:252}60%{stroke-dashoffset:0}100%{stroke-dashoffset:-252}}
-@media(prefers-reduced-motion:reduce){#nsl .m .p{animation:none;stroke-dashoffset:0}}</style>
+@media(prefers-reduced-motion:reduce){#nsl .m .p{animation:none;stroke-dashoffset:0}}
+.sfd{margin-top:36px}.sft{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+.sfp{font:700 14px Nunito,system-ui,sans-serif;padding:11px 20px;border-radius:999px;border:1px solid #d9a933;background:#d9a933;color:#17140e;cursor:pointer;transition:transform .2s,box-shadow .3s}.sfp:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px #d9a933}
+.sfh{color:#a9a393;font-size:14px}
+.sfv{overflow-x:auto;scrollbar-width:thin;border-radius:24px;border:1px solid #2c271c;background:radial-gradient(600px 300px at 20% 0,rgba(217,169,51,.12),transparent 70%),#100e0a;padding:20px}
+.sfs{position:relative;margin:0 auto}.sfc{position:absolute;left:0;top:0;width:1100px;height:670px;transform-origin:0 0}
+.sfc svg{position:absolute;inset:0;width:1100px;height:670px;overflow:visible;pointer-events:none}
+.sfe{fill:none;stroke:#4a4128;stroke-width:3;stroke-linecap:round;transition:stroke .3s,stroke-width .3s,opacity .3s}
+.sfe.alt{stroke-dasharray:7 7}
+.sfe.on{stroke:#d9a933;stroke-width:4;stroke-dasharray:10 8;animation:sfd 1s linear infinite}
+.sfc.dim .sfe:not(.on){opacity:.3}
+@keyframes sfd{to{stroke-dashoffset:-36}}
+.sfl{font:700 13px Nunito,system-ui,sans-serif;fill:#a9a393;paint-order:stroke;stroke:#100e0a;stroke-width:6px}
+.sfn{position:absolute;width:220px;min-height:96px;box-sizing:border-box;padding:14px 16px 14px 56px;border-radius:18px;background:#1d1a13;border:1px solid #2c271c;color:#f6f1e6;font-family:Nunito,system-ui,sans-serif;text-align:left;cursor:pointer;transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s,background .3s}
+.sfn i{position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:800 14px Nunito,system-ui,sans-serif;font-style:normal;background:#2a2415;color:#d9a933;transition:background .3s,color .3s}
+.sfn em{display:block;font:700 10px Nunito,system-ui,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#a9a393;margin-bottom:3px}
+.sfn h4{margin:0;font:700 17px/1.2 Nunito,system-ui,sans-serif;color:#f6f1e6}.sfn p{margin:4px 0 0;font-size:13px;line-height:1.35;color:#a9a393}
+.sfn.d{border-color:#d9a933;border-style:dashed}.sfn.e{background:linear-gradient(135deg,#d9a933,#b8871c);border-color:#d9a933}.sfn.e h4,.sfn.e p,.sfn.e em{color:#17140e}.sfn.e i{background:#17140e;color:#d9a933}
+.sfn.x{background:#14110b;border-style:dashed;border-color:#4a4128}
+.sfn:hover,.sfn:focus-visible,.sfn.on{transform:translateY(-4px);border-color:#d9a933;box-shadow:0 18px 34px -16px rgba(217,169,51,.55);outline:none}
+.sfn.on i,.sfn:hover i{background:#d9a933;color:#17140e}
+.sfi{margin-top:16px;min-height:52px;padding:14px 18px;border-radius:16px;background:#1d1a13;border:1px solid #2c271c;color:#f6f1e6;font:600 15px/1.5 Nunito,system-ui,sans-serif}.sfi b{color:#d9a933}
+@media(prefers-reduced-motion:reduce){.sfe.on{animation:none}.sfn{transition:none}}
+</style>
 <script>(function(){var d=document,el,t,shown=0,T0;function mk(){if(el)return;el=d.createElement('div');el.id='nsl';el.setAttribute('role','status');el.setAttribute('aria-live','polite');el.setAttribute('aria-label','Loading page');
 el.innerHTML='<div class="c"><div class="m" aria-hidden="true"><svg viewBox="0 0 84 84"><circle class="t" cx="42" cy="42" r="40"/><circle class="p" cx="42" cy="42" r="40"/></svg><b>NS</b></div><div class="n">Navin Sharma</div><div class="s">Senior UX/UI Designer</div></div>';(d.body||d.documentElement).appendChild(el)}
 function show(){if(shown)return;shown=1;mk();T0=Date.now();el.classList.remove('out');el.classList.add('on')}
@@ -353,8 +376,53 @@ addEventListener('pageshow',function(e){if(e.persisted){clearTimeout(t);if(el){e
 <div class="pft" role="tablist" aria-label="Personas"><button class="pfb" role="tab" type="button" data-i="0" aria-selected="true"><span class="pfm">R</span><span><b>Ravi</b><small>Expat sending money home</small></span></button><button class="pfb" role="tab" type="button" data-i="1" aria-selected="false"><span class="pfm">F</span><span><b>Fatima</b><small>Small business owner</small></span></button><button class="pfb" role="tab" type="button" data-i="2" aria-selected="false"><span class="pfm">C</span><span><b>Chris</b><small>Frequent traveller</small></span></button></div><div class="pfd on" role="tabpanel"><div class="pfh"><span class="pfa">R</span><div><small>Persona</small><h3>Ravi, expat sending money home</h3></div><blockquote>"I send money every month and I want it to be quick and clear."</blockquote></div><div class="pfcs"><div class="pfc"><h4>The problem</h4><ul><li>Transfers feel slow and unclear</li><li>Fees and rates are hard to compare</li><li>Too many steps to repeat a payment</li></ul></div><div class="pfc"><h4>Goals</h4><ul><li>Send money in a few taps</li><li>Know the rate before confirming</li><li>Repeat past payments easily</li></ul></div><div class="pfc s"><h4>How Simba Card helps</h4><ul><li>A short Send Money flow with saved recipients</li><li>Rates and totals shown before you confirm</li><li>A clear receipt after every payment</li></ul></div></div></div><div class="pfd" role="tabpanel"><div class="pfh"><span class="pfa">F</span><div><small>Persona</small><h3>Fatima, small business owner</h3></div><blockquote>"I need my money in one place and every payment easy to track."</blockquote></div><div class="pfcs"><div class="pfc"><h4>The problem</h4><ul><li>Banking is spread across several apps</li><li>Hard to see where money went</li><li>Opening an account takes too long</li></ul></div><div class="pfc"><h4>Goals</h4><ul><li>Manage everyday payments in one app</li><li>See balance and activity clearly</li><li>Get set up without paperwork</li></ul></div><div class="pfc s"><h4>How Simba Card helps</h4><ul><li>A clear home screen with balance and cards</li><li>Simple onboarding with guided steps</li><li>Card controls close at hand</li></ul></div></div></div><div class="pfd" role="tabpanel"><div class="pfh"><span class="pfa">C</span><div><small>Persona</small><h3>Chris, frequent traveller</h3></div><blockquote>"I want to pay abroad without worrying about the rate."</blockquote></div><div class="pfcs"><div class="pfc"><h4>The problem</h4><ul><li>Currency rates are confusing</li><li>Worried about losing a card abroad</li><li>Hard to keep track of spending</li></ul></div><div class="pfc"><h4>Goals</h4><ul><li>Understand foreign exchange at a glance</li><li>Stay in control of the card</li><li>Feel safe wherever I am</li></ul></div><div class="pfc s"><h4>How Simba Card helps</h4><ul><li>Currency rates presented simply</li><li>Quick card controls when needed</li><li>A calm, secure feeling in every screen</li></ul></div></div></div>
 <p class="pfn">Illustrative personas based on the product's target users.</p></div></section>
 <section id="flow" class="pfs" style="padding-top:0"><div class="pfw"><span class="pfk">User flow</span><h2>From first tap to done, step by step.</h2><p class="pfl">The main path through Simba Card, with the detours that matter along the way.</p>
-<div class="pff"><div class="pfs1"><i>1</i><em>Screen</em><h4>Open the app</h4><p>A welcome that sets the tone</p></div><div class="pfs1"><i>2</i><em>Screen</em><h4>Get started</h4><p>Short, guided onboarding</p></div><div class="pfs1"><i>3</i><em>Action</em><h4>Verify identity</h4><p>Simple steps, clear progress</p></div><div class="pfs1"><i>4</i><em>Screen</em><h4>Land on home</h4><p>Balance, cards and shortcuts</p></div><div class="pfs1"><i>5</i><em>Action</em><h4>Start Send Money</h4><p>Pick an amount and a recipient</p></div><div class="pfs1 d"><i>6</i><em>Decision</em><h4>Check the rate</h4><p>See the exchange rate and total</p></div><div class="pfs1"><i>7</i><em>Action</em><h4>Confirm the payment</h4><p>Review, then authorise securely</p></div><div class="pfs1 e"><i>8</i><em>Done</em><h4>Get the receipt</h4><p>A clear confirmation to keep</p></div></div><div class="pfalt"><div class="pfal"><div><b>New recipient?</b><span>Add them once and they are saved for next time.</span></div></div><div class="pfal"><div><b>Card lost or stolen?</b><span>Freeze the card from the home screen straight away.</span></div></div></div></div></section>
+<div class="sfd" id="sfd"><div class="sft"><button type="button" class="sfp" id="sfp">▶ Play the journey</button><span class="sfh">Hover or tap a step to trace its path</span></div><div class="sfv" id="sfv"><div class="sfs" id="sfs"><div class="sfc" id="sfc"></div></div></div><div class="sfi" id="sfi" aria-live="polite"></div></div></div></section>
 <script>(function(){var s=document.getElementById('persona');if(!s)return;var b=s.querySelectorAll('.pfb'),d=s.querySelectorAll('.pfd');b.forEach(function(x,i){x.addEventListener('click',function(){b.forEach(function(y,j){y.setAttribute('aria-selected',j===i);d[j].classList.toggle('on',j===i)})})})})();</script>
+
+<script>(function(){
+var c=document.getElementById('sfc');if(!c)return;
+var R=matchMedia('(prefers-reduced-motion:reduce)').matches,NS='http://www.w3.org/2000/svg';
+var N=[
+{id:1,x:0,y:130,t:'Screen',h:'Open the app',p:'A welcome that sets the tone'},
+{id:2,x:293,y:130,t:'Screen',h:'Get started',p:'Short, guided onboarding'},
+{id:3,x:587,y:130,t:'Action',h:'Verify identity',p:'Simple steps, clear progress'},
+{id:4,x:880,y:130,t:'Screen',h:'Land on home',p:'Balance, cards and shortcuts'},
+{id:5,x:0,y:380,t:'Action',h:'Start Send Money',p:'Pick an amount and a recipient'},
+{id:6,x:293,y:380,t:'Decision',h:'Check the rate',p:'See the exchange rate and total',c:'d'},
+{id:7,x:587,y:380,t:'Action',h:'Confirm the payment',p:'Review, then authorise securely'},
+{id:8,x:880,y:380,t:'Done',h:'Get the receipt',p:'A clear confirmation to keep',c:'e'},
+{id:9,x:880,y:0,t:'Detour',h:'Freeze the card',p:'Freeze it from home straight away',c:'x',w:76,tag:'!'},
+{id:10,x:0,y:530,t:'Detour',h:'Add a new recipient',p:'Add once, saved for next time',c:'x',w:76,tag:'+'},
+{id:11,x:293,y:530,t:'Detour',h:'Adjust the amount',p:'Change it and check again',c:'x',w:76,tag:'↺'}];
+var E=[[1,2,[[220,178],[293,178]]],[2,3,[[513,178],[587,178]]],[3,4,[[807,178],[880,178]]],
+[4,5,[[990,226],[990,303],[110,303],[110,380]]],[5,6,[[220,428],[293,428]]],[6,7,[[513,428],[587,428]],'Rate is fine'],[7,8,[[807,428],[880,428]]],
+[4,9,[[990,130],[990,76]],'Card lost?',1],[5,10,[[110,476],[110,530]],'New recipient',1],[6,11,[[403,476],[403,530]],'Not happy',1],[11,5,[[293,578],[256,578],[256,458],[220,458]],'Try again',1]];
+var P={};E.forEach(function(e){if(!e[4]&&!P[e[1]])P[e[1]]=e[0]});P[9]=4;P[10]=5;P[11]=6;
+function mk(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function pd(p,r){var d='M'+p[0][0]+' '+p[0][1];for(var i=1;i<p.length-1;i++){var a=p[i-1],b=p[i],q=p[i+1],l1=Math.hypot(b[0]-a[0],b[1]-a[1]),l2=Math.hypot(q[0]-b[0],q[1]-b[1]),k=Math.min(r,l1/2,l2/2);d+=' L'+(b[0]+(a[0]-b[0])/l1*k)+' '+(b[1]+(a[1]-b[1])/l1*k)+' Q'+b[0]+' '+b[1]+' '+(b[0]+(q[0]-b[0])/l2*k)+' '+(b[1]+(q[1]-b[1])/l2*k)}var z=p[p.length-1];return d+' L'+z[0]+' '+z[1]}
+var svg=mk('svg',{viewBox:'0 0 1100 670','aria-hidden':'true'}),df=mk('defs',{});
+['n','g'].forEach(function(k){var m=mk('marker',{id:'sfa'+k,viewBox:'0 0 10 10',refX:'8',refY:'5',markerWidth:'7',markerHeight:'7',orient:'auto-start-reverse'});m.appendChild(mk('path',{d:'M0 0L10 5L0 10z',fill:k==='n'?'#6a5c35':'#d9a933'}));df.appendChild(m)});
+svg.appendChild(df);c.appendChild(svg);
+var ep=E.map(function(e){var p=mk('path',{d:pd(e[2],18),class:'sfe'+(e[4]?' alt':''),'marker-end':'url(#sfan)'});svg.appendChild(p);
+ if(e[3]){var a=e[2][0],b=e[2][e[2].length-1],tx=mk('text',{x:(a[0]+b[0])/2+(a[0]===b[0]?8:0),y:(a[1]+b[1])/2+(a[1]===b[1]?-9:(e[1]===9?-8:4)),'text-anchor':a[0]===b[0]?'start':'middle',class:'sfl'});tx.textContent=e[3];svg.appendChild(tx)}return p});
+var nd={};N.forEach(function(n){var b=document.createElement('button');b.type='button';b.className='sfn'+(n.c?' '+n.c:'');b.style.left=n.x+'px';b.style.top=n.y+'px';if(n.w)b.style.minHeight='0';
+ b.innerHTML='<i>'+(n.tag||n.id)+'</i><em>'+n.t+'</em><h4>'+n.h+'</h4><p>'+n.p+'</p>';c.appendChild(b);nd[n.id]=b;
+ b.addEventListener('mouseenter',function(){if(!pin&&!pl)show(n.id)});b.addEventListener('focus',function(){if(!pl)show(n.id)});
+ b.addEventListener('mouseleave',function(){if(!pin&&!pl)clear()});b.addEventListener('click',function(){if(pl)return;if(pin===n.id){pin=0;clear()}else{pin=n.id;show(n.id)}})});
+var info=document.getElementById('sfi'),pin=0,pl=0,tm;
+function chain(id){var r=[id];while(P[r[0]])r.unshift(P[r[0]]);return r}
+function show(id){var ch=chain(id);c.classList.add('dim');
+ ep.forEach(function(p,i){var e=E[i],on=false;for(var k=0;k<ch.length-1;k++)if(e[0]===ch[k]&&e[1]===ch[k+1])on=true;if(e[4]&&e[1]===5&&id===11&&e[0]===11)on=true;p.classList.toggle('on',on);p.setAttribute('marker-end',on?'url(#sfag)':'url(#sfan)')});
+ N.forEach(function(n){nd[n.id].classList.toggle('on',ch.indexOf(n.id)>-1)});
+ var n=N.filter(function(x){return x.id===id})[0];info.innerHTML='<b>'+n.h+'.</b> '+n.p+'. '+(id>8?'A detour from the main path.':'Step '+ch.length+' of the journey.')}
+function clear(){c.classList.remove('dim');ep.forEach(function(p){p.classList.remove('on');p.setAttribute('marker-end','url(#sfan)')});N.forEach(function(n){nd[n.id].classList.remove('on')});info.innerHTML='Hover or tap a step to see the path that leads to it.'}
+clear();
+var btn=document.getElementById('sfp');
+btn.addEventListener('click',function(){if(pl){pl=0;clearTimeout(tm);btn.textContent='▶ Play the journey';clear();return}pin=0;pl=1;btn.textContent='■ Stop';var i=0;(function step(){if(!pl)return;i++;if(i>8){pl=0;btn.textContent='▶ Play again';return}show(i);tm=setTimeout(step,R?600:1200)})()});
+var sc=document.getElementById('sfs'),vp=document.getElementById('sfv');
+function fit(){var w=vp.clientWidth-40,k=Math.max(w/1100,.62);c.style.transform='scale('+k+')';sc.style.width=1100*k+'px';sc.style.height=670*k+'px'}
+fit();addEventListener('resize',fit);
+})();</script>
 <!--/PF-->
 <section id="process"><div class="wrap">
 <span class="kick">Process</span>

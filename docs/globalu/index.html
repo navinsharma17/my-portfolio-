@@ -188,7 +188,25 @@ nav b.lg{margin-right:auto;display:flex;align-items:center;margin-left:4px}.lg i
 #nsl .m b{font-weight:600;font-size:22px;letter-spacing:.12em;padding-left:.12em}
 #nsl .n{font-weight:600;font-size:clamp(18px,3.4vw,24px);letter-spacing:.02em}#nsl .s{margin-top:-14px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#8d99a8;font-weight:500}
 @keyframes nslp{0%{stroke-dashoffset:252}60%{stroke-dashoffset:0}100%{stroke-dashoffset:-252}}
-@media(prefers-reduced-motion:reduce){#nsl .m .p{animation:none;stroke-dashoffset:0}}</style>
+@media(prefers-reduced-motion:reduce){#nsl .m .p{animation:none;stroke-dashoffset:0}}
+.hpanel{background:none!important;box-shadow:none!important;padding:0!important;border-radius:0!important;cursor:default;position:relative;transform-style:preserve-3d;animation:hfl 7s ease-in-out infinite}
+.hpanel img{border-radius:0!important;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55));transition:filter .4s}
+.hpanel:hover img{filter:drop-shadow(0 40px 55px rgba(0,0,0,.65)) brightness(1.03)}
+@keyframes hfl{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@media(prefers-reduced-motion:reduce){.hpanel{animation:none}}
+
+#stabs{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;border-radius:24px;overflow:visible;width:100%;max-width:720px}
+#stabs .ind{display:none}
+#stabs button{white-space:normal;text-align:center;line-height:1.25;padding:10px 16px;min-height:48px;transition:background .3s,color .3s,transform .2s}
+#stabs button[aria-selected=true]{background:var(--navy);color:#fff}
+#stabs button:not([aria-selected=true]):hover{background:rgba(0,0,0,.05);transform:translateY(-1px)}
+@media(max-width:520px){#stabs{grid-template-columns:minmax(0,1fr)}}
+
+.sw .in4{display:block!important;padding:16px 16px 18px!important}
+.sw .in4 b{font-size:14px!important}.sw .in4>span{margin-top:6px!important;font-size:12.5px!important}
+.cg{gap:14px!important}.cdemo .cd{padding:clamp(24px,3vw,36px)!important}
+.sw{display:flex!important;flex-direction:column;align-self:stretch}.sw .bk{flex:none}.sw .in4{flex:1}
+</style>
 <script>(function(){var d=document,el,t,shown=0,T0;function mk(){if(el)return;el=d.createElement('div');el.id='nsl';el.setAttribute('role','status');el.setAttribute('aria-live','polite');el.setAttribute('aria-label','Loading page');
 el.innerHTML='<div class="c"><div class="m" aria-hidden="true"><svg viewBox="0 0 84 84"><circle class="t" cx="42" cy="42" r="40"/><circle class="p" cx="42" cy="42" r="40"/></svg><b>NS</b></div><div class="n">Navin Sharma</div><div class="s">Senior UX/UI Designer</div></div>';(d.body||d.documentElement).appendChild(el)}
 function show(){if(shown)return;shown=1;mk();T0=Date.now();el.classList.remove('out');el.classList.add('on')}
@@ -212,7 +230,7 @@ addEventListener('pageshow',function(e){if(e.persisted){clearTimeout(t);if(el){e
 <div class="cta"><a class="btn w mag" href="#flow">Explore the user flow <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn g mag" href="#screens">See the screens</a></div>
 <div class="role"><b>My role</b>Sole UX/UI designer: research, flows, design system and screens</div>
 <div class="tools"><small>Tools used</small><span class="tl"><i style="background:#470137;color:#ff61f6">Xd</i>Adobe XD</span><span class="tl"><i style="background:#001e36;color:#31a8ff">Ps</i>Photoshop</span><span class="tl"><i style="background:#330000;color:#ff9a00">Ai</i>Illustrator</span><span class="tl"><i style="background:#0052cc;color:#fff">J</i>Jira</span><span class="tl"><i style="background:#ffd02f;color:#050038">M</i>Miro</span></div></div>
-<div class="hpanel" id="hpanel" data-zoom><img src="../img/globalu/hero.webp" alt="GlobalU on desktop, laptop, tablet and phone: Empowering Lifelong Learning home page and learning dashboard" width="1600" height="657" loading="eager"></div></div>
+<div class="hpanel" id="hpanel" data-zoom><img src="../img/globalu/hero.png" alt="GlobalU on desktop, laptop, tablet and phone: Empowering Lifelong Learning home page and learning dashboard" width="1600" height="657" loading="eager"></div></div>
 <div class="strip"><div><b data-n="10">10</b><span>Research questions</span></div><div><b data-n="16">16</b><span>Solution goals</span></div><div><b data-n="5">5</b><span>Design Thinking stages</span></div><div><b data-n="9">9</b><span>Colours in the palette</span></div></div>
 </div></header>
 
