@@ -207,6 +207,28 @@ nav .w{display:flex;align-items:center;gap:20px;height:64px}.brand{font:800 18px
 @media(prefers-reduced-motion:reduce){.spp li{opacity:1;transform:none;animation:none!important}.spp ol::before{transform:none;animation:none!important}}@media(max-width:560px){.spp li{gap:12px;padding:8px 4px}.spp li b{width:38px;height:38px}.spp ol::before{left:23px}}</style>
 </head>
 <body id="top">
+<!--ldr--><style>#nsl{position:fixed;inset:0;z-index:2147483000;display:none;place-items:center;background:#0c1118;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;opacity:0;transition:opacity .35s;overflow:hidden}#nsl.on{display:grid;opacity:1}#nsl.out{opacity:0}
+#nsl .o{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;animation:nslf 6s ease-in-out infinite alternate}#nsl .o1{width:46vmax;height:46vmax;left:-12vmax;top:-14vmax;background:#2a5cff}#nsl .o2{width:38vmax;height:38vmax;right:-10vmax;bottom:-12vmax;background:#c8f03c;animation-delay:-3s;opacity:.28}
+@keyframes nslf{to{transform:translate(6vmax,4vmax) scale(1.15)}}
+#nsl .c{position:relative;text-align:center;padding:0 24px}#nsl .n{display:flex;justify-content:center;flex-wrap:wrap;gap:0 .35em;font-weight:800;font-size:clamp(34px,8vw,76px);letter-spacing:-.03em;line-height:1.1}
+#nsl .w{display:inline-flex}#nsl .w i{font-style:normal;display:inline-block;opacity:0;transform:translateY(.7em) rotate(6deg);animation:nsli .7s cubic-bezier(.2,.8,.2,1) forwards}#nsl .w:last-child i{color:#c8f03c}
+@keyframes nsli{to{opacity:1;transform:none}}
+#nsl .r{margin-top:14px;height:1.6em;overflow:hidden;font-size:clamp(13px,2vw,17px);letter-spacing:.18em;text-transform:uppercase;color:#a9b6c8;font-weight:600}#nsl .r span{display:block;animation:nslr 6s steps(1) infinite}
+#nsl .b{margin:28px auto 0;width:min(260px,70vw);height:4px;border-radius:4px;background:rgba(255,255,255,.14);overflow:hidden}#nsl .b::after{content:"";display:block;height:100%;width:40%;border-radius:4px;background:linear-gradient(90deg,#2a5cff,#c8f03c);animation:nslb 1.3s ease-in-out infinite}
+@keyframes nslb{0%{transform:translateX(-110%)}100%{transform:translateX(280%)}}
+@keyframes nslr{0%{transform:translateY(0)}33%{transform:translateY(-100%)}66%{transform:translateY(-200%)}}
+@media(prefers-reduced-motion:reduce){#nsl *{animation:none!important}#nsl .w i{opacity:1;transform:none}}</style>
+<script>(function(){var d=document,el,t,shown=0,T0;function mk(){if(el)return;el=d.createElement('div');el.id='nsl';el.setAttribute('role','status');el.setAttribute('aria-live','polite');el.setAttribute('aria-label','Loading page');var k=0;function wd(s){return '<span class="w" aria-hidden="true">'+s.split('').map(function(c){return '<i style="animation-delay:'+(k++*45)+'ms">'+c+'</i>'}).join('')+'</span>'}
+el.innerHTML='<span class="o o1"></span><span class="o o2"></span><div class="c"><div class="n">'+wd('Navin')+wd('Sharma')+'</div><div class="r" aria-hidden="true"><span>UI/UX Designer<br>Product Designer<br>SaaS &amp; Web Design</span></div><div class="b" aria-hidden="true"></div></div>';(d.body||d.documentElement).appendChild(el)}
+function show(){if(shown)return;shown=1;mk();T0=Date.now();el.classList.remove('out');el.classList.add('on')}
+function hide(){clearTimeout(t);if(!shown)return;var w=Math.max(0,700-(Date.now()-T0));setTimeout(function(){if(!el)return;el.classList.add('out');setTimeout(function(){el.classList.remove('on','out');shown=0},350)},w)}
+/* slow load of this page: show only if still loading after 600ms */
+if(d.readyState!=='complete'){t=setTimeout(function(){if(d.readyState!=='complete')show()},600);addEventListener('load',hide)}
+/* slow navigation to another page: show only if the next page has not arrived after 450ms */
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target&&a.target!=='_self'||a.hasAttribute('download'))return;var u;try{u=new URL(a.href,location.href)}catch(x){return}if(u.origin!==location.origin||!/^https?:$/.test(u.protocol))return;if(u.pathname===location.pathname&&u.search===location.search)return;clearTimeout(t);t=setTimeout(show,450)});
+/* back/forward cache: never leave the loader stuck */
+addEventListener('pageshow',function(e){if(e.persisted){clearTimeout(t);if(el){el.classList.remove('on','out');shown=0}}})})();</script>
+
 <div class="fxbar" id="fxbar" aria-hidden="true"></div>
 <nav aria-label="Services page"><div class="w"><a class="brand" href="../">Navin Sharma<i></i></a><div class="links" id="links"><a href="../">&larr; Home</a><a href="#services">Services</a><a href="#process">Process</a><a href="#engage">Engagement</a><a href="#work">Work</a><a href="#faq">FAQ</a></div><a class="btn pri ncv" href="#brief">Start a project</a></div></nav>
 
