@@ -44,11 +44,11 @@ nav b.lg{margin-right:auto;display:flex;align-items:center;margin-left:4px}.lg i
 .mnav{position:absolute;left:12px;right:12px;top:calc(100% + 6px);padding:14px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 30px 60px -30px rgba(0,55,98,.45);max-height:calc(100vh - 100px);overflow:auto}.mnav.open{display:grid}.mnav a{display:block;padding:12px 14px;font-size:15px}.mnav h6{margin:10px 14px 2px;font:700 11px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}}
 @media(max-width:430px){.lg img{height:17px;padding:7px 10px}}
 /* hero */
-.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(900px 520px at 90% 0,rgba(0,103,230,.55),transparent 62%),linear-gradient(170deg,var(--navy2),var(--navy));padding-block:clamp(48px,6vw,88px) 0}
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(900px 520px at 90% 0,rgba(0,103,230,.55),transparent 62%),linear-gradient(170deg,var(--navy2),var(--navy));padding-block:clamp(36px,4.4vw,64px) 0}
 .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(70% 80% at 70% 30%,#000,transparent);-webkit-mask-image:radial-gradient(70% 80% at 70% 30%,#000,transparent);pointer-events:none}
-.hg{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:center}
+.hg{position:relative;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,3.4vw,52px);align-items:center}
 .eyebrow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font:600 12px var(--body);letter-spacing:.14em;text-transform:uppercase;color:#9fc0e0}.eyebrow span{padding:6px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px}.eyebrow span:first-child{background:var(--yl);color:var(--navy);border-color:var(--yl);font-weight:700}
-.hero h1{font-size:clamp(38px,5.4vw,68px);margin-top:22px;letter-spacing:-.035em;line-height:1.04}.hero h1 em{font-style:normal;color:var(--yl)}
+.hero h1{font-size:clamp(32px,3.9vw,52px);margin-top:22px;letter-spacing:-.035em;line-height:1.04}.hero h1 em{font-style:normal;color:var(--yl)}
 .hero .sub{color:#bfd4ea;font-size:clamp(16px,1.5vw,18px);max-width:46ch;margin-top:22px}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
 .hpanel{position:relative;border-radius:20px 20px 0 0;background:#fff;padding:clamp(14px,2.4vw,30px) clamp(14px,2.4vw,30px) 0;align-self:end;box-shadow:0 -10px 60px -20px rgba(0,0,0,.5);transition:transform .3s ease-out;cursor:zoom-in;margin-top:20px}.hpanel img{width:100%;border-radius:10px 10px 0 0}
 .strip{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.14);margin-top:clamp(36px,5vw,64px)}.strip div{padding:22px 20px 24px 0}.strip div+div{padding-left:24px;border-left:1px solid rgba(255,255,255,.14)}.strip b{display:block;font:800 clamp(28px,3.2vw,40px)/1 var(--head);letter-spacing:-.03em}.strip span{display:block;margin-top:8px;font-size:13px;color:#9fc0e0}
@@ -173,6 +173,12 @@ nav b.lg{margin-right:auto;display:flex;align-items:center;margin-left:4px}.lg i
 .bwz{position:absolute;right:14px;bottom:14px;padding:8px 14px;border-radius:99px;background:rgba(0,55,98,.9);color:#fff;font:600 12px var(--body);font-style:normal;opacity:0;transform:translateY(8px);transition:.3s}.bw:hover .bwz{opacity:1;transform:none}
 .lfc{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;list-style:none;margin:0;padding:0}.lfc li{padding:9px 18px;border-radius:99px;border:1px solid rgba(255,255,255,.22);color:#cfe0f3;font:600 13px var(--body);transition:.3s}.lfc li:hover{background:var(--yl);border-color:var(--yl);color:var(--navy);transform:translateY(-3px)}
 @media(prefers-reduced-motion:reduce){.bw{animation:none}}
+
+@media(min-width:901px){.hg{grid-template-columns:minmax(0,1fr)!important;gap:clamp(28px,3.6vw,48px)!important}
+.hg>div:first-child{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(24px,4vw,64px);align-items:end}
+.hg>div:first-child>*{grid-column:1}.hg>div:first-child>.eyebrow{grid-row:1}.hg>div:first-child>h1{grid-row:2;font-size:clamp(34px,4.6vw,60px)!important}.hg>div:first-child>.sub{grid-row:3;max-width:56ch}.hg>div:first-child>.cta{grid-row:4}
+.hg>div:first-child>.role{grid-column:2;grid-row:3;align-self:end;margin:0}.hg>div:first-child>.tools{grid-column:2;grid-row:4;margin-top:22px;align-self:end}
+.hpanel{margin-top:0}}
 </style>
 </head>
 <body>
@@ -206,7 +212,7 @@ addEventListener('pageshow',function(e){if(e.persisted){clearTimeout(t);if(el){e
 <div class="cta"><a class="btn w mag" href="#flow">Explore the user flow <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn g mag" href="#screens">See the screens</a></div>
 <div class="role"><b>My role</b>Sole UX/UI designer: research, flows, design system and screens</div>
 <div class="tools"><small>Tools used</small><span class="tl"><i style="background:#470137;color:#ff61f6">Xd</i>Adobe XD</span><span class="tl"><i style="background:#001e36;color:#31a8ff">Ps</i>Photoshop</span><span class="tl"><i style="background:#330000;color:#ff9a00">Ai</i>Illustrator</span><span class="tl"><i style="background:#0052cc;color:#fff">J</i>Jira</span><span class="tl"><i style="background:#ffd02f;color:#050038">M</i>Miro</span></div></div>
-<div class="hpanel" id="hpanel" data-zoom><img src="../img/globalu/hero.webp" alt="GlobalU on desktop, laptop, tablet and phone: Empowering Lifelong Learning home page and learning dashboard" width="1600" height="729" loading="eager"></div></div>
+<div class="hpanel" id="hpanel" data-zoom><img src="../img/globalu/hero.webp" alt="GlobalU on desktop, laptop, tablet and phone: Empowering Lifelong Learning home page and learning dashboard" width="1600" height="657" loading="eager"></div></div>
 <div class="strip"><div><b data-n="10">10</b><span>Research questions</span></div><div><b data-n="16">16</b><span>Solution goals</span></div><div><b data-n="5">5</b><span>Design Thinking stages</span></div><div><b data-n="9">9</b><span>Colours in the palette</span></div></div>
 </div></header>
 
