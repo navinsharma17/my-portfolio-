@@ -1181,7 +1181,7 @@ el.innerHTML='<span class="o o1"></span><span class="o o2"></span><div class="c"
 function show(){if(shown)return;shown=1;mk();T0=Date.now();el.classList.remove('out');el.classList.add('on')}
 function hide(){clearTimeout(t);if(!shown)return;var w=Math.max(0,700-(Date.now()-T0));setTimeout(function(){if(!el)return;el.classList.add('out');setTimeout(function(){el.classList.remove('on','out');shown=0},350)},w)}
 /* slow load of this page: show only if still loading after 600ms */
-if(d.readyState!=='complete'){t=setTimeout(function(){if(d.readyState!=='complete')show()},600);addEventListener('load',hide)}
+if(/[?&]loader\b/.test(location.search)){show();setTimeout(hide,3500)}else if(d.readyState!=='complete'){t=setTimeout(function(){if(d.readyState!=='complete')show()},600);addEventListener('load',hide)}
 /* slow navigation to another page: show only if the next page has not arrived after 450ms */
 d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target&&a.target!=='_self'||a.hasAttribute('download'))return;var u;try{u=new URL(a.href,location.href)}catch(x){return}if(u.origin!==location.origin||!/^https?:$/.test(u.protocol))return;if(u.pathname===location.pathname&&u.search===location.search)return;clearTimeout(t);t=setTimeout(show,450)});
 /* back/forward cache: never leave the loader stuck */
