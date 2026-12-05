@@ -162,6 +162,17 @@ nav b.lg{margin-right:auto;display:flex;align-items:center;margin-left:4px}.lg i
 #fcv .fn{font-size:21px}#fcv .fn.ls ul{font-size:19px;line-height:32px}#fcv .fn.ls li::before{width:7px;height:7px}#fcv .fn.win span{font-size:21px}#fcv .tb{height:24px}
 .role{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:10px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);font:500 14px var(--body);color:#dbe8f5}.role b{font:700 11px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--yl)}
 .mc[style*="--cgrad"] small{background:var(--cgrad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;width:fit-content}
+
+.lfd{position:relative;margin-top:clamp(36px,5vw,64px);display:grid;justify-items:center;gap:26px}
+.bw{position:relative;width:min(100%,900px);border-radius:16px;background:#e9edf2;border:1px solid rgba(255,255,255,.18);box-shadow:0 60px 90px -40px rgba(0,0,0,.8),0 0 0 8px rgba(255,255,255,.04);overflow:hidden;cursor:zoom-in;transition:transform .35s ease-out,box-shadow .4s;animation:bwf 7s ease-in-out infinite}
+@keyframes bwf{50%{translate:0 -10px}}
+.bw:hover{box-shadow:0 70px 100px -40px rgba(0,103,230,.5),0 0 0 8px rgba(255,255,255,.07);animation-play-state:paused}
+.bwb{display:flex;align-items:center;gap:7px;height:40px;padding:0 16px;background:#f6f8fb;border-bottom:1px solid #dfe5ec}.bwb i{width:11px;height:11px;border-radius:50%;background:#cfd6df}.bwb i:nth-child(1){background:#ff6058}.bwb i:nth-child(2){background:#ffbd2e}.bwb i:nth-child(3){background:#28c940}
+.bwb span{margin-left:14px;flex:1;max-width:340px;height:24px;display:flex;align-items:center;padding:0 14px;border-radius:99px;background:#fff;border:1px solid #e1e7ee;font:500 12px var(--body);color:#6b7c8e;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bw img{display:block;width:100%;height:auto;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.bwz{position:absolute;right:14px;bottom:14px;padding:8px 14px;border-radius:99px;background:rgba(0,55,98,.9);color:#fff;font:600 12px var(--body);font-style:normal;opacity:0;transform:translateY(8px);transition:.3s}.bw:hover .bwz{opacity:1;transform:none}
+.lfc{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;list-style:none;margin:0;padding:0}.lfc li{padding:9px 18px;border-radius:99px;border:1px solid rgba(255,255,255,.22);color:#cfe0f3;font:600 13px var(--body);transition:.3s}.lfc li:hover{background:var(--yl);border-color:var(--yl);color:var(--navy);transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){.bw{animation:none}}
 </style>
 </head>
 <body>
@@ -261,7 +272,7 @@ addEventListener('pageshow',function(e){if(e.persisted){clearTimeout(t);if(el){e
 
 <section id="lowfi" class="dk"><div class="wrap"><div class="lfh rv"><div><div class="sh"><b>11</b><i></i>Wireframes</div><h2>Low-Fidelity Wireframes</h2><p class="lead">Grey boxes first: structure, hierarchy and flow, with no colour to distract from them.</p></div>
 <div class="fr" data-zoom><img src="../img/globalu/lowfi-woman.webp" alt="Smiling learner in a yellow top" width="514" height="524" loading="lazy"></div></div>
-<div class="fr lfm rv" data-zoom><img src="../img/globalu/lowfi.webp" alt="Low-fidelity wireframes for the home, course and enrolment pages" width="1110" height="1160" loading="lazy"><span class="zm"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg></span></div></div></section>
+<div class="lfd rv"><div class="bw" id="bw" data-zoom><div class="bwb"><i></i><i></i><i></i><span>globalu.com &middot; low-fidelity wireframes</span></div><img src="../img/globalu/lowfi.webp" alt="Low-fidelity wireframes for the home, course and enrolment pages" width="1110" height="1160" loading="lazy"><em class="bwz">Tap to enlarge</em></div><ul class="lfc"><li>Structure</li><li>Hierarchy</li><li>Flow</li></ul></div></section>
 
 <section id="hifi"><div class="wrap"><div class="hd rv"><div><div class="sh"><b>12</b><i></i>High fidelity</div><h2>Mockups &amp; Screens</h2></div><p class="lead">The home page, course details, application form and live-class view in the final brand, then the product in context.</p></div>
 <div class="fr hfx rv" data-zoom><img src="../img/globalu/hifi.webp" alt="High-fidelity GlobalU screens: home page, course details, application form and live class view" width="1600" height="1311" loading="lazy"><span class="zm"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg></span></div>
@@ -305,6 +316,7 @@ $$('main section,section[id]').forEach(function(s){so.observe(s)});
 if(H&&!R)$$('.mag').forEach(function(b){b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.3)+'px)'});b.addEventListener('pointerleave',function(){b.style.transform=''})});
 /* hero tilt */
 var hp=$('#hpanel');if(hp&&H&&!R){hp.addEventListener('pointermove',function(e){var r=hp.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;hp.style.transform='perspective(1200px) rotateY('+(x*5)+'deg) rotateX('+(-y*4)+'deg)'});hp.addEventListener('pointerleave',function(){hp.style.transform=''})}
+var bw=$('#bw');if(bw&&H&&!R){bw.addEventListener('pointermove',function(e){var r=bw.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;bw.style.transform='perspective(1400px) rotateY('+(x*5)+'deg) rotateX('+(-y*4)+'deg)'});bw.addEventListener('pointerleave',function(){bw.style.transform=''})}
 /* segmented indicator */
 function ind(seg){var i=$('.ind',seg),s=$('[aria-selected=true],[aria-pressed=true]',seg);if(!i||!s)return;i.style.width=s.offsetWidth+'px';i.style.transform='translateX('+s.offsetLeft+'px)';if(seg.scrollWidth>seg.clientWidth){var l=s.offsetLeft-(seg.clientWidth-s.offsetWidth)/2;seg.scrollTo({left:l,behavior:R?'auto':'smooth'})}}
 var SEGS=[];function regSeg(seg){SEGS.push(seg);ind(seg)}
