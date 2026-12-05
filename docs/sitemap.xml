@@ -14,4 +14,8 @@
     <loc>https://navinsharma.online/smartbank/</loc>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://navinsharma.online/globalu/</loc>
+    <priority>0.8</priority>
+  </url>
 </urlset>
