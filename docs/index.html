@@ -1178,6 +1178,22 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @keyframes nslp{0%{stroke-dashoffset:252}60%{stroke-dashoffset:0}100%{stroke-dashoffset:-252}}
 @media(prefers-reduced-motion:reduce){#nsl .m .p{animation:none;stroke-dashoffset:0}}
 .stats .clk i{display:block;margin-top:6px;font:500 12px var(--mono);font-style:normal;color:var(--mute);letter-spacing:.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+#built{background:#080909;border-top:1px solid var(--line)}
+.bt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center;margin-top:14px;padding:clamp(22px,3.4vw,44px);border:1px solid transparent;border-radius:30px;background:linear-gradient(#0d0f0f,#0d0f0f) padding-box,linear-gradient(140deg,#84C341,#38BDF8) border-box}
+.bt-st{display:flex;gap:clamp(18px,3vw,36px);flex-wrap:wrap;margin-top:24px}.bt-st b{display:block;font:800 clamp(26px,3vw,38px)/1 var(--disp);background:var(--gs);-webkit-background-clip:text;background-clip:text;color:transparent}.bt-st span{display:block;margin-top:6px;color:var(--mute);font-size:13.5px}
+.bt-q{display:flex;align-items:center;gap:10px;padding:8px 8px 8px 18px;border:1px solid #2B3030;border-radius:99px;background:#131616;transition:border-color .3s,box-shadow .3s}
+.bt-q:focus-within{border-color:#38BDF8;box-shadow:0 0 0 4px rgba(56,189,248,.15)}
+.bt-q span{color:var(--mute);font-size:20px}.bt-q input{flex:1;min-width:0;background:none;border:0;outline:0;color:#fff;font:500 16px var(--body)}
+.bt-q .btn{padding:8px 8px 8px 18px;font-size:13px}
+.bt-c{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.bt-c li{transition:opacity .25s,transform .25s}.bt-c li.off{opacity:.18;transform:scale(.96)}
+.bt-c a{display:flex;align-items:center;gap:10px;padding:9px 14px;border-radius:99px;border:1px solid #2B3030;background:#131616;font-size:14.5px;transition:border-color .25s,transform .25s,background .25s}
+.bt-c a:hover{border-color:#38BDF8;transform:translateY(-3px);background:#16202a}
+.bt-c i{font-style:normal;font:600 12px var(--mono);color:#84C341}.bt-c li.x a{border-style:dashed}
+.bt-n{min-height:22px;margin-top:14px;font-size:14px;color:var(--mute)}
+@media(max-width:900px){.bt{grid-template-columns:1fr}}
+.bt>*{min-width:0}.bt-q input{width:100%}.bt-c a{white-space:normal}@media(max-width:480px){.bt-q{padding-left:14px}.bt-q .btn{padding:8px 8px 8px 14px}.bt-q .btn::after{display:none}}
 </style>
 <script>(function(){var d=document,el,t,shown=0,T0;function mk(){if(el)return;el=d.createElement('div');el.id='nsl';el.setAttribute('role','status');el.setAttribute('aria-live','polite');el.setAttribute('aria-label','Loading page');
 el.innerHTML='<div class="c"><div class="m" aria-hidden="true"><svg viewBox="0 0 84 84"><circle class="t" cx="42" cy="42" r="40"/><circle class="p" cx="42" cy="42" r="40"/></svg><b>NS</b></div><div class="n">Navin Sharma</div><div class="s">Senior UX/UI Designer</div></div>';(d.body||d.documentElement).appendChild(el)}
@@ -1350,6 +1366,35 @@ addEventListener('pageshow',function(e){if(e.persisted){clearTimeout(t);if(el){e
   
 </div></section>
 
+<section id="built"><div class="w">
+  <p class="eyebrow">Built by me</p>
+  <div class="bt">
+    <div class="bt-l">
+      <h2 class="sec-h">I also built a free toolkit for <span class="gt">everyone</span>.</h2>
+      <p class="sec-p">Easytoolkit is my own product, live worldwide: 200+ calculators plus an invoice maker, a resume maker and a temp email inbox. Free for life, with no sign-up, and your data stays on your device.</p>
+      <div class="bt-st"><div><b>204</b><span>Calculators</span></div><div><b>9</b><span>Categories</span></div><div><b>100%</b><span>Free for life</span></div></div>
+      <div class="cta"><a class="btn pri" href="https://www.easytoolkit.online/" target="_blank" rel="noopener">Visit easytoolkit.online</a></div>
+    </div>
+    <div class="bt-r">
+      <form class="bt-q" id="btq" role="search" aria-label="Find a tool on Easytoolkit"><span aria-hidden="true">&#8981;</span><input id="bti" type="search" placeholder="Type what you need, e.g. loan, BMI, invoice" autocomplete="off" aria-label="Type the tool you need"><button type="submit" class="btn pri">Open</button></form>
+      <ul class="bt-c" id="btc">
+        <li><a href="https://www.easytoolkit.online/" target="_blank" rel="noopener"><b>Money &amp; Finance</b><i>75</i></a></li>
+        <li><a href="https://www.easytoolkit.online/" target="_blank" rel="noopener"><b>Math</b><i>44</i></a></li>
+        <li><a href="https://www.easytoolkit.online/" target="_blank" rel="noopener"><b>Health &amp; Fitness</b><i>31</i></a></li>
+        <li><a href="https://www.easytoolkit.online/" target="_blank" rel="noopener"><b>Science &amp; Engineering</b><i>13</i></a></li>
+        <li><a href="https://www.easytoolkit.online/" target="_blank" rel="noopener"><b>Everyday &amp; Lifestyle</b><i>12</i></a></li>
+        <li><a href="https://www.easytoolkit.online/" target="_blank" rel="noopener"><b>Date &amp; Time</b><i>10</i></a></li>
+        <li><a href="https://www.easytoolkit.online/" target="_blank" rel="noopener"><b>Home &amp; Construction</b><i>8</i></a></li>
+        <li><a href="https://www.easytoolkit.online/" target="_blank" rel="noopener"><b>Auto &amp; Travel</b><i>6</i></a></li>
+        <li><a href="https://www.easytoolkit.online/" target="_blank" rel="noopener"><b>Tech &amp; Developer</b><i>5</i></a></li>
+        <li class="x"><a href="https://www.easytoolkit.online/" target="_blank" rel="noopener"><b>Invoice Maker</b><i>&#9998;</i></a></li>
+        <li class="x"><a href="https://www.easytoolkit.online/" target="_blank" rel="noopener"><b>Resume Maker</b><i>&#9998;</i></a></li>
+        <li class="x"><a href="https://www.easytoolkit.online/" target="_blank" rel="noopener"><b>Temp Email</b><i>&#9993;</i></a></li>
+      </ul>
+      <p class="bt-n" id="btn" aria-live="polite"></p>
+    </div>
+  </div>
+</div></section>
 <section id="faq"><div class="w">
   <span class="eyebrow">FAQ</span>
   <h2 class="sec-h">Questions clients ask.</h2>
@@ -1379,8 +1424,8 @@ addEventListener('pageshow',function(e){if(e.persisted){clearTimeout(t);if(el){e
 <!-- data-protect --><footer class="ft"><div class="wm" aria-hidden="true"><span>Navin Sharma</span></div><div class="w">
   <div class="ftop">
     <div class="fb"><a class="brand logo" href="#top" aria-label="Navin Sharma, Product Designer, back to top"><svg class="lg lg-f" viewBox="0 0 340 78" role="img" aria-label="Navin Sharma, Product Designer"><rect class="bx" x="9" y="9" width="52" height="52" fill="none" stroke="currentColor" stroke-width="2"/><g class="hd" fill="#2fd18b"><rect x="5" y="5" width="9" height="9"/><rect x="56" y="5" width="9" height="9"/><rect x="5" y="56" width="9" height="9"/><rect x="56" y="56" width="9" height="9"/></g><text x="35" y="46" text-anchor="middle" font-family="Manrope,Inter,sans-serif" font-size="27" font-weight="800" fill="currentColor">NS</text><g transform="translate(46 46)"><path class="cur" d="M0 0 L0 17 L4.6 12.8 L7.6 19.6 L10.8 18.2 L7.8 11.6 L13.6 11.4 Z" fill="#2fd18b" stroke="#0a0d0c" stroke-width="1.2" stroke-linejoin="round"/></g><text x="86" y="35" font-family="Manrope,Inter,sans-serif" font-size="26" font-weight="800" letter-spacing="-.3" fill="currentColor">Navin Sharma</text><text x="86" y="58" font-family="Inter,sans-serif" font-size="14.5" font-weight="600" letter-spacing="3.2" fill="currentColor" opacity=".7">PRODUCT DESIGNER</text></svg></a><p>Senior UI/UX and Product Designer. Enterprise and SaaS products, design systems, bilingual and RTL interfaces.</p><span class="avail"><i></i>Available immediately</span></div>
-    <div class="fc"><h4>Explore</h4><a href="#about">About</a><a href="#work">Case studies</a><a href="#experience">Experience</a><a href="#tools">Toolkit</a><a href="#contact">Contact</a></div>
-    <div class="fc"><h4>Elsewhere</h4><a href="https://www.linkedin.com/in/navin-sharma-uiuxdesigner" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.behance.net/navinsharma1" target="_blank" rel="noopener">Behance</a><a href="https://dribbble.com/navin123456789" target="_blank" rel="noopener">Dribbble</a><a href="Navin_Sharma_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></div>
+    <div class="fc"><h4>Explore</h4><a href="#about">About</a><a href="#work">Case studies</a><a href="#experience">Experience</a><a href="#tools">Toolkit</a><a href="#built">Easytoolkit</a><a href="#contact">Contact</a></div>
+    <div class="fc"><h4>Elsewhere</h4><a href="https://www.easytoolkit.online/" target="_blank" rel="noopener">Easytoolkit (free tools)</a><a href="https://www.linkedin.com/in/navin-sharma-uiuxdesigner" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.behance.net/navinsharma1" target="_blank" rel="noopener">Behance</a><a href="https://dribbble.com/navin123456789" target="_blank" rel="noopener">Dribbble</a><a href="Navin_Sharma_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></div>
     <div class="fc"><h4>Say hello</h4><span class="em" id="fmail">navinrock2011@gmail.com</span><a class="btn pri up" href="#top">Back to top &uarr;</a></div>
   </div>
   <div class="fbot"><span>&copy; 2026 Navin Sharma. All rights reserved. Designs, text and images may not be copied or reused without written permission.</span><span>Saudi Arabia</span></div>
@@ -1610,4 +1655,11 @@ function tick(){var n=new Date(),y=n.getFullYear()-st.getFullYear(),m=n.getMonth
  var ms=n-a,d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),mi=Math.floor(ms%36e5/6e4),se=Math.floor(ms%6e4/1e3);
  S.textContent=(y>10?(y-10)+'y ':'')+'+ '+m+' mos '+d+'d '+p2(h)+':'+p2(mi)+':'+p2(se)}
 tick();setInterval(tick,1000)})();</script>
+<script>(function(){
+var f=document.getElementById('btq'),i=document.getElementById('bti'),c=document.getElementById('btc'),n=document.getElementById('btn');if(!f)return;
+var keys={'Money & Finance':'loan mortgage interest tax salary money finance invoice budget savings currency percentage','Math':'math algebra fraction percent average ratio geometry','Health & Fitness':'bmi calorie health fitness weight pregnancy body','Science & Engineering':'science physics chemistry engineering unit convert','Everyday & Lifestyle':'tip split everyday lifestyle','Date & Time':'date time age days countdown','Home & Construction':'paint concrete home construction area','Auto & Travel':'fuel mpg auto car travel distance','Tech & Developer':'tech developer binary hex bandwidth','Invoice Maker':'invoice quote receipt bill','Resume Maker':'resume cv ats','Temp Email':'temp email inbox otp verification'};
+function run(){var q=i.value.trim().toLowerCase(),hits=0;[].forEach.call(c.children,function(li){var t=li.textContent.toLowerCase(),name=li.querySelector('b').textContent,ok=!q||t.indexOf(q)>-1||(keys[name]||'').indexOf(q)>-1||q.split(/\s+/).some(function(w){return w.length>2&&(keys[name]||'').indexOf(w)>-1});li.classList.toggle('off',!ok);if(ok)hits++});
+ n.textContent=q?(hits&&hits<12?hits+' matching '+(hits===1?'area':'areas')+'. Press Open to search the full toolkit.':'Press Open to search the full toolkit.'):''}
+i.addEventListener('input',run);
+f.addEventListener('submit',function(e){e.preventDefault();window.open('https://www.easytoolkit.online/','_blank','noopener')})})();</script>
 </body></html>
