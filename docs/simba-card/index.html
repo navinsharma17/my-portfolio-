@@ -305,7 +305,7 @@ nav b.lg img{height:28px}
 .sfn.on i,.sfn:hover i{background:#d9a933;color:#17140e}
 .sfi{margin-top:16px;min-height:52px;padding:14px 18px;border-radius:16px;background:#1d1a13;border:1px solid #2c271c;color:#f6f1e6;font:600 15px/1.5 Nunito,system-ui,sans-serif}.sfi b{color:#d9a933}
 @media(prefers-reduced-motion:reduce){.sfe.on{animation:none}.sfn{transition:none}}
-.disc{font-size:12px;line-height:1.65;opacity:.62;max-width:920px;margin:26px 0 0;text-wrap:pretty}.disc b{opacity:1;font-weight:600}.disc a{color:inherit;text-decoration:underline;text-underline-offset:2px}</style>
+.disc{font-size:12px;line-height:1.65;opacity:.62;max-width:920px;margin:26px 0 0;text-wrap:pretty}.disc b{opacity:1;font-weight:600}.disc a{color:inherit;text-decoration:underline;text-underline-offset:2px}img,video{-webkit-user-drag:none;-webkit-touch-callout:none}img{user-select:none;-webkit-user-select:none}</style>
 <script>(function(){var d=document,el,t,shown=0,T0;function mk(){if(el)return;el=d.createElement('div');el.id='nsl';el.setAttribute('role','status');el.setAttribute('aria-live','polite');el.setAttribute('aria-label','Loading page');
 el.innerHTML='<div class="c"><div class="m" aria-hidden="true"><svg viewBox="0 0 84 84"><circle class="t" cx="42" cy="42" r="40"/><circle class="p" cx="42" cy="42" r="40"/></svg><b>NS</b></div><div class="n">Navin Sharma</div><div class="s">Senior UX/UI Designer</div></div>';(d.body||d.documentElement).appendChild(el)}
 function show(){if(shown)return;shown=1;mk();T0=Date.now();el.classList.remove('out');el.classList.add('on')}
@@ -528,5 +528,5 @@ document.querySelectorAll('.rv').forEach(function(e){var p=e.parentElement,i=[].
 var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;io.unobserve(en.target);var el=en.target,t=el.textContent.trim(),m=t.match(/^(\+?)(\d+(?:\.\d+)?)(.*)$/);if(!m)return;var to=parseFloat(m[2]),dec=(m[2].split('.')[1]||'').length,t0=performance.now(),d=1100;(function f(n){var k=Math.min(1,(n-t0)/d),v=to*(1-Math.pow(1-k,3));el.textContent=m[1]+v.toFixed(dec)+m[3];if(k<1)requestAnimationFrame(f)})(t0)})},{threshold:.6});
 document.querySelectorAll('.stat b,.dlt b,.hchip b,.stats b').forEach(function(e){io.observe(e)});
 if(matchMedia('(hover:hover)').matches){document.querySelectorAll('.scr img,.stage2 figure .ph,.bento .bc,.dk,.shot img').forEach(function(e){e.classList.add('fxt');e.addEventListener('pointermove',function(ev){var r=e.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;e.style.transform='perspective(800px) rotateY('+(x*8).toFixed(2)+'deg) rotateX('+(-y*8).toFixed(2)+'deg) translateY(-4px)'});e.addEventListener('pointerleave',function(){e.style.transform=''})})}
-})();</script><!--/FXJS--></body>
+})();</script><!--/FXJS--><script>(function(){document.addEventListener('contextmenu',function(e){if(e.target.closest&&e.target.closest('img,video,svg image,canvas,picture'))e.preventDefault()});document.addEventListener('dragstart',function(e){if(e.target.tagName==='IMG'||e.target.tagName==='VIDEO')e.preventDefault()})})()</script></body>
 </html>

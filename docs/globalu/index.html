@@ -217,7 +217,7 @@ nav b.lg{margin-right:auto;display:flex;align-items:center;margin-left:4px}.lg i
 .hg>div:first-child>.tools{margin-top:22px!important}.tools small{text-align:center}
 .hpanel{margin-inline:auto;max-width:1100px;width:100%}
 .hg>div:first-child>.tools{width:100%;max-width:760px;margin-inline:auto!important;align-self:center!important}
-.disc{font-size:12px;line-height:1.65;opacity:.62;max-width:920px;margin:26px 0 0;text-wrap:pretty}.disc b{opacity:1;font-weight:600}.disc a{color:inherit;text-decoration:underline;text-underline-offset:2px}</style>
+.disc{font-size:12px;line-height:1.65;opacity:.62;max-width:920px;margin:26px 0 0;text-wrap:pretty}.disc b{opacity:1;font-weight:600}.disc a{color:inherit;text-decoration:underline;text-underline-offset:2px}img,video{-webkit-user-drag:none;-webkit-touch-callout:none}img{user-select:none;-webkit-user-select:none}</style>
 <script>(function(){var d=document,el,t,shown=0,T0;function mk(){if(el)return;el=d.createElement('div');el.id='nsl';el.setAttribute('role','status');el.setAttribute('aria-live','polite');el.setAttribute('aria-label','Loading page');
 el.innerHTML='<div class="c"><div class="m" aria-hidden="true"><svg viewBox="0 0 84 84"><circle class="t" cx="42" cy="42" r="40"/><circle class="p" cx="42" cy="42" r="40"/></svg><b>NS</b></div><div class="n">Navin Sharma</div><div class="s">Senior UX/UI Designer</div></div>';(d.body||d.documentElement).appendChild(el)}
 function show(){if(shown)return;shown=1;mk();T0=Date.now();el.classList.remove('out');el.classList.add('on')}
@@ -487,5 +487,5 @@ function pc(i){var p=PL[i],w=cr(p[1],'#ffffff'),k=cr(p[1],'#000000');$$('.sw',cg
  var u=$('#ui'),a=p[1]==='#ffffff'?'#c8ced6':p[1];u.style.setProperty('--a',a);u.style.setProperty('--on',w>=k?'#ffffff':'#000000')}
 $$('.sw',cg).forEach(function(b){b.onclick=function(){var i=+b.dataset.i,t=PL[i][1];pc(i);b.classList.add('cp');setTimeout(function(){b.classList.remove('cp')},1100);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){toast('Copied '+t)},function(){toast(t+' selected')})}});pc(1);
 })();</script>
-</body>
+<script>(function(){document.addEventListener('contextmenu',function(e){if(e.target.closest&&e.target.closest('img,video,svg image,canvas,picture'))e.preventDefault()});document.addEventListener('dragstart',function(e){if(e.target.tagName==='IMG'||e.target.tagName==='VIDEO')e.preventDefault()})})()</script></body>
 </html>
