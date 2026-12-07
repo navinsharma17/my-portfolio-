@@ -1645,7 +1645,7 @@ function ok(ev){var bad=[];[n,t].forEach(function(x){x.classList.toggle('bad',!x
 [n,e,sv,t].forEach(function(x){x.addEventListener('input',upd);x.addEventListener('change',upd)});w.addEventListener('click',ok);upd();
 m.addEventListener('click',function(ev){ev.preventDefault();if(m.dataset.busy)return;var em=e.value.trim();if(!n.value.trim()||!t.value.trim()||!/^\S+@\S+\.\S+$/.test(em)){[n,t].forEach(function(x){x.classList.toggle('bad',!x.value.trim())});e.classList.toggle('bad',!/^\S+@\S+\.\S+$/.test(em));ms.textContent='Please add your name, a valid email and a few details so I can reply.';(n.value.trim()?(!/^\S+@\S+\.\S+$/.test(em)?e:t):n).focus();return}
  m.dataset.busy=1;var lb=m.textContent;m.textContent='Sending...';ms.textContent='';
- fetch('https://formsubmit.co/ajax/navinrock2011@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:n.value.trim(),email:em,service:sv.value||'Not specified',message:t.value.trim(),_subject:'Service request: '+(sv.value||'Design project'),_replyto:em,_template:'table',_captcha:'false'})})
+ fsFetch({method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:n.value.trim(),email:em,service:sv.value||'Not specified',message:t.value.trim(),_subject:'Service request: '+(sv.value||'Design project'),_replyto:em,_template:'table',_captcha:'false'})})
  .then(function(r){return r.json()}).then(function(d){if(d&&(d.success==='true'||d.success===true)){ms.textContent='Sent. Thank you, I will reply to your email soon.';f.reset();upd()}else throw 0})
  .catch(function(){ms.innerHTML='Could not send from here. <a href="'+m.href+'">Open your email app</a> or use WhatsApp.'}).then(function(){delete m.dataset.busy;m.textContent=lb})});
 var q=(location.search.match(/[?&]service=([^&]+)/)||[])[1];if(q){q=decodeURIComponent(q);[].forEach.call(sv.options,function(o){if(o.text===q)sv.value=o.text});upd()}})();
@@ -1667,4 +1667,5 @@ function run(){var q=i.value.trim().toLowerCase(),hits=0;[].forEach.call(c.child
  n.textContent=q?(hits&&hits<12?hits+' matching '+(hits===1?'area':'areas')+'. Press Open to search the full toolkit.':'Press Open to search the full toolkit.'):''}
 i.addEventListener('input',run);
 f.addEventListener('submit',function(e){e.preventDefault();window.open('https://www.easytoolkit.online/','_blank','noopener')})})();</script>
+<script>window.fsFetch=function(o,n){n=n||3;var u='https://formsubmit.co/ajax/navinrock2011@gmail.com';return fetch(u,o).then(function(r){if(r.status>=500)throw 0;return r}).catch(function(x){if(n<=1)throw x;return new Promise(function(ok){setTimeout(ok,1500)}).then(function(){return window.fsFetch(o,n-1)})})};</script>
 </body></html>
