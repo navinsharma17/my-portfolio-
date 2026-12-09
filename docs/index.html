@@ -1199,11 +1199,13 @@ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .lw1{position:relative;width:clamp(96px,13vw,140px);height:clamp(48px,5vw,60px);opacity:.92;transition:transform .5s cubic-bezier(.22,1,.36,1),opacity .4s ease,filter .5s ease;outline:none}
 .lw1 img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;pointer-events:none}
 .lw1:hover,.lw1:focus-visible{opacity:1;transform:translateY(-3px) scale(1.12);filter:drop-shadow(0 10px 22px rgba(56,189,248,.35))}
-@media(max-width:520px){.lw{gap:26px 24px;max-width:380px;padding-inline:26px;box-sizing:border-box}.lw1{width:calc((100% - 44px)/3);height:46px}}
+@media(max-width:520px){.lw{gap:30px 44px;max-width:380px;padding-inline:30px;box-sizing:border-box}.lw1{width:calc((100% - 44px)/2);height:58px}}
 @media(prefers-reduced-motion:reduce){.lw1{transition:none}}
 /* brands heading: tapered gradient lines, thick at the text, fading thin outward */
 .cos .mql span{height:5px!important;width:clamp(60px,9vw,150px)!important;background:linear-gradient(90deg,transparent,#38BDF8 55%,#84C341)!important;clip-path:polygon(0 50%,100% 0,100% 100%);border-radius:0}
 .cos .mql span:last-child{background:linear-gradient(90deg,#84C341,#38BDF8 45%,transparent)!important;clip-path:polygon(0 0,100% 50%,0 100%)}
+/* brands heading on phones: keep the tapered lines, give the logos room */
+@media(max-width:560px){.cos .mql{gap:12px!important;letter-spacing:.08em!important}.cos .mql span{display:block!important;width:clamp(28px,11vw,56px)!important;flex:none}}
 </style>
 <script>(function(){var d=document,el,t,shown=0,T0;function mk(){if(el)return;el=d.createElement('div');el.id='nsl';el.setAttribute('role','status');el.setAttribute('aria-live','polite');el.setAttribute('aria-label','Loading page');
 el.innerHTML='<div class="c"><div class="m" aria-hidden="true"><svg viewBox="0 0 84 84"><circle class="t" cx="42" cy="42" r="40"/><circle class="p" cx="42" cy="42" r="40"/></svg><b>NS</b></div><div class="n">Navin Sharma</div><div class="s">Senior UX/UI Designer</div></div>';(d.body||d.documentElement).appendChild(el)}
